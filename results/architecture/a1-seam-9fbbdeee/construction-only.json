@@ -1,0 +1,230 @@
+{
+  "extension_sha256": "b6f47a1f699d337c2d6d3a358ae7885b3759efb3ea0942d068c6cbac14672749",
+  "cases": [
+    {
+      "radians": -0.0007,
+      "vertices": 311,
+      "triangles": 622,
+      "mesh_volume": 524.6513601739459,
+      "unpaired_directed_edges": 0,
+      "volume_spin": 0.0,
+      "max_speed": 0.034906576487773615,
+      "weighted_spin": 0.07634018199147995,
+      "adjoint_error": 1.3877787807814457e-17,
+      "replay": [
+        {
+          "h_degrees": 1e-07,
+          "max_error": 1.0798288860303096e-09
+        },
+        {
+          "h_degrees": 1e-06,
+          "max_error": 2.5243874351987827e-10
+        },
+        {
+          "h_degrees": 1e-05,
+          "max_error": 4.4408920985006255e-11
+        }
+      ]
+    },
+    {
+      "radians": -1e-05,
+      "vertices": 311,
+      "triangles": 622,
+      "mesh_volume": 524.6513763280665,
+      "unpaired_directed_edges": 0,
+      "volume_spin": 0.0,
+      "max_speed": 0.03490658503814127,
+      "weighted_spin": 0.07627820923890756,
+      "adjoint_error": 1.3877787807814457e-17,
+      "replay": [
+        {
+          "h_degrees": 1e-07,
+          "refusal": "differentiation failed: evaluate_plan: no entity within matching tolerance of node 8's capture-time position (nearest at 2.000e-5 mm); node correspondence across the perturbation is lost"
+        },
+        {
+          "h_degrees": 1e-06,
+          "refusal": "differentiation failed: evaluate_plan: no entity within matching tolerance of node 8's capture-time position (nearest at 1.997e-5 mm); node correspondence across the perturbation is lost"
+        },
+        {
+          "h_degrees": 1e-05,
+          "refusal": "differentiation failed: evaluate_plan: no entity within matching tolerance of node 8's capture-time position (nearest at 1.965e-5 mm); node correspondence across the perturbation is lost"
+        }
+      ]
+    },
+    {
+      "radians": -5.5e-07,
+      "vertices": 210,
+      "triangles": 420,
+      "mesh_volume": 524.6513765604824,
+      "unpaired_directed_edges": 0,
+      "volume_spin": 0.0,
+      "max_speed": 0.03490658503988132,
+      "weighted_spin": 0.057187056584834625,
+      "adjoint_error": 6.938893903907228e-18,
+      "replay": [
+        {
+          "h_degrees": 1e-07,
+          "refusal": "differentiation failed: evaluate_plan: no entity within matching tolerance of node 8's capture-time position (nearest at 1.097e-6 mm); node correspondence across the perturbation is lost"
+        },
+        {
+          "h_degrees": 1e-06,
+          "refusal": "differentiation failed: evaluate_plan: no entity within matching tolerance of node 8's capture-time position (nearest at 1.065e-6 mm); node correspondence across the perturbation is lost"
+        },
+        {
+          "h_degrees": 1e-05,
+          "refusal": "topology changed (expected TopoSig { vertices: 210, edges: 215, faces: 7, loops: 9, connectivity_hash: 16767173252024451719 }, actual TopoSig { vertices: 208, edges: 213, faces: 7, loops: 9, connectivity_hash: 1543993115877528679 }): evaluate_plan"
+        }
+      ]
+    },
+    {
+      "radians": -1e-07,
+      "vertices": 308,
+      "triangles": 616,
+      "mesh_volume": 524.6513765648218,
+      "unpaired_directed_edges": 0,
+      "volume_spin": 0.0,
+      "max_speed": 0.0,
+      "weighted_spin": 0.0,
+      "adjoint_error": 0.0,
+      "replay": [
+        {
+          "h_degrees": 1e-07,
+          "max_error": 4.440892098500626e-09
+        },
+        {
+          "h_degrees": 1e-06,
+          "max_error": 4.440892098500626e-10
+        },
+        {
+          "h_degrees": 1e-05,
+          "max_error": 0.0
+        }
+      ]
+    },
+    {
+      "radians": 0.0,
+      "vertices": 308,
+      "triangles": 616,
+      "mesh_volume": 524.6513765648218,
+      "unpaired_directed_edges": 0,
+      "volume_spin": 0.0,
+      "max_speed": 0.03490658503988659,
+      "weighted_spin": -0.046863119049164126,
+      "adjoint_error": 0.0,
+      "replay": [
+        {
+          "h_degrees": 1e-07,
+          "max_error": 0.03490658503988659
+        },
+        {
+          "h_degrees": 1e-06,
+          "max_error": 0.03490658503988659
+        },
+        {
+          "h_degrees": 1e-05,
+          "max_error": 0.03490658503988659
+        }
+      ]
+    },
+    {
+      "radians": 1e-07,
+      "vertices": 308,
+      "triangles": 616,
+      "mesh_volume": 524.6513765648218,
+      "unpaired_directed_edges": 0,
+      "volume_spin": 0.0,
+      "max_speed": 0.0,
+      "weighted_spin": 0.0,
+      "adjoint_error": 0.0,
+      "replay": [
+        {
+          "h_degrees": 1e-07,
+          "max_error": 4.440892098500626e-09
+        },
+        {
+          "h_degrees": 1e-06,
+          "max_error": 4.440892098500626e-10
+        },
+        {
+          "h_degrees": 1e-05,
+          "max_error": 0.0
+        }
+      ]
+    },
+    {
+      "radians": 5.5e-07,
+      "vertices": 311,
+      "triangles": 622,
+      "mesh_volume": 524.6513765517981,
+      "unpaired_directed_edges": 0,
+      "volume_spin": 0.0,
+      "max_speed": 0.03490658503988132,
+      "weighted_spin": 0.010105946789550634,
+      "adjoint_error": 1.0408340855860843e-17,
+      "replay": [
+        {
+          "h_degrees": 1e-07,
+          "refusal": "differentiation failed: evaluate_plan: no entity within matching tolerance of node 8's capture-time position (nearest at 1.103e-6 mm); node correspondence across the perturbation is lost"
+        },
+        {
+          "h_degrees": 1e-06,
+          "refusal": "differentiation failed: evaluate_plan: no entity within matching tolerance of node 8's capture-time position (nearest at 1.135e-6 mm); node correspondence across the perturbation is lost"
+        },
+        {
+          "h_degrees": 1e-05,
+          "refusal": "differentiation failed: evaluate_plan: no entity within matching tolerance of node 8's capture-time position (nearest at 1.449e-6 mm); node correspondence across the perturbation is lost"
+        }
+      ]
+    },
+    {
+      "radians": 1e-05,
+      "vertices": 311,
+      "triangles": 622,
+      "mesh_volume": 524.6513763280667,
+      "unpaired_directed_edges": 0,
+      "volume_spin": 0.0,
+      "max_speed": 0.03490658503814127,
+      "weighted_spin": 0.010105966216700034,
+      "adjoint_error": 0.0,
+      "replay": [
+        {
+          "h_degrees": 1e-07,
+          "refusal": "differentiation failed: evaluate_plan: no entity within matching tolerance of node 8's capture-time position (nearest at 2.000e-5 mm); node correspondence across the perturbation is lost"
+        },
+        {
+          "h_degrees": 1e-06,
+          "refusal": "differentiation failed: evaluate_plan: no entity within matching tolerance of node 8's capture-time position (nearest at 2.003e-5 mm); node correspondence across the perturbation is lost"
+        },
+        {
+          "h_degrees": 1e-05,
+          "refusal": "differentiation failed: evaluate_plan: no entity within matching tolerance of node 8's capture-time position (nearest at 2.035e-5 mm); node correspondence across the perturbation is lost"
+        }
+      ]
+    },
+    {
+      "radians": 0.0007,
+      "vertices": 311,
+      "triangles": 622,
+      "mesh_volume": 524.651360173946,
+      "unpaired_directed_edges": 0,
+      "volume_spin": 0.0,
+      "max_speed": 0.034906576487773615,
+      "weighted_spin": 0.010107382268188234,
+      "adjoint_error": 0.0,
+      "replay": [
+        {
+          "h_degrees": 1e-07,
+          "max_error": 1.0798288860303096e-09
+        },
+        {
+          "h_degrees": 1e-06,
+          "max_error": 1.9165046633018434e-10
+        },
+        {
+          "h_degrees": 1e-05,
+          "max_error": 4.4408920985006255e-11
+        }
+      ]
+    }
+  ]
+}

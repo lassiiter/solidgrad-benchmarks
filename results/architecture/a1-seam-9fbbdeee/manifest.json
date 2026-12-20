@@ -1,0 +1,111 @@
+{
+  "kernel": "9fbbdeee9eea3b14ae2c04f934b5de3b021c731e",
+  "construction_only_kernel": "8a989c18d0e3f36f1bbe5b62be417d2e8bbd5238",
+  "prior_kernel": "890a8d5572a8bc85f1b48eaace03b9de28aa2c61",
+  "driver": "020c622231d0ffcd7373f82726c9b9d09b26513c",
+  "prior_sweep": "3a41208ffe096e24b761816124ae0fff608770a1/results/architecture/a1-rims-56fc9c5c/sweep.csv",
+  "source": "Synthetic SolidGrad plate and cutter. No third-party inputs. Only neighbors.json samples random inputs (NumPy default_rng seed 849021). Distances in mm. Sweep arc is signed radius times spin in radians. Mesh velocities in mm per degree.",
+  "commands_from_clean_kernel_checkout": [
+    "export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 RAYON_NUM_THREADS=1",
+    "cp ../solidgrad-benchmarks/experiments/architecture/rim_probe.rs crates/solidgrad-booleans/examples/rim_probe.rs",
+    "cargo run --release --locked -p solidgrad-booleans --example rim_probe > sweep.csv",
+    "cargo test --release --locked -p solidgrad-booleans --test through_cut_history",
+    "maturin develop --release --locked --uv",
+    "python -m pytest -q tests/integration/test_short_step_rims.py -k full_bore_seam_near_grid",
+    "python -m pytest -q tests/geometry/test_arc_phase.py",
+    "python ../solidgrad-benchmarks/experiments/architecture/rim_motion.py > after.json",
+    "python ../solidgrad-benchmarks/experiments/architecture/rim_neighbors.py > neighbors.json",
+    "cargo build --release --locked -p solidgrad-core --features architecture-trace --example architecture_trace",
+    "python -m benchmarks.gradients.native_trace target/release/examples/architecture_trace > native.json",
+    "mkdir prior && git archive 890a8d5572a8bc85f1b48eaace03b9de28aa2c61 | tar -x -C prior",
+    "(cd prior && PYO3_PYTHON=$(which python) cargo build --release --locked -p solidgrad-py --features extension-module && cp target/release/lib_solidgrad.so python/solidgrad/_solidgrad.abi3.so)",
+    "PYTHONPATH=$PWD/prior/python python ../solidgrad-benchmarks/experiments/architecture/rim_motion.py > before.json"
+  ],
+  "construction_only_replay": "In a separate checkout of construction_only_kernel, repeat the maturin and rim_motion.py commands, saving construction-only.json.",
+  "native_comparison": "Compare native.json against the A0 control fab52144593be06eda17018297a2e673419a193f/results/architecture/a0-native-99004d31/native.json. Default history disabled. Three samples, median live and peak requested bytes. Memory cap 1.25 times baseline plus 16384 bytes. No runtime comparison.",
+  "versions": {
+    "rust": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "maturin": "1.16.0",
+    "numpy": "2.5.5",
+    "torch": "2.16.0+cpu",
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1"
+  },
+  "sha256": {
+    "sweep.csv": "5f4be1f942fcfb1739d1c7a089e111c520e6411ba83e8d49796ca017554736b4",
+    "before.json": "33cc7c55b3c06ae4ec308d7d2e55854cdd63b618ddca993f8fc8b00ed22eb0d9",
+    "construction-only.json": "07daee6168483d97d6419895850c853bea4f1c2e0b82d65472ff168264410a39",
+    "after.json": "4cedfcc34105a724c7be13771eb127e53c54e1dfa07811cbb752f6d8fb438f43",
+    "native.json": "398858196e3926c8b4f571295bd506b448a3088f896a8092bf081e239458d59c",
+    "neighbors.json": "dadada1379079958255997ce1ec7a48e2b1ad11b243566ef3e2def785af20093",
+    "experiments/architecture/rim_probe.rs": "a344f99aa2347743334ab662dcabe8c2680aa2561c89d20c513bce8db92e208e",
+    "experiments/architecture/rim_motion.py": "f931d2a658581f34b0a81f13d0f434c6ed1164c8ff34f2061a6bfabc9140f8a1",
+    "experiments/architecture/rim_neighbors.py": "ee91dfb9caf36c4e2c35b40717bb1376176f0f6a6d81ef25c065f7318eb92384",
+    "crates/solidgrad-booleans/tests/through_cut_history.rs": "287fb897d73567128717757b54947bd5270e143b5568fb145c66fc5535be74a6",
+    "tests/integration/test_short_step_rims.py": "f06ad5b47c80c98be9db63a17f604bd6463bca356760ed10182544215a1c657b",
+    "target/release/examples/rim_probe": "66b5a869a8584e7d4b29c6a80ee308d1dfeda20cb36a07f277355eb26b474f83",
+    "target/release/examples/architecture_trace": "f1dcc28945d1c692cdd535fa5e94d4a60afc57e0000dd9028058ec8473d04c05",
+    "tests/geometry/test_arc_phase.py": "9f8780fd4bbdc5a36ea3c42055490f8b8023d0c9a6a2eede0e73d8b50a226c11"
+  },
+  "limits": "Sweep uses the unchanged A1 driver and 1e-8 mm maximum position error. Motion checks all indexed triangle edges for a unique opposite, then compares spin velocity to frozen replay at three central steps (1e-7, 1e-6, 1e-5 degrees), using 1e-5 mm/degree maximum component error. Report refusals separately. This does not certify derivative validity at events.",
+  "sweep": {
+    "total": 174,
+    "skipped": 0,
+    "parity": 174,
+    "history": {
+      "verified": 108,
+      "AmbiguousRim": 53,
+      "UnsupportedCut": 1,
+      "InvalidResult": 12
+    },
+    "reason": {
+      "none": 162,
+      "watertightness-swap": 12
+    },
+    "verified_points": 32016,
+    "max_mm": 2.6645352591003757e-15
+  },
+  "spin_before": {
+    "poses": 9,
+    "stopped_before_replay": 3,
+    "paired_meshes": 6,
+    "attempted": 18,
+    "refused": 4,
+    "matched": 13,
+    "failed": 1,
+    "max_abs_error": 0.0375467075256739
+  },
+  "spin_construction_only": {
+    "poses": 9,
+    "stopped_before_replay": 0,
+    "paired_meshes": 9,
+    "attempted": 27,
+    "refused": 12,
+    "matched": 12,
+    "failed": 3,
+    "max_abs_error": 0.03490658503988659
+  },
+  "spin_after": {
+    "poses": 9,
+    "stopped_before_replay": 0,
+    "paired_meshes": 9,
+    "attempted": 27,
+    "refused": 5,
+    "matched": 22,
+    "failed": 0,
+    "max_abs_error": 4.440892098500626e-09
+  },
+  "neighbors": {
+    "poses": 20,
+    "stopped_before_replay": 0,
+    "paired_meshes": 20,
+    "attempted": 60,
+    "refused": 0,
+    "matched": 60,
+    "failed": 0,
+    "max_abs_error": 1.0144585463334188e-08
+  }
+}
