@@ -1,4 +1,4 @@
-//! Paired A0 plate timings in milliseconds. Install temporarily under
+//! Paired A0 plate and rounded box timings in milliseconds. Install temporarily under
 //! solidgrad-core/examples and run without work or allocator instrumentation.
 use serde_json::json;
 use solidgrad_core::{Capture, Program, ProgramSpec};
@@ -25,11 +25,28 @@ fn check(a: &[f64], b: &[f64]) -> f64 {
     worst
 }
 
-fn block(mut f: impl FnMut() -> [f64; 6]) -> Vec<[f64; 6]> {
+fn block<T>(mut f: impl FnMut() -> T) -> Vec<T> {
     for _ in 0..2 {
         black_box(f());
     }
     (0..15).map(|_| f()).collect()
+}
+
+fn paired<T: serde::Serialize>(
+    reference: impl Fn() -> T,
+    mut recorded: impl FnMut() -> T,
+) -> Vec<serde_json::Value> {
+    let mut pairs = Vec::new();
+    for i in 0..3 {
+        let (a, b) = if i % 2 == 0 {
+            (block(&reference), block(&mut recorded))
+        } else {
+            let b = block(&mut recorded);
+            (block(&reference), b)
+        };
+        pairs.push(json!({"capture":a,"recorded":b}));
+    }
+    pairs
 }
 
 fn main() {
@@ -51,6 +68,33 @@ fn main() {
             .collect();
         let weights: Vec<_> = w.iter().map(|&[x, y, z]| Vec3::new(x, y, z)).collect();
         let mesh = baseline.backward(&w, 1e-6).unwrap().0;
+        if matches!(
+            program.spec().nodes[output],
+            solidgrad_core::NodeOp::Fillet { .. }
+        ) {
+            let mut worst = 0_f64;
+            let recorded = || {
+                let (build, build_ms) = time(|| program.build_with_history(&theta).unwrap());
+                let (graph, capture) = time(|| build.fillet_graph(output, &params).unwrap());
+                let backward = || graph.vjp(&weights).unwrap();
+                let (a, first) = time(backward);
+                let (b, cached) = time(backward);
+                worst = worst.max(check(&a, &mesh)).max(check(&b, &mesh));
+                [build_ms, capture, first, cached]
+            };
+            let reference = || {
+                let cap = Capture::new(program.clone(), theta.clone(), 24, 2, None).unwrap();
+                let backward = || cap.backward(&w, 1e-6).unwrap().0;
+                let (a, first) = time(backward);
+                let (b, cached) = time(backward);
+                check(&a, &mesh);
+                check(&b, &mesh);
+                [cap.build_ms(), cap.capture_ms(), first, cached]
+            };
+            let pairs = paired(reference, recorded);
+            results.insert(name, json!({"pairs":pairs,"max_scaled_error":worst}));
+            continue;
+        }
         let rows = baseline.plate_moments_jacobian().unwrap();
         let add = |mut g: Vec<f64>, rates: Vec<[f64; 4]>| {
             for (v, row) in g.iter_mut().zip(rates) {
@@ -60,7 +104,7 @@ fn main() {
         };
         let combined = add(mesh.clone(), rows.clone());
         let mut worst = 0_f64;
-        let mut recorded = || {
+        let recorded = || {
             let (build, build_ms) = time(|| program.build_with_history(&theta).unwrap());
             let (graph, capture) = time(|| build.mesh_graph(output, &params).unwrap());
             let backward = || graph.vjp(&weights).unwrap().gradient().unwrap().to_vec();
@@ -122,16 +166,7 @@ fn main() {
                 joint,
             ]
         };
-        let mut pairs = Vec::new();
-        for i in 0..3 {
-            let (a, b) = if i % 2 == 0 {
-                (block(reference), block(&mut recorded))
-            } else {
-                let b = block(&mut recorded);
-                (block(reference), b)
-            };
-            pairs.push(json!({"capture":a,"recorded":b}));
-        }
+        let pairs = paired(reference, recorded);
         results.insert(name, json!({"pairs":pairs,"max_scaled_error":worst}));
     }
     println!("{}", serde_json::to_string(&results).unwrap());
