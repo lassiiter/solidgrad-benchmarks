@@ -1,0 +1,47 @@
+{
+  "kernel": "99004d3134003e73d00d6dd0a3e2f8410ba5278b",
+  "driver": "99004d3134003e73d00d6dd0a3e2f8410ba5278b",
+  "sources": {
+    "benchmarks/gradients/architecture.py": "4bf28d3a019ee6e6e8696019e0bc4e88bc5ed0dad977fdb151024b6ef6b9f53c",
+    "benchmarks/gradients/native_trace.py": "f12afcdf7ca5d689d8fe567d09623393d9803af570e70037489579ed26d6926f",
+    "crates/solidgrad-core/examples/architecture_trace.rs": "110eb825d0d15bdafdcdf16a8f989db02356682c372f2d7df7cb361703cc4ef4"
+  },
+  "commands": [
+    "maturin develop --release --locked --uv",
+    "export RAYON_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1",
+    "cargo test --locked --release -p solidgrad-core --features architecture-trace --test trace_work",
+    "cargo build --locked --release -p solidgrad-core -p solidgrad-booleans --features solidgrad-core/architecture-trace,solidgrad-booleans/debug-boolean --example architecture_trace",
+    "python -m benchmarks.gradients.native_trace target/release/examples/architecture_trace --faces 2> faces.txt",
+    "cargo build --locked --release -p solidgrad-core --features architecture-trace --example architecture_trace",
+    "python -m benchmarks.gradients.native_trace target/release/examples/architecture_trace > native.json"
+  ],
+  "rust": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "numpy": "2.5.5",
+  "torch": "2.16.0+cpu",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "AMD EPYC 9V74",
+  "cpu_quota": 4,
+  "binary_sha256": {
+    "extension": "d3536a7051a5cbbb91b4c95f918e5881c830d57779b1bd02ddee300b44dcddea",
+    "face_trace": "08fadada0405f567b4f11db140cb7236080fadbf3cb00cb3ed6cc8d305e43272",
+    "work_trace": "7313a2e6f781269cbde3cda2db4213014ed108911a5dd78ad5df71617c94844b"
+  },
+  "seeds": "No random inputs. Deterministic program dimensions and cosine weights.",
+  "limits": "Maximum component difference divided by max(1, abs(reference)) at most 1e-10 against release extension. Same thresholds as architecture.py for the seven translation moment controls.",
+  "coverage": {
+    "native_workloads": 10,
+    "positive_local_probe_controls": 1,
+    "samples": 33,
+    "skips": 0,
+    "refusals": 0,
+    "failures": 0,
+    "debug_face_cases": 1
+  },
+  "method": "Fresh process per workload. Two warm-ups and three samples. Counts across Rayon workers. Rust heap bytes requested relative to pre-capture baseline, excluding program and preloaded weights. Debug face logging only for a separate through-cut run.",
+  "limitations": "One CPU thread. No RSS, stack or allocator overhead. One direction in translation sweep. One through-cut face trace, no general lineage guarantee. Timings in prior A0 dataset only.",
+  "sha256": {
+    "native.json": "bfc7a304c424bd4e6c652a83ca9d72814141d798cbfe32aab443a95e2e3a7ee0",
+    "faces.txt": "7a31aefc2280bd3accbde43265e2f7cc97f70b8af1158d618a115946874cecb9"
+  }
+}

@@ -1,0 +1,89 @@
+
+========== BREP BOOLEAN START ==========
+Operation: Difference
+Solid A: 6 faces
+Solid B: 3 faces
+
+--- Stage 1: AABB filtering ---
+Candidate face pairs: 2
+
+--- Stage 2: SSI results ---
+Faces of A to split: 2
+Faces of B to split: 1
+  Split A face FaceId(1v1): planar + Circle at (5.0,5.0,0.0) r=2.0
+    -> Circle split result: 2 sub-faces [FaceId(7v1), FaceId(8v1)]
+split A FaceId(1v1) -> [FaceId(7v1), FaceId(8v1)]
+  Split A face FaceId(2v1): planar + Circle at (5.0,5.0,6.0) r=2.0
+    -> Circle split result: 2 sub-faces [FaceId(1v3), FaceId(9v1)]
+split A FaceId(2v1) -> [FaceId(1v3), FaceId(9v1)]
+
+--- Stage 2.5: After splits applied to A ---
+A now has 8 faces
+  Split B cylindrical face FaceId(1v1) by "Circle at (5.00,5.00,0.00) r=2.00"
+    -> Cylindrical split result: 2 sub-faces [FaceId(4v1), FaceId(5v1)]
+  Split B cylindrical face FaceId(4v1) by "Circle at (5.00,5.00,6.00) r=2.00"
+    -> Cylindrical split result: 1 sub-faces [FaceId(4v1)]
+  Split B cylindrical face FaceId(5v1) by "Circle at (5.00,5.00,6.00) r=2.00"
+    -> Cylindrical split result: 2 sub-faces [FaceId(1v3), FaceId(6v1)]
+split B FaceId(1v1) -> [FaceId(4v1), FaceId(1v3), FaceId(6v1)]
+
+--- Stage 3: Classification ---
+Solid A has 8 faces after splits
+Solid B has 5 faces after splits
+post-split meshes: A open=0 B open=0
+post-split mesh areas: A=440.00 tris=412 B=125.63 tris=796
+  A face FaceId(3v1): 2 tris, first angles [0.0, 0.0, 0.0, 0.0]
+  A face FaceId(4v1): 2 tris, first angles [0.7853981633974483, 1.5707963267948966, 1.5707963267948966, 0.7853981633974483]
+  A face FaceId(5v1): 2 tris, first angles [0.0, 0.0, 1.5707963267948966, 1.5707963267948966]
+  A face FaceId(6v1): 2 tris, first angles [0.0, 0.7853981633974483, 0.7853981633974483, 0.0]
+  A face FaceId(7v1): 98 tris, first angles [0.6085335969498524, 0.5971822659773581, 0.5862299166965621, 0.575712415994466]
+  A face FaceId(8v1): 104 tris, first angles [0.0, 1.5707963267948966, 0.7853981633974483, 0.0]
+  A face FaceId(1v3): 98 tris, first angles [0.6202494859828215, 0.6322971523547193, 0.6446450546666485, 0.6572631219768134]
+  A face FaceId(9v1): 104 tris, first angles [0.0, 0.0, 0.7853981633974483, 1.5707963267948966]
+
+Classification of A faces:
+  FaceId(1v3): Plane sample=(5.05,6.60,6.00) -> Inside
+  FaceId(3v1): Plane sample=(9.00,0.00,3.00) -> Outside
+  FaceId(4v1): Plane sample=(1.00,10.00,3.00) -> Outside
+  FaceId(5v1): Plane sample=(0.00,1.00,3.00) -> Outside
+  FaceId(6v1): Plane sample=(10.00,9.00,3.00) -> Outside
+  FaceId(7v1): Plane sample=(3.40,5.05,0.00) -> Inside
+  FaceId(8v1): Plane sample=(2.36,8.27,0.00) -> Outside
+  FaceId(9v1): Plane sample=(8.27,7.64,6.00) -> Outside
+
+Classification of B faces:
+  FaceId(1v3): sample=(6.98,5.31,3.00) -> Inside
+  FaceId(2v1): sample=(6.06,3.80,-1.00) -> Outside
+  FaceId(3v1): sample=(5.05,6.60,7.00) -> Outside
+  FaceId(4v1): sample=(6.98,5.31,-0.50) -> Outside
+  FaceId(6v1): sample=(6.98,5.31,6.50) -> Outside
+
+--- Stage 4: Selection (op=Difference) ---
+Keep 6 A faces:
+  FaceId(3v1): Plane sample=(9.00,0.00,3.00)
+  FaceId(4v1): Plane sample=(1.00,10.00,3.00)
+  FaceId(5v1): Plane sample=(0.00,1.00,3.00)
+  FaceId(6v1): Plane sample=(10.00,9.00,3.00)
+  FaceId(8v1): Plane sample=(2.36,8.27,0.00)
+  FaceId(9v1): Plane sample=(8.27,7.64,6.00)
+Keep 1 B faces (reverse_b=true):
+  FaceId(1v3): Cylinder sample=(6.98,5.31,3.00)
+copy A FaceId(3v1) -> FaceId(1v1) surface=0 reversed=false
+copy A FaceId(4v1) -> FaceId(2v1) surface=1 reversed=false
+copy A FaceId(5v1) -> FaceId(3v1) surface=2 reversed=false
+copy A FaceId(6v1) -> FaceId(4v1) surface=3 reversed=false
+copy A FaceId(8v1) -> FaceId(5v1) surface=4 reversed=false
+copy A FaceId(9v1) -> FaceId(6v1) surface=5 reversed=false
+copy B FaceId(1v3) -> FaceId(7v1) surface=6 reversed=true
+
+--- Stage 5: Result ---
+Result solid has 7 faces
+========== BREP BOOLEAN END ==========
+
+final FaceId(1v1) surface=0 orientation=Forward holes=0
+final FaceId(2v1) surface=1 orientation=Forward holes=0
+final FaceId(3v1) surface=2 orientation=Forward holes=0
+final FaceId(4v1) surface=3 orientation=Forward holes=0
+final FaceId(5v1) surface=4 orientation=Forward holes=1
+final FaceId(6v1) surface=5 orientation=Forward holes=1
+final FaceId(7v1) surface=6 orientation=Reversed holes=0
