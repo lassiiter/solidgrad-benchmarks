@@ -1,0 +1,50 @@
+{
+  "bool_diff_hole": {
+    "attr_triangles_u32_bytes": "876d1716f26d262e923ccddc04d8ac44cc34fc7cc92cad65547a9c8f075a3d1f",
+    "corner_normals_f64_bytes": "3ead917f0bee8d864c8006a888caf2e7fa3c79131c128999b36a77b5e584f2c0",
+    "export_step_bytes": "82f712b3bc233ddc9713d4d9a056b75245040a4047daf119ac3560b2d62a5d8d",
+    "signature": [
+      208,
+      213,
+      7,
+      9,
+      1543993115877528679
+    ],
+    "spec": "aad868ecf1bcaff920d418dc855abc5666e3c9bacb4aa9ebd5063fadeea8352b",
+    "triangle_faces_u32_bytes": "ee241305db266e1339ce9a0a702a2c77dbd23327676ed75a5f735813c7f69d5a",
+    "triangles_u32_bytes": "7054575f52adc37f93e3b7c70c05003a212beef5244459e11a225216c27edd80",
+    "vertices_f64_bytes": "99e2451d511bb5bbfb20f51fb4d2baaacb04e8c0262f84994446704942c5de84"
+  },
+  "fillet_all": {
+    "attr_triangles_u32_bytes": "bb31068f7a0621e58842c8a98cc79f4f487c66f6d6c5aba27df85cad908183e7",
+    "corner_normals_f64_bytes": "0d3889d7458fe05dfe97f6f0bb1a56397566fda720e0936f0f3139247f963cf1",
+    "export_step_bytes": "bdedeab21fc9a195bbe8c19b0fa8d46806a9b131829311e63f281401c432bb5c",
+    "signature": [
+      24,
+      48,
+      26,
+      26,
+      15579257156859250045
+    ],
+    "spec": "5a0e41eed57e665b43f4740dcedd8f74b304783185f793dd9a5a2689a8a3fbd7",
+    "triangle_faces_u32_bytes": "678318eee7c72b042e85679cf59813e730909f4811a4a58f73091fc7bc16ebd5",
+    "triangles_u32_bytes": "9e19a05f8179cb7dbd3bd9ed10df5ed36e3770ef920cf90e32c5016918ef2d84",
+    "vertices_f64_bytes": "51506e00399e07616223cfc7e2a610ff8b30faf4c42d948d4853d3527954568e"
+  },
+  "shared_tool": {
+    "attr_triangles_u32_bytes": "6d06b2a21c44c5f42c3136e89818002409dec91b2798aeb0ca1dd92fe64c5c53",
+    "corner_normals_f64_bytes": "a83b00ca0639c2f53bf7bc41a7f7a52047c0b0baeb4591e95742bff39ab936a0",
+    "export_step_bytes": "0518511a6adae522ecc60675513c42c7e2ced0a76939bda235485b9b49ea25c9",
+    "signature": [
+      356,
+      362,
+      8,
+      12,
+      1994781672382554793
+    ],
+    "spec": "c6bfe3098204b5126b6ea1f7a612ee8ebb692925d4ed1de5e53edfea9da63630",
+    "triangle_faces_u32_bytes": "6e7a71218b20835f2f57d1cd82cbca8f57cf74de5c095c6dd4f19b5da40d0f13",
+    "triangles_u32_bytes": "1527c0048a79409a432a446e9ddb03cd46f0b7183af10337f6c12948587b1f86",
+    "vertices_f64_bytes": "399abceba0f7b4ee7247b278ae9ce04fd99f74066475d8f2894166c93ec97327"
+  }
+}

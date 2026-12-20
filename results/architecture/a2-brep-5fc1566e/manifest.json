@@ -1,0 +1,68 @@
+{
+  "kernel": "5fc1566e3bd6f9bfc3a16ab130548dceee566bbf",
+  "baseline": "84eabb88c1284bf9684a026b3a2e2ea00bee50cc",
+  "driver": "e8819198fb2b7ebcd64ebc1ff7572d42ea5e1104",
+  "baseline_extension_sha256": "fae626869e492ce6dbfd96203566c650d07872ae428108849eef9d14e37ff799",
+  "source": "SolidGrad synthetic A0 controls, A1 fixtures and deterministic driver inputs. No third-party geometry. Same Linux workspace. Single Rayon and BLAS workers for Python, native trace and sweeps. Standard worker settings for cargo test.",
+  "criteria": "Compare all three controls exactly for spec, topology signature, vertex positions, triangle indices, triangle face IDs, corner normals, attribute triangle indices and STEP. Both revisions produced the same compatibility.json. No timing claim.",
+  "prior_archives": "Pinned at 07a99b0e784cd1fc289564a881db82db53742660. Repeat results/architecture/a1-shared-7c5adf75 and results/architecture/a1-seam-9fbbdeee using their commands, seeds and tolerances. Name CSVs shared_history.csv and rim_probe.csv. The native trace is native-final.json. For motion.json use rim_motion.py and verify the extension hash separately before comparing cases to after.json. Only the binary hash changed in that file.",
+  "replay": "174 single cuts (108 verified, 12 triangle fallbacks included), 80 paired cuts (64 verified, 16 AmbiguousRim), 9 spins, 60 neighbor probes, 10 A0 workloads plus one fallback control, three paired construction memory samples. All archived numeric results and classifications matched.",
+  "commands_per_revision": [
+    "export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 RAYON_NUM_THREADS=1",
+    "maturin develop --release --locked --uv",
+    "PYTHONPATH=. python ../solidgrad-benchmarks/experiments/architecture/brep_compatibility.py > compatibility.json"
+  ],
+  "candidate_commands": [
+    "cargo test --release --locked --no-fail-fast",
+    "PYO3_PYTHON=$(command -v python) cargo check --release --locked --workspace --all-targets",
+    "cargo clippy --release --locked -p solidgrad-brep --no-deps --all-targets -- -D warnings",
+    "python -m pytest -q -rs tests",
+    "python -m pytest -q --tb=short tests/differentiation/test_gradcheck.py::test_sprint4a_sketch_arcs_holes_selective_fillets_patterns_frames tests/integration/test_shared_tool_step.py",
+    "python -m pytest -q -rs --tb=short tests",
+    "python -m benchmarks.gradients.architecture",
+    "python validation/occt/validate_revolved_solids.py target/review/revolved.json",
+    "python validation/occt/void_exchange.py"
+  ],
+  "regressions": {
+    "rust_passed": 1250,
+    "rust_ignored": 5,
+    "step_ignored_rerun_passed": 2,
+    "step_roundtrips": 7,
+    "trace_tests_passed": 1,
+    "occt_solids": 30,
+    "occt_derivative_rows": 42,
+    "pytest_first_passed": 1144,
+    "pytest_first_failed": 1,
+    "pytest_first_skipped": 18,
+    "pytest_repeat_passed": 1145,
+    "pytest_repeat_skipped": 18,
+    "focused_rerun_passed": 3
+  },
+  "notes": "First run during Rust compilation exceeded test_gradcheck.py circular pattern synthesis limit (24.214803 ms vs <15 ms). Unchanged focused and full repeats passed. Skips require the optional joined-bore extension or GPU and nvdiffrast. Two Rust diagnostics and flywheel canary not run. Workspace check repeated after moving the temporary shared_history example out of the source tree.",
+  "versions": {
+    "rust": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "maturin": "1.16.0",
+    "numpy": "2.5.5",
+    "torch": "2.16.0+cpu",
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1"
+  },
+  "sha256": {
+    "history.jsonl": "5df5054da0f5ec8c0f6c4eb4a85ef7c084e9933f50544646133281f63ee70ebe",
+    "native-final.json": "398858196e3926c8b4f571295bd506b448a3088f896a8092bf081e239458d59c",
+    "rim_probe.csv": "5f4be1f942fcfb1739d1c7a089e111c520e6411ba83e8d49796ca017554736b4",
+    "shared_history.csv": "c9dc863925dfecce2b164f2abc1e0063efe9ff17bdac35a9f3a2c6ba9c14b3fa",
+    "neighbors.json": "dadada1379079958255997ce1ec7a48e2b1ad11b243566ef3e2def785af20093",
+    "compatibility.json": "a13af72d66c537054b0a62c2ae788924132fe0a120f44b4731e927fa4ced2baf",
+    "motion.json": "b2cb4ecd6af23b4a014d0a660781a84b5c0ea944ff0610caa4e079db685aba9c",
+    "python/solidgrad/_solidgrad.abi3.so": "79162a775c84da310508fa6bf670e731612de7f8cc0361cd193f1ad6cf85de35",
+    "experiments/architecture/brep_compatibility.py": "e80ec70dcda4e769c0211d86da18bc54b26692bb1e0773c247a8dfa6d08b344f",
+    "experiments/architecture/rim_probe.rs": "a344f99aa2347743334ab662dcabe8c2680aa2561c89d20c513bce8db92e208e",
+    "experiments/architecture/shared_history.rs": "b91b64948302ac55a3657b02fafcfbdde8b07902a23a7d57684a7539ed88f696",
+    "experiments/architecture/rim_motion.py": "f931d2a658581f34b0a81f13d0f434c6ed1164c8ff34f2061a6bfabc9140f8a1",
+    "experiments/architecture/rim_neighbors.py": "ee91dfb9caf36c4e2c35b40717bb1376176f0f6a6d81ef25c065f7318eb92384"
+  }
+}
