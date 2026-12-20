@@ -1,0 +1,7 @@
+rotation_degrees,radius,outcome,min_span
+0,4.9999,accepted,1.9999999999953388e-4
+0,5,refused,
+0,5.0001,refused,
+23,4.9999,accepted,1.9999999999953388e-4
+23,5,refused,
+23,5.0001,refused,

@@ -1,0 +1,159 @@
+{
+  "mesh": [
+    0.854613137904508,
+    2.8641985545124315
+  ],
+  "moments": null,
+  "samples": [
+    {
+      "after_drop_bytes": 0,
+      "cached": {
+        "live_bytes": 170516,
+        "peak_bytes": 722404,
+        "work": {
+          "built_nodes": 0,
+          "checked_rows": 240,
+          "contractions": 2,
+          "full_builds": 0,
+          "local_probes": 0,
+          "moment_columns": 0,
+          "output_probes": 0,
+          "seed_nodes": 0,
+          "surface_comparisons": 0
+        }
+      },
+      "capture": {
+        "live_bytes": 165516,
+        "peak_bytes": 264775,
+        "work": {
+          "built_nodes": 2,
+          "checked_rows": 0,
+          "contractions": 0,
+          "full_builds": 1,
+          "local_probes": 0,
+          "moment_columns": 0,
+          "output_probes": 0,
+          "seed_nodes": 0,
+          "surface_comparisons": 0
+        }
+      },
+      "first": {
+        "live_bytes": 170516,
+        "peak_bytes": 717404,
+        "work": {
+          "built_nodes": 0,
+          "checked_rows": 240,
+          "contractions": 2,
+          "fillet_wall_tests": 312,
+          "full_builds": 0,
+          "local_probes": 0,
+          "moment_columns": 0,
+          "output_probes": 0,
+          "seed_nodes": 3,
+          "surface_comparisons": 0
+        }
+      },
+      "moments": null
+    },
+    {
+      "after_drop_bytes": 0,
+      "cached": {
+        "live_bytes": 170516,
+        "peak_bytes": 722404,
+        "work": {
+          "built_nodes": 0,
+          "checked_rows": 240,
+          "contractions": 2,
+          "full_builds": 0,
+          "local_probes": 0,
+          "moment_columns": 0,
+          "output_probes": 0,
+          "seed_nodes": 0,
+          "surface_comparisons": 0
+        }
+      },
+      "capture": {
+        "live_bytes": 165516,
+        "peak_bytes": 264775,
+        "work": {
+          "built_nodes": 2,
+          "checked_rows": 0,
+          "contractions": 0,
+          "full_builds": 1,
+          "local_probes": 0,
+          "moment_columns": 0,
+          "output_probes": 0,
+          "seed_nodes": 0,
+          "surface_comparisons": 0
+        }
+      },
+      "first": {
+        "live_bytes": 170516,
+        "peak_bytes": 717404,
+        "work": {
+          "built_nodes": 0,
+          "checked_rows": 240,
+          "contractions": 2,
+          "fillet_wall_tests": 312,
+          "full_builds": 0,
+          "local_probes": 0,
+          "moment_columns": 0,
+          "output_probes": 0,
+          "seed_nodes": 3,
+          "surface_comparisons": 0
+        }
+      },
+      "moments": null
+    },
+    {
+      "after_drop_bytes": 0,
+      "cached": {
+        "live_bytes": 170516,
+        "peak_bytes": 722404,
+        "work": {
+          "built_nodes": 0,
+          "checked_rows": 240,
+          "contractions": 2,
+          "full_builds": 0,
+          "local_probes": 0,
+          "moment_columns": 0,
+          "output_probes": 0,
+          "seed_nodes": 0,
+          "surface_comparisons": 0
+        }
+      },
+      "capture": {
+        "live_bytes": 165516,
+        "peak_bytes": 264775,
+        "work": {
+          "built_nodes": 2,
+          "checked_rows": 0,
+          "contractions": 0,
+          "full_builds": 1,
+          "local_probes": 0,
+          "moment_columns": 0,
+          "output_probes": 0,
+          "seed_nodes": 0,
+          "surface_comparisons": 0
+        }
+      },
+      "first": {
+        "live_bytes": 170516,
+        "peak_bytes": 717404,
+        "work": {
+          "built_nodes": 0,
+          "checked_rows": 240,
+          "contractions": 2,
+          "fillet_wall_tests": 312,
+          "full_builds": 0,
+          "local_probes": 0,
+          "moment_columns": 0,
+          "output_probes": 0,
+          "seed_nodes": 3,
+          "surface_comparisons": 0
+        }
+      },
+      "moments": null
+    }
+  ]
+}
