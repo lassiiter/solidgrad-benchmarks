@@ -1,0 +1,35 @@
+{
+  "kernel": "26133613cc4aa8a3e9bd313af994515ee2e1f665",
+  "driver": "c492e83cd839f27e874e7e683fc46efee423ac57",
+  "driver_sha256": "4bf28d3a019ee6e6e8696019e0bc4e88bc5ed0dad977fdb151024b6ef6b9f53c",
+  "build": "maturin develop --release --locked --uv",
+  "extension": "_solidgrad.abi3.so",
+  "extension_sha256": "acfb1f8975e7fefe884701de9cec2afc1b4aa1d2682f78498b8548217521f07f",
+  "rust": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.5.5",
+  "torch": "2.16.0+cpu",
+  "cpu": "AMD EPYC 9V74",
+  "cpu_quota": 4,
+  "commands": [
+    "RAYON_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -m benchmarks.gradients.architecture > controls.json",
+    "RAYON_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 SOLIDGRAD_BOOLEAN_WARN=1 python -c 'from benchmarks.gradients.architecture import control, weights\np=control(\"bool_diff_hole\")\nc=p.capture(p.initial_theta())\nprint(\"capture\",c.signature.as_tuple()[:4],flush=True)\ng,_=c.backward_bytes(weights(c).tobytes())\nprint(\"mesh\",g,flush=True)\nprint(\"moments\",c.plate_moments(),c.plate_moments_jacobian(),flush=True)' > dispatch.txt 2>&1"
+  ],
+  "seeds": "Deterministic dimensions and cosine weights. No random inputs.",
+  "measures": "2 warmups and 15 fresh captures per workload in alternating order. Native timers except for moment_jacobian_wall. Diagnostic reruns outside timing.",
+  "limits": "controls.json limits apply to maximum component error abs(actual-reference)/max(1,abs(reference)). Analytical offset derivatives use moment_jacobian.",
+  "coverage": {
+    "mesh_controls": 3,
+    "plate_controls": 2,
+    "scaling_controls": 7,
+    "failed": 0,
+    "skipped": 0,
+    "refused": 0
+  },
+  "limitations": "Development controls only. Translation sweep is rank one. No retained memory or direct backward work counters. No fillet moments.",
+  "sha256": {
+    "controls.json": "74093d5b6aea51676b973e4e30cedb8341b98b23b44cba8ef977f29dc1957726",
+    "dispatch.txt": "5953210697693045f83c24a8c38d1dd8d88083dc98e0c06f4fe0449b6c24ffe8"
+  }
+}

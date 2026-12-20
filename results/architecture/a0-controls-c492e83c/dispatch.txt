@@ -1,0 +1,5 @@
+SolidGrad boolean: no-op probe — minuend 600.000, removed 75.349, overlap 1350/1728 probes ≈ 75.000, floor 12.000
+SolidGrad boolean: Difference swap gate: flagged=false sphere=false inverted=false wide_cracks=false (gap 0.000000) missed_cut=false doubled=false open=0 over=0
+capture (208, 213, 7, 9)
+mesh [0.12057510195139243, 0.0037654162152942483]
+moments [524.601776313845, 2623.008881569225, 2623.008881569225, 1573.805328941535] [[-75.39822368615503, -376.99111843077515, -376.99111843077515, -226.1946710584651], [0.0, -75.39822368615503, 0.0, 0.0]]
