@@ -1,0 +1,8 @@
+1.5,[true, true, true, true],Ok(())
+4.99,[false, false, false, false],Err(Solve(InconsistentConstraints { residual: 3.0000000000000004 }))
+4.999,[false, false, false, false],Err(Solve(InconsistentConstraints { residual: 3.0000000000000004 }))
+4.9999,[false, false, false, false],Err(Solve(InconsistentConstraints { residual: 3.0000000000000004 }))
+4.99999,build_refused
+4.999999,build_refused
+5,build_refused
+5.0001,build_refused
