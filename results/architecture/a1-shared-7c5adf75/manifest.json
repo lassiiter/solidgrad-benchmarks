@@ -1,0 +1,51 @@
+{
+  "kernel": "7c5adf75f89dda2e07c633da467e20c42dd50027",
+  "driver": "197dba1f6cef63493df561829dc3d6b272a125fd",
+  "source": "Synthetic independent cylindrical through-cuts, SolidGrad shared_tool fixture. No third-party data. Distances in mm, angles in radians.",
+  "seed": 175903,
+  "distribution": "16 uniform draws of r in [0.5,2), x in [2.5,7.5) and spin in [-0.5,0.5). Cycle segments 24,32,64,128. Run aligned, arc -2e-5, arc 2e-5, random spin and arc 5e-7 for each plate. Arc is signed angle times radius.",
+  "criteria": "Compare both cuts to the value-only evaluator including fidelity, names, mesh positions, normals, indices and face IDs exactly. Require matching placement, primitive, station kind, original coordinates and distinct vertices. Analytic center, radius, height, axial parameter, seam and radial errors <= 1e-8 mm. Expect an explicit refusal inside the weld tolerance.",
+  "sweep_counts": {
+    "total": 80,
+    "build_errors": 0,
+    "parity": 80,
+    "verified": 64,
+    "ambiguous_rim": 16,
+    "mismatch": 0,
+    "skipped": 0
+  },
+  "history": "Three paired measurements after two warm-ups of the compiled six-node graph. Ordinary and recorded builds each retain all solids. Resolved phase is relative to the recorded pre-build baseline. Live and peak requested Rust heap bytes exclude stack, allocator overhead and Python. No timing comparison.",
+  "native": "Default path native.json is identical to d7ee695eec98508da2599f293d6c22814706e92e/results/architecture/a1-seam-9fbbdeee/native.json. Ten workloads plus the prism fallback control.",
+  "commands_from_clean_kernel_checkout": [
+    "export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 RAYON_NUM_THREADS=1",
+    "cp ../solidgrad-benchmarks/experiments/architecture/shared_history.rs crates/solidgrad-core/examples/shared_history.rs",
+    "cargo run --release --locked -p solidgrad-core --example shared_history > sweep.csv",
+    "cargo test --release --locked -p solidgrad-core --test shared_tool_history -p solidgrad-booleans --test through_cut_history",
+    "maturin develop --release --locked --uv",
+    "python -m pytest -q tests/differentiation/test_architecture.py",
+    "python -m benchmarks.gradients.architecture > ordinary.json",
+    "cargo build --release --locked -p solidgrad-core --features architecture-trace --example architecture_trace",
+    "target/release/examples/architecture_trace --shared-history > history.jsonl",
+    "python -m benchmarks.gradients.native_trace target/release/examples/architecture_trace > native.json"
+  ],
+  "versions": {
+    "rust": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "maturin": "1.16.0",
+    "numpy": "2.5.5",
+    "torch": "2.16.0+cpu",
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1"
+  },
+  "sha256": {
+    "sweep.csv": "c9dc863925dfecce2b164f2abc1e0063efe9ff17bdac35a9f3a2c6ba9c14b3fa",
+    "history.jsonl": "5df5054da0f5ec8c0f6c4eb4a85ef7c084e9933f50544646133281f63ee70ebe",
+    "ordinary.json": "19a98b261832f76f8e5e852fe7234fe2114f7d45854e93bdc0a8ae414ee29e6b",
+    "experiments/architecture/shared_history.rs": "b91b64948302ac55a3657b02fafcfbdde8b07902a23a7d57684a7539ed88f696",
+    "crates/solidgrad-core/tests/fixtures/shared_tool.json": "0868b1f402578b4ed011af59da3c7e3404726a1e447828f4e6c67caca7666dfc",
+    "python/solidgrad/_solidgrad.abi3.so": "fae626869e492ce6dbfd96203566c650d07872ae428108849eef9d14e37ff799",
+    "native.json": "398858196e3926c8b4f571295bd506b448a3088f896a8092bf081e239458d59c"
+  }
+}
