@@ -1,0 +1,214 @@
+{
+  "kernel": "7d73405529e8d6ed2d372c7b052d9a77251766d6",
+  "baseline": "36fe334871514c83ffcb1124bd49373ec4fa02bd",
+  "benchmarks": "b76fb07cba5a753ddf9ee0703bd5c850bdc66a6b",
+  "source": "Synthetic SolidGrad A0 controls and A3 deterministic shared-tool inputs. No third-party geometry. Existing history and local rules retained as controls.",
+  "commands": [
+    "cargo test --release --locked --offline -p solidgrad-core --test rim_motion -- --nocapture --test-threads=1",
+    "cargo test --release --locked --offline -p solidgrad-core --test rim_parameters -- --nocapture --test-threads=1",
+    "cargo test --release --locked --offline --no-fail-fast",
+    "PYO3_PYTHON=$(command -v python) cargo check --release --workspace --all-targets --locked --offline",
+    "cargo test --release --locked --offline -p solidgrad-core --features architecture-trace --test trace_work --test trace_rim_motion -- --nocapture",
+    "cargo build --release --locked --offline -p solidgrad-core --features architecture-trace --example architecture_trace",
+    "export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 RAYON_NUM_THREADS=1",
+    "target/release/examples/architecture_trace --shared-history > history.jsonl",
+    "python -m benchmarks.gradients.native_trace target/release/examples/architecture_trace > native-final.json",
+    "maturin develop --release --locked --uv",
+    "python -m pytest -q -rs tests",
+    "python -m benchmarks.gradients.architecture",
+    "PYTHONPATH=. python ../solidgrad-benchmarks/experiments/architecture/brep_compatibility.py > compat.json",
+    "python validation/occt/validate_revolved_solids.py target/review/revolved.json",
+    "python validation/occt/void_exchange.py"
+  ],
+  "measurement_commands": [
+    "export RAYON_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1",
+    "python - <<'PY' >input.json\nimport json\nfrom benchmarks.gradients.architecture import control,scaling_programs\np={k:control(k) for k in ('bool_diff_hole','shared_tool')}\np.update(scaling_programs())\nprint(json.dumps({k:[json.loads(v.spec_json),v.initial_theta().tolist()] for k,v in p.items()}))\nPY",
+    "cp ../solidgrad-benchmarks/experiments/architecture/rim_reverse.rs crates/solidgrad-core/examples/",
+    "cargo build --release --locked --offline -p solidgrad-core --example rim_reverse",
+    "target/release/examples/rim_reverse <input.json >timings.json"
+  ],
+  "timing": "Uninstrumented release, isolated after regressions. Three alternating local and shared pairs, two warmups before each block, 15 samples of 12 calls each. Microseconds per call including output disposal. Setup from an existing recorded build. VJP over pre-bound rims with deterministic weights including aggregation. The nine cases are not a full mesh, continuous evaluation or a speed gate.",
+  "controls": "Same case numbers, seed, step sizes and layout event as a3-bind-d636779a. checked.csv, edits.csv and history.jsonl match that archive byte for byte. Full shared objective uses the weights of all four rims. Orbit exercises the rotated offset tool and inherited height.",
+  "extraction": "Take each combined row from rim_motion and remove any test prefix. Absolute errors in order are shared vs sum of local contractions, shared adjoint identity, and shared vs central difference of the whole weighted rim loss. The orbit_sum row is the maximum over five parameter directions. In trace_rim_motion the local and shared rows are for the two branching programs. The chain and shared_chain rows are the seven translation workloads. See the kernel tests for the asserted per-node visit sequences.",
+  "seed": "0xa351d3, 64-bit LCG defined by rim_motion.rs. Three fixed controls then sixteen generated directions. Central steps 1e-4, 1e-5 and 1e-6.",
+  "limits": {
+    "local_difference": 1e-10,
+    "adjoint": 1e-10,
+    "central_loss": 1e-06,
+    "timing_driver_agreement": 1e-09,
+    "per_rim": {
+      "checked_velocity": 1e-09,
+      "checked_contraction": 1e-09,
+      "analytic": 1e-10,
+      "central": 1e-07,
+      "weighted": 1e-06,
+      "adjoint": 1e-10,
+      "position": 1e-08,
+      "min_normalized_determinant": 0.9999999999
+    }
+  },
+  "counts": {
+    "stations": 18642,
+    "analytical_pairs": 57,
+    "central_pairs": 56,
+    "layout_changes": 1,
+    "central_stations": 18276,
+    "orbit_directions": 5,
+    "orbit_stations": 1750
+  },
+  "layout": "The earlier local study found a layout change on seeded case 14 at 1e-4. The base, positive and negative grid counts were 91, 91, 92. The permanent test verifies these counts. Central and weighted are undefined for the changed layout. Both smaller steps passed.",
+  "orbit_sum": 2.649926500453148e-09,
+  "scope": "Only final station positions on fixed-axis independent cuts. Shared graph results do not certify other mesh nodes, normals, continuous moments, replay or event handling. The local scalar count includes placements. Shared scalar counts exclude the recorded geometric operations. Counts are per direction.",
+  "work": {
+    "branches": [
+      {
+        "squared": false,
+        "stations": 348,
+        "local_steps": 6,
+        "shared_scalar_steps": 1,
+        "shared_forward": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "shared_reverse": [
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "gradient": [
+          -0.11679186021130894,
+          -347.99999999999955
+        ]
+      },
+      {
+        "squared": true,
+        "stations": 348,
+        "local_steps": 14,
+        "shared_scalar_steps": 3,
+        "shared_forward": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "shared_reverse": [
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "gradient": [
+          -0.28608046362811784,
+          -1391.9999999999982
+        ]
+      }
+    ],
+    "chains": [
+      {
+        "parameters": 1,
+        "depth": 1,
+        "stations": 200,
+        "local_scalar_steps": 2,
+        "shared_nodes": 5
+      },
+      {
+        "parameters": 1,
+        "depth": 8,
+        "stations": 200,
+        "local_scalar_steps": 16,
+        "shared_nodes": 12
+      },
+      {
+        "parameters": 1,
+        "depth": 32,
+        "stations": 200,
+        "local_scalar_steps": 64,
+        "shared_nodes": 36
+      },
+      {
+        "parameters": 1,
+        "depth": 64,
+        "stations": 200,
+        "local_scalar_steps": 128,
+        "shared_nodes": 68
+      },
+      {
+        "parameters": 8,
+        "depth": 64,
+        "stations": 200,
+        "local_scalar_steps": 128,
+        "shared_nodes": 68
+      },
+      {
+        "parameters": 32,
+        "depth": 64,
+        "stations": 200,
+        "local_scalar_steps": 128,
+        "shared_nodes": 68
+      },
+      {
+        "parameters": 64,
+        "depth": 64,
+        "stations": 200,
+        "local_scalar_steps": 128,
+        "shared_nodes": 68
+      }
+    ],
+    "description": "One solve and transpose per station, no seed visits, surface matching, probes or rebuilds. All graph nodes visited once in each direction. For each chain the total node count includes depth plus the cylinder, initial translation, cube and difference. Direct parameter loads are not scalar steps."
+  },
+  "refusals": "Two coincident seams with independent spin rejected either incompatible direction separately with opposing cap weights and zero weights. The joint and split floating-point neighbors in the A3 rounding control retained opposite validity. Incorrect weight shapes and parameter lengths refused. A3 tilt, stale and near-seam checks retained.",
+  "regressions": {
+    "rust_passed": 1259,
+    "rust_ignored": 5,
+    "trace_tests": 2,
+    "python_passed": 1145,
+    "python_skipped": 18,
+    "occt_solids": 30,
+    "occt_derivative_rows": 42,
+    "step_ignored_rerun_passed": 2,
+    "step_roundtrips": 7
+  },
+  "skips": "Two Rust diagnostics and flywheel canary unrun. Optional joined-bore and GPU nvdiffrast Python tests skipped.",
+  "versions": {
+    "rust": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "maturin": "1.16.0",
+    "numpy": "2.5.5",
+    "torch": "2.16.0+cpu",
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1"
+  },
+  "sha256": {
+    "combined.csv": "1af404804b3fa97682d534ae3549298b1bd1f5acdfbcc4ec5db9e1ade88a45f9",
+    "timings.json": "a285621463bcb64892665dffdebf0308f432fb29c3f888fda327e84233990400",
+    "checked.csv": "38a9538eac514577e5d0e32e0520a95c107bac16f448575c3f986920fa978901",
+    "edits.csv": "5def37713cb46fcd646d3ec08f93ad489da3d8ab23739fb825ee73c1df0fd736",
+    "history.jsonl": "7a11bf5666245a14b9b5a74b021e708298717324e7c479dd0e5b64d86f5ab9e7",
+    "compat.json": "a13af72d66c537054b0a62c2ae788924132fe0a120f44b4731e927fa4ced2baf",
+    "native-final.json": "398858196e3926c8b4f571295bd506b448a3088f896a8092bf081e239458d59c",
+    "input.json": "8f08c2f2db78be3e037658deff36525cc4f48d6c7a73932ae2bf97d9741138a8",
+    "python/solidgrad/_solidgrad.abi3.so": "6d1608afe81683b4b365546be8484dc18c52827981c01750e31e8748613ac06e",
+    "crates/solidgrad-core/tests/fixtures/shared_tool.json": "0868b1f402578b4ed011af59da3c7e3404726a1e447828f4e6c67caca7666dfc",
+    "crates/solidgrad-core/tests/rim_parameters.rs": "43b558a5d9a09f06e35d11df6d260aa975ec241a9e5c89e8478786cfbc8cd83d",
+    "crates/solidgrad-core/tests/rim_motion.rs": "c007e3d2c3a3bceab2f1a3367ecfd9dd795fe2ec7b4989a138c387eb6092c28b",
+    "crates/solidgrad-core/tests/trace_rim_motion.rs": "2cd35a909d6feddd34c54300f97b1875df6397a4e2f31ac0248ad60578f64b0e",
+    "crates/solidgrad-core/src/program/rim_motion/graph.rs": "8f78ee580e734b79b731b080bcbf13e320f87ccf89d43f90e990a6fe23f205c7",
+    "crates/solidgrad-core/src/program/rim_motion/parameters.rs": "836ab70914e7ea16b2f92963a6ba3181d5400cb3df539c0d3439edc3d1a182a2",
+    "crates/solidgrad-core/src/program/linear.rs": "8e52e7a516f070d8729ef67c88985118d173b436348f02a6bca4e23c79aad1e5",
+    "experiments/architecture/brep_compatibility.py": "e80ec70dcda4e769c0211d86da18bc54b26692bb1e0773c247a8dfa6d08b344f",
+    "experiments/architecture/rim_reverse.rs": "e6a75458d1228d456a3d5c104bf3956591354f6bb47ef268323cfb3f60e7e575"
+  }
+}
