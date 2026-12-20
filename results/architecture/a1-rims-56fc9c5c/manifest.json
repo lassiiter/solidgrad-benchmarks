@@ -1,0 +1,42 @@
+{
+  "kernel": "56fc9c5cb7c2c545520334022070f8138b39f374",
+  "driver": "df11de66839996142d6e459ccec2b0d7f791d28c",
+  "source": "Deterministic synthetic SolidGrad plate and cutter. No third-party inputs or random seed. Inputs and errors in mm. arc is signed radius times cutter spin in radians.",
+  "commands_from_clean_kernel_checkout": [
+    "cp ../solidgrad-benchmarks/experiments/architecture/rim_probe.rs crates/solidgrad-booleans/examples/rim_probe.rs",
+    "RAYON_NUM_THREADS=1 cargo run --release --locked -p solidgrad-booleans --example rim_probe > sweep.csv",
+    "cargo test --release --locked -p solidgrad-booleans --test through_cut_history"
+  ],
+  "rust": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "sha256": {
+    "experiments/architecture/rim_probe.rs": "a344f99aa2347743334ab662dcabe8c2680aa2561c89d20c513bce8db92e208e",
+    "sweep.csv": "6eb47c5b0729f1acd8ed957727ae1c46a58a5848263bbe27e2d198bfd17b0151",
+    "target/release/examples/rim_probe": "e29452c81961263ab57dda206b8e00cdbb3e47df6b4964eb99d57bf07b5187bf",
+    "crates/solidgrad-booleans/tests/through_cut_history.rs": "cb5c0b7472b24507c867d1d7380c2a91f78d650d445f2afe417d0f209fbd567e"
+  },
+  "limits": "Exact mesh vertex, normal, face ID and triangle equality and equality of selected report fields between ordinary and recorded builds. For verified histories require analytic fidelity, one seam endpoint per rim and maximum position error <= 1e-8 mm against the prescribed plane, cylinder, seam, center, radius and axial parameter. No derivative, performance or valid-solid claim.",
+  "counts": {
+    "total": 174,
+    "skipped": 0,
+    "same": 174,
+    "fidelity": {
+      "Analytic": 134,
+      "TriangleSoup": 40
+    },
+    "history": {
+      "verified": 48,
+      "AmbiguousRim": 85,
+      "InvalidResult": 40,
+      "UnsupportedCut": 1
+    },
+    "reason": {
+      "none": 134,
+      "watertightness-swap": 40
+    },
+    "verified_points": 14216
+  },
+  "verified_max_mm": 1.7763568394002505e-15,
+  "scope": "138 seam cases at 1 mm axial overhang and 36 axial cases at zero spin. Deliberate oversampling near contact. Blanks indicate unavailable history metrics. History refusal is separate from Boolean failure. Re-run with default repair settings."
+}
