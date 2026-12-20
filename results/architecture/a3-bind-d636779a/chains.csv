@@ -1,0 +1,8 @@
+test,parameters,depth,stations,scalar_forward,scalar_reverse
+chain,1,1,200,2,2
+chain,1,8,200,16,16
+chain,1,32,200,64,64
+chain,1,64,200,128,128
+chain,8,64,200,128,128
+chain,32,64,200,128,128
+chain,64,64,200,128,128

@@ -1,0 +1,103 @@
+{
+  "kernel": "d636779a5944aea06967b19eb0f406c0492b853c",
+  "baseline": "9449ccae88380013b6658ed74c36b43f31ce0294",
+  "benchmarks": "5b1695c6f643bf60675a503aef437fae00440c10",
+  "source": "Synthetic SolidGrad shared-tool program, no third-party geometry. The driver is the kernel integration test at the recorded revision.",
+  "commands": [
+    "cargo test --release --locked --offline -p solidgrad-core --test rim_motion -- --nocapture --test-threads=1",
+    "cargo test --release --locked --offline -p solidgrad-core --test rim_parameters -- --nocapture --test-threads=1",
+    "cargo test --release --locked --offline --no-fail-fast",
+    "PYO3_PYTHON=$(command -v python) cargo check --release --workspace --all-targets --locked --offline",
+    "cargo test --release --locked --offline -p solidgrad-core --features architecture-trace --test trace_work --test trace_rim_motion -- --nocapture",
+    "cargo build --release --locked --offline -p solidgrad-core --features architecture-trace --example architecture_trace",
+    "export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 RAYON_NUM_THREADS=1",
+    "target/release/examples/architecture_trace --shared-history > history.jsonl",
+    "python -m benchmarks.gradients.native_trace target/release/examples/architecture_trace > native-final.json",
+    "maturin develop --release --locked --uv",
+    "python -m pytest -q -rs tests",
+    "python -m benchmarks.gradients.architecture",
+    "PYTHONPATH=. python ../solidgrad-benchmarks/experiments/architecture/brep_compatibility.py > compat.json",
+    "python validation/occt/validate_revolved_solids.py target/review/revolved.json",
+    "python validation/occt/void_exchange.py"
+  ],
+  "extraction": "Save the seven chain rows from trace_rim_motion in chains.csv. The orbit row from rim_parameters holds station comparisons, worst analytic, fresh point and fresh weighted errors respectively. From the first command save rows from checked, through end-of-line in checked.csv and rows starting at edit, or layout, in edits.csv with the supplied headers. Station counts cover all four rims. Velocity errors are maximum Euclidean norms. Contraction is the absolute error for the entire weighted sum. Weighted and adjoint columns are maximum absolute errors across rims.",
+  "seed": "0xa351d3, 64-bit LCG defined by rim_motion.rs. Three fixed controls then sixteen generated directions. Central steps 1e-4, 1e-5 and 1e-6.",
+  "limits": {
+    "checked_velocity": 1e-09,
+    "checked_contraction": 1e-09,
+    "analytic": 1e-10,
+    "central": 1e-07,
+    "weighted": 1e-06,
+    "adjoint": 1e-10,
+    "position": 1e-08,
+    "min_normalized_determinant": 0.9999999999
+  },
+  "counts": {
+    "checked_directions": 4,
+    "checked_stations": 1312,
+    "edit_sweep_builds": 133,
+    "case_steps": 57,
+    "analytic_stations": 18642,
+    "adjoints": 228,
+    "comparable_pairs": 56,
+    "central_stations": 18276,
+    "weighted": 224,
+    "layout_events": 1
+  },
+  "layout": "The earlier local study found a layout change on seeded case 14 at 1e-4. The base, positive and negative grid counts were 91, 91, 92. The permanent test verifies these counts. Central and weighted are undefined for the changed layout. Both smaller steps passed.",
+  "orbit": {
+    "steps": [
+      1e-05
+    ],
+    "parameters": 5,
+    "stations": 1750,
+    "weighted": 20,
+    "worst_analytic": 1.4655364458042814e-15,
+    "worst_central": 1.5595604371684242e-10,
+    "worst_weighted": 1.332530530362419e-09
+  },
+  "rounding": "Before the fix, transposing the spin constraint of (3a - b) degrees and taking its dot product with (0.3,3*0.3) refused a legal motion. The adjacent (0.3,0.9) passed with a null loss despite a nonzero forward spin. Both outcomes were reproduced, then corrected by evaluating that constraint in forward order.",
+  "scope": "One restricted local adapter per rim. Compares parameter JVP and VJP to the explicit-rate tests of 5ab78374. The gradient is withheld for variable spin on welded stations unless spin is structurally constant. No claim about shared graph traversal, arbitrary scalar expressions, tilt or the public Python gradient path.",
+  "refusals": "Rims from identical and edited rebuilds, parameterized tilt at zero and an absolute value in the spin expression all refused binding. Both directions rejected tangent, almost tangent and displaced caps and incompatible spin on welded stations with nonzero or canceled weights. Two close seams and a coincident tool end refused history binding. No graph-wide propagation or reused captures tested.",
+  "work": "Recorded build with 6 nodes. Local JVP and VJP over 4 rims with two contractions per pullback. Observed 348 forward solves, 348 transposes, zero seed visits, comparisons, probes or rebuilds. Default A0 work and heap data equal a1-seam-9fbbdeee/native.json. Relative to a1-shared-7c5adf75/history.jsonl, retaining the two parameters adds 16 bytes to recorded live and resolved live and peak bytes. Seven separate translation chains each required 200 solves and 200 transposes plus twice the transform depth in forward and reverse scalar steps. No probes, reconstructions or seed visits, one local sweep per rim. Compatibility equal a2-brep-5fc1566e/compatibility.json. No timing claim.",
+  "regressions": {
+    "rust_passed": 1258,
+    "rust_ignored": 5,
+    "trace_tests": 2,
+    "python_passed": 1145,
+    "python_skipped": 18,
+    "occt_solids": 30,
+    "occt_derivative_rows": 42,
+    "step_ignored_rerun_passed": 2,
+    "step_roundtrips": 7
+  },
+  "skips": "Two Rust diagnostics and flywheel canary unrun. Optional joined-bore and GPU nvdiffrast Python tests skipped.",
+  "versions": {
+    "rust": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "maturin": "1.16.0",
+    "numpy": "2.5.5",
+    "torch": "2.16.0+cpu",
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1"
+  },
+  "sha256": {
+    "checked.csv": "38a9538eac514577e5d0e32e0520a95c107bac16f448575c3f986920fa978901",
+    "edits.csv": "5def37713cb46fcd646d3ec08f93ad489da3d8ab23739fb825ee73c1df0fd736",
+    "chains.csv": "c009d0233a929892fef5e2dc1a684aed4f43b62f3b6fc9f55abb02867632837a",
+    "compat.json": "a13af72d66c537054b0a62c2ae788924132fe0a120f44b4731e927fa4ced2baf",
+    "history.jsonl": "7a11bf5666245a14b9b5a74b021e708298717324e7c479dd0e5b64d86f5ab9e7",
+    "native-final.json": "398858196e3926c8b4f571295bd506b448a3088f896a8092bf081e239458d59c",
+    "python/solidgrad/_solidgrad.abi3.so": "0966375520f3dc414142576afe5f49426e88edbe9bca613100519b2b25b61d1a",
+    "crates/solidgrad-core/tests/rim_parameters.rs": "9791c79ac77984b0d6fbaa104d6f0dc8913ae7eba4f7abdc4b9f7c03703888fa",
+    "crates/solidgrad-core/src/program/rim_motion/parameters.rs": "36d30d575b2a29a2140a2f30926faf3304b8a45c193eb79e5049a40c0ec9e105",
+    "crates/solidgrad-core/src/program/linear.rs": "7677b56df3906b70a1dcd729ce7e43c2257ce406c1269d514bf427d6e7c09c5d",
+    "crates/solidgrad-core/tests/fixtures/shared_tool.json": "0868b1f402578b4ed011af59da3c7e3404726a1e447828f4e6c67caca7666dfc",
+    "crates/solidgrad-core/tests/rim_motion.rs": "9960f90513f32c66422a38d86eba9cb21eec36687d1c63633faeb9d51fc05e91",
+    "crates/solidgrad-core/tests/trace_rim_motion.rs": "72e7fc47228bc2d76f5a2948e13d525a3474199260c10b8e549291b5346ce11b",
+    "crates/solidgrad-core/src/program/rim_motion.rs": "e48a545af1c14fcfae1d0a3237fecaf83fb03efa7186aedadb4db24cd742f136",
+    "experiments/architecture/brep_compatibility.py": "e80ec70dcda4e769c0211d86da18bc54b26692bb1e0773c247a8dfa6d08b344f"
+  }
+}
