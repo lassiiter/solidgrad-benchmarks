@@ -1,0 +1,550 @@
+{
+  "unchanged": 11,
+  "unique": 428,
+  "old": {
+    "original": {
+      "n": 40,
+      "paired": 6,
+      "inverted": [
+        26
+      ],
+      "max_center": 4.399327847210305e-07,
+      "median_relative": 1.1102230246251565e-16,
+      "max_relative": 2.0000000152371475,
+      "world_magnitude": [],
+      "any_magnitude": [],
+      "worst_world": 3.728116126922032e-08,
+      "worst_any": 5.743053343998383e-08
+    },
+    "neighbors": {
+      "n": 56,
+      "paired": 28,
+      "inverted": [
+        44,
+        48,
+        49,
+        52,
+        59,
+        60,
+        63,
+        64,
+        66
+      ],
+      "max_center": 7.619171013430194e-07,
+      "median_relative": 1.5902819283653002e-08,
+      "max_relative": 2.0000000186966282,
+      "world_magnitude": [
+        71,
+        85
+      ],
+      "any_magnitude": [
+        71,
+        85
+      ],
+      "worst_world": 0.00010555515794719028,
+      "worst_any": 0.00010555515794719028
+    },
+    "x_rotations": {
+      "n": 100,
+      "paired": 41,
+      "inverted": [
+        102,
+        103,
+        104,
+        105,
+        110,
+        151,
+        154,
+        163,
+        173
+      ],
+      "max_center": 4.5174659197325825e-07,
+      "median_relative": 3.599106512819361e-09,
+      "max_relative": 2.0000001116370667,
+      "world_magnitude": [
+        125
+      ],
+      "any_magnitude": [
+        125
+      ],
+      "worst_world": 0.0006947113842299402,
+      "worst_any": 0.0006947113842299402
+    },
+    "three_angles": {
+      "n": 240,
+      "paired": 75,
+      "inverted": [
+        213,
+        218,
+        285,
+        315,
+        390
+      ],
+      "max_center": 7.770122028152743e-07,
+      "median_relative": 1.4686787896955877e-09,
+      "max_relative": 2.000000004888706,
+      "world_magnitude": [
+        272,
+        323
+      ],
+      "any_magnitude": [
+        220,
+        232,
+        260,
+        264,
+        272,
+        284,
+        323,
+        338,
+        414
+      ],
+      "worst_world": 0.000363975600540023,
+      "worst_any": 0.0008102227601680667
+    },
+    "all": {
+      "n": 436,
+      "paired": 150,
+      "inverted": [
+        26,
+        44,
+        48,
+        49,
+        52,
+        59,
+        60,
+        63,
+        64,
+        66,
+        102,
+        103,
+        104,
+        105,
+        110,
+        151,
+        154,
+        163,
+        173,
+        213,
+        218,
+        285,
+        315,
+        390
+      ],
+      "max_center": 7.770122028152743e-07,
+      "median_relative": 2.05168676492562e-09,
+      "max_relative": 2.0000001116370667,
+      "world_magnitude": [
+        71,
+        85,
+        125,
+        272,
+        323
+      ],
+      "any_magnitude": [
+        71,
+        85,
+        125,
+        220,
+        232,
+        260,
+        264,
+        272,
+        284,
+        323,
+        338,
+        414
+      ],
+      "worst_world": 0.0006947113842299402,
+      "worst_any": 0.0008102227601680667
+    },
+    "paired": {
+      "n": 150,
+      "paired": 150,
+      "inverted": [
+        103,
+        105,
+        110,
+        151,
+        163,
+        173,
+        315
+      ],
+      "max_center": 7.770122028152743e-07,
+      "median_relative": 1.3429812317777845e-08,
+      "max_relative": 2.0000001116370667,
+      "world_magnitude": [
+        71,
+        85,
+        125,
+        272,
+        323
+      ],
+      "any_magnitude": [
+        71,
+        85,
+        125,
+        220,
+        232,
+        260,
+        264,
+        272,
+        284,
+        323,
+        338,
+        414
+      ],
+      "worst_world": 0.0006947113842299402,
+      "worst_any": 0.0008102227601680667
+    },
+    "ordinary": {
+      "n": 286,
+      "paired": 0,
+      "inverted": [
+        26,
+        44,
+        48,
+        49,
+        52,
+        59,
+        60,
+        63,
+        64,
+        66,
+        102,
+        104,
+        154,
+        213,
+        218,
+        285,
+        390
+      ],
+      "max_center": 2.3841857925706123e-07,
+      "median_relative": 8.360757641767691e-10,
+      "max_relative": 2.0000000186966282,
+      "world_magnitude": [],
+      "any_magnitude": [],
+      "worst_world": 2.626922190884784e-08,
+      "worst_any": 2.626922190884784e-08
+    }
+  },
+  "new": {
+    "original": {
+      "n": 40,
+      "paired": 6,
+      "inverted": [],
+      "max_center": 4.399327847210305e-07,
+      "median_relative": 1.1102230246251565e-16,
+      "max_relative": 5.743053343998383e-08,
+      "world_magnitude": [],
+      "any_magnitude": [],
+      "worst_world": 3.728116126922032e-08,
+      "worst_any": 5.743053343998383e-08
+    },
+    "neighbors": {
+      "n": 56,
+      "paired": 28,
+      "inverted": [],
+      "max_center": 7.619171013430194e-07,
+      "median_relative": 7.962809078776445e-09,
+      "max_relative": 9.542471679502285e-08,
+      "world_magnitude": [
+        71,
+        85
+      ],
+      "any_magnitude": [
+        71,
+        85
+      ],
+      "worst_world": 0.00010555511889820401,
+      "worst_any": 0.00010555511889820401
+    },
+    "x_rotations": {
+      "n": 100,
+      "paired": 41,
+      "inverted": [],
+      "max_center": 4.5174659198308357e-07,
+      "median_relative": 2.6329260438551216e-09,
+      "max_relative": 1.1163706692407516e-07,
+      "world_magnitude": [
+        125
+      ],
+      "any_magnitude": [
+        125
+      ],
+      "worst_world": 0.0006947114142288324,
+      "worst_any": 0.0006947114142288324
+    },
+    "three_angles": {
+      "n": 240,
+      "paired": 75,
+      "inverted": [],
+      "max_center": 7.770122028152741e-07,
+      "median_relative": 1.3524028563693946e-09,
+      "max_relative": 1.2170105989639524e-07,
+      "world_magnitude": [
+        272,
+        323
+      ],
+      "any_magnitude": [
+        220,
+        232,
+        260,
+        264,
+        272,
+        284,
+        323,
+        338,
+        414
+      ],
+      "worst_world": 0.00036397558816947395,
+      "worst_any": 0.0008102227601680667
+    },
+    "all": {
+      "n": 436,
+      "paired": 150,
+      "inverted": [],
+      "max_center": 7.770122028152741e-07,
+      "median_relative": 1.9033582487892886e-09,
+      "max_relative": 1.2170105989639524e-07,
+      "world_magnitude": [
+        71,
+        85,
+        125,
+        272,
+        323
+      ],
+      "any_magnitude": [
+        71,
+        85,
+        125,
+        220,
+        232,
+        260,
+        264,
+        272,
+        284,
+        323,
+        338,
+        414
+      ],
+      "worst_world": 0.0006947114142288324,
+      "worst_any": 0.0008102227601680667
+    },
+    "paired": {
+      "n": 150,
+      "paired": 150,
+      "inverted": [],
+      "max_center": 7.770122028152741e-07,
+      "median_relative": 1.2455068365557764e-08,
+      "max_relative": 1.2170105989639524e-07,
+      "world_magnitude": [
+        71,
+        85,
+        125,
+        272,
+        323
+      ],
+      "any_magnitude": [
+        71,
+        85,
+        125,
+        220,
+        232,
+        260,
+        264,
+        272,
+        284,
+        323,
+        338,
+        414
+      ],
+      "worst_world": 0.0006947114142288324,
+      "worst_any": 0.0008102227601680667
+    },
+    "ordinary": {
+      "n": 286,
+      "paired": 0,
+      "inverted": [],
+      "max_center": 2.384185792570612e-07,
+      "median_relative": 7.645727384542056e-10,
+      "max_relative": 2.6041104161933504e-08,
+      "world_magnitude": [],
+      "any_magnitude": [],
+      "worst_world": 2.626922190884784e-08,
+      "worst_any": 2.626922190884784e-08
+    }
+  },
+  "variants": {
+    "base": {
+      "n": 196,
+      "failed": [
+        26,
+        44,
+        48,
+        49,
+        52,
+        59,
+        60,
+        63,
+        64,
+        66,
+        102,
+        103,
+        104,
+        105,
+        110,
+        151,
+        154,
+        163,
+        173
+      ]
+    },
+    "seam": {
+      "n": 186,
+      "failed": [
+        25,
+        26,
+        27,
+        52,
+        53,
+        64,
+        66,
+        67,
+        102,
+        103,
+        104,
+        105,
+        110,
+        151,
+        163,
+        173
+      ]
+    },
+    "cyl": {
+      "n": 186,
+      "failed": []
+    },
+    "cyl_seam": {
+      "n": 186,
+      "failed": []
+    },
+    "cap": {
+      "n": 186,
+      "failed": []
+    },
+    "cap_seam": {
+      "n": 186,
+      "failed": []
+    }
+  },
+  "boundary": {
+    "n": 108,
+    "changed": 36,
+    "worst": 1.9886434721172463e-09,
+    "center": 5.968256230743675e-08
+  },
+  "diagnostic": {
+    "world_actual_default": {
+      "n": 12,
+      "miss": 5,
+      "worst": 0.0006947114142288324
+    },
+    "world_actual_1e-07": {
+      "n": 12,
+      "miss": 12,
+      "worst": 2.7151675118797236e-05
+    },
+    "world_actual_1e-12": {
+      "n": 12,
+      "miss": 5,
+      "worst": 3.1233512943540376e-05
+    },
+    "world_actual_1e-14": {
+      "n": 12,
+      "miss": 5,
+      "worst": 3.124627419848203e-05
+    },
+    "world_near_default": {
+      "n": 12,
+      "miss": 0,
+      "worst": 1.1027151969322802e-07
+    },
+    "world_near_1e-07": {
+      "n": 12,
+      "miss": 12,
+      "worst": 4.217381974980228e-06
+    },
+    "world_near_1e-12": {
+      "n": 12,
+      "miss": 0,
+      "worst": 1.1025987700641338e-07
+    },
+    "world_near_1e-14": {
+      "n": 12,
+      "miss": 0,
+      "worst": 1.1027161539445274e-07
+    },
+    "local_actual_default": {
+      "n": 12,
+      "miss": 0,
+      "worst": 1.2170105989639524e-07
+    },
+    "local_actual_1e-07": {
+      "n": 12,
+      "miss": 12,
+      "worst": 4.2288114794342135e-06
+    },
+    "local_actual_1e-12": {
+      "n": 12,
+      "miss": 0,
+      "worst": 1.216894172095806e-07
+    },
+    "local_actual_1e-14": {
+      "n": 12,
+      "miss": 0,
+      "worst": 1.2170115515353075e-07
+    },
+    "local_near_default": {
+      "n": 12,
+      "miss": 0,
+      "worst": 1.2170105989639524e-07
+    },
+    "local_near_1e-07": {
+      "n": 12,
+      "miss": 12,
+      "worst": 4.2288114794342135e-06
+    },
+    "local_near_1e-12": {
+      "n": 12,
+      "miss": 0,
+      "worst": 1.216894172095806e-07
+    },
+    "local_near_1e-14": {
+      "n": 12,
+      "miss": 0,
+      "worst": 1.2170115515353075e-07
+    }
+  },
+  "cost": {
+    "old0": {
+      "median_us": 34.8835,
+      "median_bytes": 5750.0,
+      "binary": "1c8dc58a75ba211e4e19040640e76183e3819841e3dcdf030f817b738de0ccf0"
+    },
+    "old1": {
+      "median_us": 34.638,
+      "median_bytes": 5750.0,
+      "binary": "1c8dc58a75ba211e4e19040640e76183e3819841e3dcdf030f817b738de0ccf0"
+    },
+    "new0": {
+      "median_us": 35.3745,
+      "median_bytes": 5750.0,
+      "binary": "543d363cb993e3bb444f0c0e75f7ecf11d044175ea1163014b7f737a9ed9999e"
+    },
+    "new1": {
+      "median_us": 34.548,
+      "median_bytes": 5750.0,
+      "binary": "543d363cb993e3bb444f0c0e75f7ecf11d044175ea1163014b7f737a9ed9999e"
+    }
+  }
+}
