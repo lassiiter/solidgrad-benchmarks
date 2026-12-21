@@ -1,0 +1,237 @@
+{
+  "kernel": "42ba75b9be7cb1354cb9f052eeb8e1b963c96ad1",
+  "benchmarks": "d86790020a3cf15cd700909a45606384e1aa6c00",
+  "source": "v1.151 diagnostics. All data are synthetic SolidGrad exports or edits of those exports. No native code changes. Development data only. The 78 finished placements are the successfully constructed subset of 140 moved last. The 337-row screen reuses the frozen native construction ledger including 191 failed builds.",
+  "criteria": "Preserve the 438 valid native imports. Reduce the 15 physical inverse misses without losing any passing case. Maximum error 1e-8 per component relative to max(1,absolute reference) after dividing by scale to power 3, 4 or 5. Order V Mx My Mz Ixx Iyy Izz Ixy Ixz Iyz. Signed face check and local diagnostics never count toward this gate. Compare quadrature orders 16 and 32 at 1e-10. Distances in design-scale units unless specified.",
+  "methods": "STEP SURFACE_CURVE with CURVE_3D as master. Plane variants omit 192 reverse-sense circle uses. Skip B-spline walls. Constant assumes an axial rail intentionally. Probe offsets are diagnostic negative controls. For each oriented edge map vertices exactly and match faces by incidence. Sample 17 parameters including endpoints. Compare lifted UV to the 3D edge, then the two lifts to each other. ab and ba are sampled directed minima from a bounded tangent iteration starting at the same parameter, also testing endpoints. inner excludes the source ends. Independent radial distance at the chord midpoint checks the worst baseline gap. Not a global Hausdorff certificate.",
+  "terms": "Face terms in flux files are signed area vector, volume, three first moments and the upper triangle of the raw second moment tensor about (10,7.5,5) in normalized coordinates. Each integral uses the divergence theorem with exact integration on the V ruling. Flux uses the mid-V primitive, base starts from minimum V, origin changes the divergence center to zero. Centre the completed tensor before comparing. Closure is the sum of the signed area vectors.",
+  "seeds": {
+    "short_faces": 145,
+    "signed_offsets": 148,
+    "rotations": 1481
+  },
+  "costs": "Repeat six separate and six interleaved rounds on 22 captured exports using the same two binaries as v1.151. 31 timings after four warmups separate and five paired. The prototypes edit STEP text after export and are excluded.",
+  "limitations": "No production fix. Explicit wall traces preserve the 15 misses and increase the worst endpoint gap. The 32 replacement arcs reduce the largest sampled gap but worsen some physical results. See summary for all comparisons. Arc neighbor and axis sha and same fields describe the original native file before editing. The 191 construction failures, five distant tilted cylinder volume discrepancies, 80 oblique misses and unsupported mapped items remain open.",
+  "checks": "Reran short rim integration (32 passed), synthetic IDR compatibility, native export, orientation, placements, reader, signed and rotation controls. See matched for byte comparisons. Reuse the v1.151 full Rust, Python, gradient, A5 and replay results on identical native builds. No rerun of those full suites.",
+  "instructions": "Use a dedicated kernel checkout with installed validation dependencies, Rust cache and sibling evidence repo at this publication. First command replays saved measurements alone. For full regeneration, install the baseline wheel into the scratch baseline directory, then use the recorded kernel. setup.sh loads prior data and drivers. The archived measurements used the matching prebuilt reader from the previous checkpoint. Timings vary.",
+  "commands": [
+    "o=../solidgrad-benchmarks/results/architecture/a6-pcurve-42ba75b9",
+    "python \"$o/audit.py\" | diff \"$o/summary.json\" -",
+    "t=target/review/a6-pcurve",
+    "mkdir -p \"$t\"",
+    "cp \"$o/\"*.{py,sh} \"$t/\"",
+    "git switch --detach eafde4a375994ca3343d1fd7cbc438ac9b92fa30",
+    "maturin build --release --locked --offline --out \"$t/wheels\" -i \"$(command -v python)\"",
+    "uv pip install --offline --no-deps --target \"$t/baseline\" \"$t\"/wheels/*.whl",
+    "git switch --detach 42ba75b9be7cb1354cb9f052eeb8e1b963c96ad1",
+    "maturin develop --release --locked --uv",
+    "bash \"$t/replay.sh\" \"$t/baseline\""
+  ],
+  "versions": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "rust": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+    "maturin": "1.16.0",
+    "numpy": "2.5.5",
+    "torch": "2.16.0+cpu",
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mpmath": "1.3.0"
+  },
+  "matched": {
+    "after": {
+      "sha256": "f5961ac7cc3866c04f93e55ed839cce429bae158d43b9eec51eba22019ebf67f",
+      "rows": 337,
+      "origin": "results/architecture/a6-cap-frames-e76135fb/after.jsonl.gz"
+    },
+    "before": {
+      "sha256": "dc10c5940595c9ad0a4c7fcf52100d77de0f45002f0bf9fd60f7d9ef88965423",
+      "rows": 337,
+      "origin": "results/architecture/a6-local-1c54c472/after.jsonl.gz"
+    },
+    "pre-stations": {
+      "sha256": "7f8f165d2c42d07fc0a08afce8d3054ac99bbc0fef801e371c371a0cb888f9f6",
+      "rows": 337,
+      "origin": "results/architecture/a6-stations-d25265e2/before.jsonl.gz"
+    },
+    "edges": {
+      "sha256": "235d702ffeaecc539246c89928597ad4ba26535bdcae358ead7bacf90453644b",
+      "rows": 169,
+      "origin": "results/architecture/a6-frame-ecd83056/after-edges.jsonl.gz"
+    },
+    "tilt": {
+      "sha256": "1f48304b44d527b73b0e4f6ccc4d116c82b445d9b5a6bf44dfae673468a2327c",
+      "rows": 436,
+      "origin": "results/architecture/a6-tilt-4b954a88/new.jsonl.gz"
+    },
+    "boundary": {
+      "sha256": "527030479f55dcbed521ada9694a64d7f896f3a5d3b1a3fc197ede420280b1dd",
+      "rows": 108,
+      "origin": "results/architecture/a6-tilt-4b954a88/boundary-new.jsonl.gz"
+    },
+    "input": {
+      "sha256": "f5c3515a5787adb1928e73f076282ea5e735086ddd3c565adfa1cd6f8028dd72",
+      "rows": 384,
+      "origin": "results/architecture/a6-strips-0f596bdf/input.jsonl.gz"
+    },
+    "neighbor": {
+      "sha256": "55b966c9573e1f437eed08c14c08bc96e2d5a2527df5599dbb680e28e4db7e56",
+      "rows": 48,
+      "origin": "results/architecture/a6-cap-frames-e76135fb/neighbor.jsonl.gz"
+    },
+    "sample-new": {
+      "sha256": "d948c9582b3dbe689b3881bb1d4d0661e08f63e0eb39a6fedf71014e0a5935a7",
+      "rows": 160,
+      "origin": "results/architecture/a6-cap-frames-e76135fb/sample-new.jsonl.gz"
+    },
+    "axes-new": {
+      "sha256": "31e718d4901c1e1ac8461247cee714dfea9cce752b1917333b9074177d61bf0a",
+      "rows": 80,
+      "origin": "results/architecture/a6-cap-frames-e76135fb/axes-new.jsonl.gz"
+    },
+    "placements": {
+      "sha256": "d8500547104847f89c6e932ed502c6842dcdba7f51096b64df29c6f2e52c174a",
+      "rows": 78,
+      "origin": "results/architecture/a6-cap-frames-e76135fb/placements.jsonl.gz"
+    },
+    "rotation-new": {
+      "sha256": "e62d3df12755aba9cd3c486cb930ceab715d0b2c476ef3a6b1d67ddcb4f66cd9",
+      "rows": 80,
+      "origin": "results/architecture/a6-local-1c54c472/rotation-new.jsonl.gz"
+    },
+    "supports-new": {
+      "sha256": "828b0420dbc2266b1284a21c3489f89a2c4c45e9161a735284a264f63259238c",
+      "rows": 22,
+      "origin": "results/architecture/a6-local-1c54c472/supports-new.jsonl.gz"
+    },
+    "oriented": {
+      "sha256": "dd60cc27eeb5eb0e31e4d979d2e87c13b42ae83afd8dfe47136e9307bf7ce5db",
+      "rows": 80,
+      "origin": "results/architecture/a6-local-1c54c472/oriented.jsonl.gz"
+    },
+    "oriented-read": {
+      "sha256": "9cbe726402c8849ee5f8941bc8422d4cceb062bbc1ac2e615b732e4cc773d5f5",
+      "rows": 160,
+      "origin": "results/architecture/a6-local-1c54c472/oriented-read.jsonl.gz"
+    },
+    "new": {
+      "sha256": "06b68a7256432730ca151e5437c967b67fefbd63071bbdd12fbb8035bb75a45a",
+      "rows": 390,
+      "origin": "results/architecture/a6-local-1c54c472/new.jsonl.gz"
+    },
+    "programs": {
+      "sha256": "affc0a0a43d378a396da40c576925ac7b9a2099d574943352c1e2426b09fcaf2",
+      "rows": 337,
+      "origin": "results/architecture/a6-closure-a0b5f546/programs.jsonl.gz"
+    },
+    "control": {
+      "sha256": "31f58eedcb651854fc951f48aeb2de74de4010069e246bf02b5a1eace135057d",
+      "rows": 51,
+      "origin": "results/architecture/a6-closure-a0b5f546/control.jsonl.gz"
+    },
+    "after-native": {
+      "sha256": "22f517c48098a9163d1906ef0a2c4859c88a0f3cf1cfaa70e7a1cc0d26759da8",
+      "rows": 337,
+      "origin": "results/architecture/a6-closure-a0b5f546/after-native.jsonl.gz"
+    }
+  },
+  "sha256": {
+    "122-circles.step": "e28290d47b47173db5c6c913485ce92017a19834c574e72ec24216ec7b41337c",
+    "122-world.step": "697811d2ec0921a7fcf79251be7486b46fc81190433923d56cbb5dfecc79f08d",
+    "334-wall.step": "ac7101d68f49fe541b05b2d613b203a2934df83b04c01f9727a13b569985716f",
+    "336-wall.step": "2b1938482eeaad0d929ba33ad768ac7336201faa8a8c269971c77f8a7b0be1b7",
+    "arc-axes.jsonl.gz": "f4547b227884edb56ca4bdd4a88e9511343f738aea90b0a6da32aa20eb001094",
+    "arc-neighborhood.jsonl.gz": "051ca3d2240d8194e56d7a5e3f2861d0a9f64842a60304201227eb9444165ff6",
+    "arc-read.jsonl.gz": "fafc7580e62daa58a5247cb80ed222f06bad18f5da73e7d0550e9aa8cb72717e",
+    "arc_more.py": "e9df78a7c0582fd1ee667f1213bee300c3c06e36ad96a4f83e4452d97f41ba4d",
+    "arc_sign.jsonl.gz": "6d3d04abf7c2fc5b2f1e89cb60dba66716fa092296f188edaa0b3ac6f3ec4d56",
+    "arc_sign.py": "f9837464ed8af647464f51fbf4a27fd317f84a2eb4d5e7c89c5435d184620005",
+    "arcs.jsonl.gz": "c97fdbe25af97d0ab7bebd3491b87f323d079f02b20d3cc4795496671330593b",
+    "arcs.py": "37616238bc4df867886ec7d3bef68fbbb4cabb6b0963455bb8a32a702ceef99c",
+    "audit.py": "b601e220f5e433afea2fc69d65997286d7e2d3db13c5bf3bee231e17b0300487",
+    "closest.jsonl.gz": "5f6edbf23a4fe6e986b03366f14c0a69f71bbd60a15a6b7d2d6e3812d68ea284",
+    "closest.py": "6bb9c284707292abc2dda6b5d909147fe0e4928559c62853087e5b98445bdc27",
+    "emit.py": "2a671694658aee409221bb09f2da2702d4caa4b233dce1c505678d3a89d01c8b",
+    "emit_arc.py": "4686cd9f302d27f3f6ac308a45e171107382f040c89d8c59f5dd4d1a47d41d7b",
+    "paired-export.jsonl.gz": "35f1b01eead7eefa878301ba2125b775e304ff46abb762357f48825cfbb10759",
+    "partial.jsonl.gz": "a8e12e493944956fb3c24ef6989e9a5090f84ddafa0a7a98be1d81e012be88b5",
+    "partial.py": "d04dbe047fa364ec09cbf75e3cf1f2371c225f19f83e842b5b8957ee0e8b79e7",
+    "probe.jsonl.gz": "19b1b91c36ce40581561378dcd1713b51d0f80ad42254e521d923fabc848cfa2",
+    "probe.py": "f9ccbb52a8061da29356b23a8c331b92e7f258b21a7316c81ca7e1bfb31fb42e",
+    "read.jsonl.gz": "be654ca4ead7870dfc480c0c8a18bfec4190058ef63e7d3eb9110cbfb1ee0b7d",
+    "repeat-cost.sh": "03b258ff0750231689a81d9822ae1b1363c98bf2dc4f38f23d6d5429b67e28ef",
+    "replay.sh": "7ed7bf0bbde950d7df033bf1ed8aec23c898872bcc2707d3edc0c974cde3c0b6",
+    "rounding.jsonl.gz": "555daf73759c69127c18e030b42eb2e65e9dea1cb5c1fc1d709e06449fc583b9",
+    "rounding.py": "8a32c6fdaa4ab16d706f2f7e36291f5763daf2715727e29077d4531b1d710a61",
+    "second.jsonl.gz": "99e19225a38defdd7a70f31805e4e673ef0f61cc5eedcd7098ef356a78190b80",
+    "second.sh": "77700ad4c945b1e69b77b304c879a670f1ae5368b12f6cdb178cf3966f2d96d5",
+    "setup.sh": "6b5f4eb8bfcb7879f68751c7082bcc36f7a3a5c89e72bffe5f656967aa00d1e7",
+    "step.sh": "bbaa898183160ce259f88d6e3703da8b35f6fdf724d41bcffddf1affea9e6343",
+    "study.sh": "1dda684e8a25ba3be59b75cc9bf224329b9729c88e0bc27e88e1dba90675a326",
+    "summary.json": "3666b5a2c5100f513274377e4c07c1e3b1a4778e05f5221c4f5c346e2fba7ed6",
+    "test.jsonl.gz": "c9925c03cde4aae8e3175d70c2d81a481f02b79f4da632efe60043b0c2cd9ccd",
+    "trace.py": "1cd79b350a9e4b133d4c6ca10839a1ef94d97ea69add622ff56c2f58c7a51591"
+  },
+  "benchmarks_sha256": {
+    "results/architecture/a6-cap-frames-e76135fb/manifest.json": "a42a604c3f8209d64c618c2b4036c243a2e68713b40b184b64639067b442100c",
+    "results/architecture/a6-cap-frames-e76135fb/summary.json": "4a2098ae60295f7ab6407cad6de3116be6ebc2632b0cf4b28a98215bee9a754a",
+    "results/architecture/a6-cap-frames-e76135fb/flux-new.jsonl.gz": "8ab80377a03759c3b263ff2eabffe4788ba0de79f5961233b1341a2c7afaac3b",
+    "results/architecture/a6-cap-frames-e76135fb/idr.json": "f45a42b6e7f9e636ebb5561084017963e6e6c0b3192c48641eadc73e0d9b7dca",
+    "results/architecture/a6-cap-frames-e76135fb/budgets.json": "54fc840d0c6bfdb5d8dab16734d5eb4ed90bf7b06cd50d806cbe396eb94e0a81",
+    "results/architecture/a6-cap-frames-e76135fb/replay-cost.json": "ccd7f786a5b89c35be81725a9b2c2c2353c483c8886d440f0a63c78bee0f4841",
+    "results/architecture/a6-cap-frames-e76135fb/after.jsonl.gz": "754b60448271fe420e88d528763bedc083b23237d5690f27774185da79f7f091",
+    "results/architecture/a6-local-1c54c472/after.jsonl.gz": "5d245886dc59ad913c0e3e5ff837f31c6d37f4087419eaca42b8d7f3352d9851",
+    "results/architecture/a6-stations-d25265e2/before.jsonl.gz": "7ed49090173983079a9b3983c479909411fd1f222a5bb8293472134c112985c8",
+    "results/architecture/a6-frame-ecd83056/after-edges.jsonl.gz": "32dbc7899f4ea40fead983a9dec1de15eff60ed89780897394f5546ff2cbe961",
+    "results/architecture/a6-tilt-4b954a88/new.jsonl.gz": "ee5eebd63a90b1c962abd7e7058f00a90ce80cc4f0cd7942a79697616dc824c6",
+    "results/architecture/a6-tilt-4b954a88/boundary-new.jsonl.gz": "8a87f45183d3577ef9034c2fd91ea2df1a7349bffb1943055eee76dfffe026bd",
+    "results/architecture/a6-strips-0f596bdf/input.jsonl.gz": "128719704f2f04028fbd2881b0d9ec99eb3e846bd553b0e71e5a578ddff5fd51",
+    "results/architecture/a6-cap-frames-e76135fb/neighbor.jsonl.gz": "6538b08700ec2a9c50ff8216c122c126d47660704b4f44ab1673a5ebb65fa5be",
+    "results/architecture/a6-cap-frames-e76135fb/sample-new.jsonl.gz": "c129410adc7e3ddc26c7fdfbbb22ba553a2691762d4f4b75c5cb4e597e5f7a44",
+    "results/architecture/a6-cap-frames-e76135fb/axes-new.jsonl.gz": "785ca3152b5994cd124c9a6b92138b2573c439b6f1b9387d158222c2a91eae32",
+    "results/architecture/a6-cap-frames-e76135fb/placements.jsonl.gz": "1bf61c22219d433c90579d12a4192c6ac0d967112d828c82eab128c27b283066",
+    "results/architecture/a6-local-1c54c472/rotation-new.jsonl.gz": "7b65c3dba429cba3f1c18ee31150ac9e593f52579f9499072df509dadd3774ea",
+    "results/architecture/a6-local-1c54c472/supports-new.jsonl.gz": "8c72659326962d8c24b21d6815309a234b997a53f91ca59ea8ee5c5a531fe411",
+    "results/architecture/a6-local-1c54c472/oriented.jsonl.gz": "315eddd52162d89cf1b46c08c91991d8b11d29839d9930605457d3827a39a0b4",
+    "results/architecture/a6-local-1c54c472/oriented-read.jsonl.gz": "2e74c89e1dc302f77f533e2b872eb7dc78401f057e22a9526576b6ae4f7958e4",
+    "results/architecture/a6-local-1c54c472/new.jsonl.gz": "de3a3a82af3fc6797ee2bef38c81dc7d0e14b178e9f6f0bbec39d994e0820676",
+    "results/architecture/a6-closure-a0b5f546/programs.jsonl.gz": "0e8b602e709077b73f4db9e17c7152ad963fde00b48b209226f694f4b4a027da",
+    "results/architecture/a6-closure-a0b5f546/control.jsonl.gz": "d70124813a2f6a8886366b1549ea3d7e46964deac792942519e213d573ab1cc5",
+    "results/architecture/a6-closure-a0b5f546/after-native.jsonl.gz": "e36aded4dd982c5fa34c73cac045e577e01d8110d6449fddee6bd1de07fd05f7",
+    "results/architecture/a6-frame-ecd83056/design.py": "e207d9b7e7e239f1c5018f46bf1912b93cac57a67da538c90edcc19b2d345c69",
+    "results/architecture/a6-frame-ecd83056/placed.py": "063db28ace511bff13d8c9749996a1c70cdf824165a4d076fe76fbcc8f4b3f7d",
+    "results/architecture/a6-frame-ecd83056/screen.py": "341d67302d07c88ca307b13afd1e82fab3031d511cc2626bb0835171137a689e",
+    "results/architecture/a6-frame-ecd83056/neighborhood.py": "ad2a2678c67c19937976fc8e5036365fb769b5abe1ad9c245302c1b4f9c3b7bc",
+    "results/architecture/a6-frame-ecd83056/edges.py": "8837a88558bd4b7119c424e24d722cba830c6a9e9860bfa7f99a79f968c70164",
+    "results/architecture/a6-frame-ecd83056/diagnose.py": "9ee81028868e5f4217a5b33c4ab01a6e7a3d11930aac2906e0da96dedf09a7f9",
+    "results/architecture/a6-stations-d25265e2/export_cost.py": "821cb4afce292397f02a26599f1b87ea882325de448ec9e639f94685d8874965",
+    "results/architecture/a6-stations-d25265e2/sample.py": "cc439ba25ed8cf3d110192055d69a5ee276cc13a9b65005e50da2a6b6683225b",
+    "results/architecture/a6-stations-d25265e2/rotations.py": "cf1cb72b3856643bd83fa0fbad2d42bbc2133d70548351c9a922492f0366643c",
+    "results/architecture/a6-local-1c54c472/inputs.py": "72da6f0981e32bd5aad8c2f1d10716bf080c5191e4360d716fb78a297e7a24b8",
+    "results/architecture/a6-local-1c54c472/frames.py": "60a19dd9db524e79ba79fed5306e1fae5a7623e362efb0953edce0983b22a5f9",
+    "results/architecture/a6-local-1c54c472/geometry.py": "0227adac41a512a0acd90fd03346d55791ad5852a619429917c1c1ba54a4416c",
+    "results/architecture/a6-local-1c54c472/placements.py": "84f1756a15a29a1cbf8483310b4204c68adec5d84f47a00ef05449eb5703d3e2",
+    "results/architecture/a6-local-1c54c472/integrate.py": "bc653c50a6724fb44e610222c20432193809af76e3600a46c38e2968fd4eb980",
+    "results/architecture/a6-local-1c54c472/oriented.py": "6acff4a8ed389b5b10874fbb8b2cb14cbdd26eeb21c53ed937c0d475bbcaffec",
+    "results/architecture/a6-tilt-4b954a88/explore.py": "d0ec45a6641aa577150a4e01ba05ae13f0657266d7574e8d0bdd02035c251c19",
+    "results/architecture/a6-tilt-4b954a88/wider.py": "9628cae7f9434947f35924b7f1ea47a7229e4ab157e271c1167f9fdc88cdd483",
+    "results/architecture/a6-tilt-4b954a88/boundary.py": "62d4f5fc51053e00fb54694529574ca3c1767e921940e71f6e16c180ab0768b8",
+    "results/architecture/a6-tilt-4b954a88/check.py": "1243a344560e0f0220207e91a9187d19754aca01478e28d26d3886d97f616c69",
+    "results/architecture/a6-cap-frames-e76135fb/paired_export.py": "83e845cc596270386cd63af556bc8a845c8d79b8eb49a0a461198111bc2edfd4",
+    "results/architecture/a6-cap-frames-e76135fb/flux.py": "2874a9ca7d9568c1856fa30dc3761c0d44aaa40b5f0353be17526b39bdcc882c",
+    "results/architecture/a6-cap-frames-e76135fb/links_uv.py": "b990f97e91029025c9a833b84dd2b0a9a10ba36d907558f7519fea4abbe60e30",
+    "results/architecture/a6-cap-frames-e76135fb/axes.py": "3e240f46e2b794ababda241f5c9052c063449813e5379cb13cc0368e6f2c2643",
+    "results/architecture/a6-frame-ecd83056/example.sh": "bdade991e06d29b7b0688bca317dc2fffb3b640f1c610e2aeead0262973e6dff",
+    "results/architecture/a6-stations-d25265e2/local.py": "ad634db3e351fa381d07769309c813d3ea0a39b12e093cb92a0a79ef19955db8",
+    "results/architecture/a6-local-1c54c472/read.rs": "d9f3cfdc97d5eaa33cc2967bc3a5b10ac350bd166492b73c11d195bb5517d8ad",
+    "results/architecture/a6-notch-8386d5c2/measure.py": "be8744352d5babd2906a0947232c99464032559c72dd7479f0c80e841566ab0e"
+  },
+  "kernel_sha256": {
+    "python/solidgrad/_solidgrad.abi3.so": "467430891413b45d260d4a96197c213147497cb2e83dc798e4af124f88b2e073",
+    "target/review/a6-local/wheel-site/solidgrad/_solidgrad.abi3.so": "1033be0656eb15a4894920d287f5343bb3c0c8a3fc892bf8d1f0aa1025ffba72",
+    "target/review/a6-cap-frames/new-read": "731a75266913af7455a7ad47522f635ab0daafa1a2269bbd04fded68b8859040",
+    "Cargo.lock": "f187170a91cdb3b090b41f0b84b298f51c1d388d155d467ae6752527bd18f0a7",
+    "validation/idr/compatibility.py": "c037d46ecdabc19d6210d0b1fa94efb278e7f4659a1e7daa4290335579a5f02c"
+  }
+}
