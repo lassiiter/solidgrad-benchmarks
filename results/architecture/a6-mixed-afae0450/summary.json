@@ -1,0 +1,354 @@
+{
+  "oracle": {
+    "quad": 8.529460669670629e-12,
+    "quad_jac": 2.5993124968235017e-13,
+    "original_bounds": 7.105427357601002e-16,
+    "original_values": 8.731149137020111e-11,
+    "original_mouth": 9.554223396841445e-15,
+    "exchange_bounds": 2.7355895326763858e-14,
+    "exchange_values": 1.5523618418800545e-10,
+    "exchange_mouth": 6.755011099454145e-14
+  },
+  "intervals": {
+    "maximum": 2.0261570199409107e-15
+  },
+  "mixed_open_edges": {
+    "open_14": 8,
+    "open_8": 8,
+    "open_26": 8,
+    "open_12": 8
+  },
+  "arc": {
+    "counts": {
+      "before": {
+        "total": 32,
+        "built": 32,
+        "rates": 32
+      },
+      "after": {
+        "total": 32,
+        "built": 32,
+        "rates": 32
+      }
+    },
+    "direct": {
+      "values": 1.0680485018333313e-12,
+      "jac": 1.0080388048629712e-13
+    },
+    "reverse": {
+      "rows": 9.523268156477466e-14,
+      "signed": 8.804810600351448e-14
+    },
+    "motion": {
+      "roots": 5.242911417818649e-16,
+      "rates": 5.6131868452659895e-15,
+      "adjoint": 8.803721640582296e-16
+    },
+    "step": {
+      "values": 1.1641532182693481e-10,
+      "bounds": 1.7763568394002506e-16,
+      "mouth": 5.485652302977603e-16
+    },
+    "1e-6": {
+      "count": 128,
+      "maxima": {
+        "fresh": 5.458770185873263e-09,
+        "frozen": 5.458770185873263e-09,
+        "normal": 1.0036488632368668e-10,
+        "continuous": 2.919564193899245e-06
+      },
+      "above": {
+        "fresh": 0,
+        "frozen": 0,
+        "normal": 0,
+        "continuous": 36
+      }
+    },
+    "1e-7": {
+      "count": 128,
+      "maxima": {
+        "fresh": 5.045457645430629e-08,
+        "frozen": 5.18713903913115e-08,
+        "normal": 8.895693401735419e-10,
+        "continuous": 4.039587586414944e-05
+      },
+      "above": {
+        "fresh": 0,
+        "frozen": 0,
+        "normal": 0,
+        "continuous": 94
+      }
+    }
+  },
+  "mixed": {
+    "counts": {
+      "before": {
+        "total": 64,
+        "built": 0,
+        "rates": 0
+      },
+      "after": {
+        "total": 64,
+        "built": 64,
+        "rates": 64
+      }
+    },
+    "direct": {
+      "values": 1.2928554587504218e-12,
+      "jac": 4.890418837074831e-13
+    },
+    "reverse": {
+      "rows": 4.1579331962794815e-13,
+      "signed": 7.638679951994671e-14
+    },
+    "motion": {
+      "roots": 2.612583766712699e-16,
+      "rates": 1.8318679906315083e-15,
+      "adjoint": 3.12944115066216e-15
+    },
+    "step": {
+      "values": 7.275957614183426e-11,
+      "bounds": 1.7763568394002506e-16,
+      "mouth": 2.612583766712699e-16
+    },
+    "1e-6": {
+      "count": 256,
+      "maxima": {
+        "fresh": 7.776391017233486e-09,
+        "frozen": 7.776391017233486e-09,
+        "normal": 8.854627594296824e-11,
+        "continuous": 2.8627402872776954e-06
+      },
+      "above": {
+        "fresh": 0,
+        "frozen": 0,
+        "normal": 0,
+        "continuous": 48
+      }
+    },
+    "1e-7": {
+      "count": 256,
+      "maxima": {
+        "fresh": 5.067621605681083e-08,
+        "frozen": 5.198094221725569e-08,
+        "normal": 8.381644766534014e-10,
+        "continuous": 4.754025362529488e-05
+      },
+      "above": {
+        "fresh": 0,
+        "frozen": 0,
+        "normal": 0,
+        "continuous": 146
+      }
+    }
+  },
+  "line": {
+    "counts": {
+      "before": {
+        "total": 32,
+        "built": 32,
+        "rates": 0
+      },
+      "after": {
+        "total": 32,
+        "built": 32,
+        "rates": 32
+      }
+    },
+    "direct": {
+      "values": 2.5848136114544573e-12,
+      "jac": 4.1475323106311944e-14
+    },
+    "reverse": {
+      "rows": 4.0030908868778695e-14,
+      "signed": 9.901784762487922e-15
+    },
+    "motion": {
+      "roots": 2.482854950532056e-16,
+      "rates": 5.551115123125783e-16,
+      "adjoint": 4.5102810375396984e-17
+    },
+    "step": {
+      "values": 2.9103830456733704e-11,
+      "bounds": 0.0,
+      "mouth": 2.482854950532056e-16
+    },
+    "1e-6": {
+      "count": 128,
+      "maxima": {
+        "fresh": 3.6993075200331127e-09,
+        "frozen": 3.6993075130942188e-09,
+        "normal": 4.823443978574103e-11,
+        "continuous": 9.766802966616215e-06
+      },
+      "above": {
+        "fresh": 0,
+        "frozen": 0,
+        "normal": 0,
+        "continuous": 32
+      }
+    },
+    "1e-7": {
+      "count": 128,
+      "maxima": {
+        "fresh": 3.34064201093498e-08,
+        "frozen": 3.340642012322759e-08,
+        "normal": 5.546879554245898e-10,
+        "continuous": 0.00012623144300178714
+      },
+      "above": {
+        "fresh": 0,
+        "frozen": 0,
+        "normal": 0,
+        "continuous": 44
+      }
+    }
+  },
+  "junction": {
+    "counts": {
+      "before": {
+        "total": 64,
+        "built": 32,
+        "rates": 0
+      },
+      "after": {
+        "total": 64,
+        "built": 32,
+        "rates": 0
+      }
+    },
+    "local_adjoint": 3.122502256758253e-17
+  },
+  "regular": {
+    "counts": {
+      "before": {
+        "total": 128,
+        "built": 64,
+        "rates": 32
+      },
+      "after": {
+        "total": 128,
+        "built": 128,
+        "rates": 128
+      }
+    },
+    "direct": {
+      "values": 2.5848136114544573e-12,
+      "jac": 4.890418837074831e-13
+    },
+    "reverse": {
+      "rows": 4.1579331962794815e-13,
+      "signed": 8.804810600351448e-14
+    },
+    "motion": {
+      "roots": 5.242911417818649e-16,
+      "rates": 5.6131868452659895e-15,
+      "adjoint": 3.12944115066216e-15
+    },
+    "step": {
+      "values": 1.1641532182693481e-10,
+      "bounds": 1.7763568394002506e-16,
+      "mouth": 5.485652302977603e-16
+    },
+    "1e-6": {
+      "count": 512,
+      "maxima": {
+        "fresh": 7.776391017233486e-09,
+        "frozen": 7.776391017233486e-09,
+        "normal": 1.0036488632368668e-10,
+        "continuous": 9.766802966616215e-06
+      },
+      "above": {
+        "fresh": 0,
+        "frozen": 0,
+        "normal": 0,
+        "continuous": 116
+      }
+    },
+    "1e-7": {
+      "count": 512,
+      "maxima": {
+        "fresh": 5.067621605681083e-08,
+        "frozen": 5.198094221725569e-08,
+        "normal": 8.895693401735419e-10,
+        "continuous": 0.00012623144300178714
+      },
+      "above": {
+        "fresh": 0,
+        "frozen": 0,
+        "normal": 0,
+        "continuous": 284
+      }
+    }
+  },
+  "near": {
+    "endpoints": 96,
+    "motion": {
+      "motion": 2.4424906541753444e-15
+    },
+    "step": {
+      "bounds": 1.7763568394002506e-16,
+      "mouth": 5.362986070983928e-16,
+      "values": 8.731149137020111e-11
+    },
+    "rates": {
+      "values": 8.524448229505055e-12,
+      "jac": 1.1686588387919116e-12,
+      "reverse": 7.203225103177315e-13
+    }
+  },
+  "before": {
+    "arc_passed": {
+      "count": 16,
+      "us": 98.737,
+      "bytes": 77924.0
+    },
+    "mixed_failed": {
+      "count": 32,
+      "us": 13136.631,
+      "bytes": 422367.0
+    },
+    "line_passed": {
+      "count": 16,
+      "us": 8047.4055,
+      "bytes": 337331.0
+    },
+    "junction_passed": {
+      "count": 16,
+      "us": 8922.828,
+      "bytes": 352455.0
+    },
+    "junction_failed": {
+      "count": 16,
+      "us": 14641.487,
+      "bytes": 430922.0
+    }
+  },
+  "after": {
+    "arc_passed": {
+      "count": 16,
+      "us": 111.2605,
+      "bytes": 78188.0
+    },
+    "mixed_passed": {
+      "count": 32,
+      "us": 94.991,
+      "bytes": 73183.0
+    },
+    "line_passed": {
+      "count": 16,
+      "us": 97.9155,
+      "bytes": 68586.0
+    },
+    "junction_passed": {
+      "count": 16,
+      "us": 9875.9425,
+      "bytes": 352455.0
+    },
+    "junction_failed": {
+      "count": 16,
+      "us": 14911.453,
+      "bytes": 430922.0
+    }
+  }
+}
