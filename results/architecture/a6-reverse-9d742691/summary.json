@@ -1,0 +1,297 @@
+{
+  "native": {
+    "unit": [
+      1.4907175803762195e-16,
+      8.540126722657567e-14,
+      7.785995528369596e-13
+    ],
+    "signed": [
+      1.3180790090860356e-16,
+      5.314724898283388e-15,
+      3.175621163678707e-13
+    ],
+    "ones": [
+      1.1939343817345563e-16,
+      1.568819328248849e-14,
+      1.4050127609596112e-12
+    ],
+    "columns": [
+      4,
+      4.0,
+      5
+    ],
+    "visits": [
+      9,
+      13.0,
+      18
+    ],
+    "reverse": [
+      3,
+      5.0,
+      6
+    ],
+    "first_steps": [
+      16,
+      46.0,
+      630
+    ],
+    "cached_steps": [
+      4,
+      6.0,
+      70
+    ],
+    "old_peak": [
+      9232,
+      18448.0,
+      19488
+    ],
+    "new_peak": [
+      9232,
+      18448.0,
+      18448
+    ],
+    "retained": [
+      2728,
+      4520.0,
+      9728
+    ]
+  },
+  "scale": {
+    "params-1-depth-0": {
+      "unit": 3.327656959293151e-16,
+      "signed": 0.0,
+      "ones": 1.682907527714217e-16,
+      "columns": 1,
+      "visits": 4,
+      "reverse": 5,
+      "first_steps": 15,
+      "cached_steps": 3,
+      "old_peak": 18448,
+      "new_peak": 18448,
+      "retained": 4488,
+      "columns_us": [
+        130.534,
+        35.8995
+      ],
+      "reverse_us": [
+        102.41149999999999,
+        32.0735
+      ]
+    },
+    "params-4-depth-0": {
+      "unit": 3.327656959293151e-16,
+      "signed": 0.0,
+      "ones": 1.682907527714217e-16,
+      "columns": 4,
+      "visits": 16,
+      "reverse": 5,
+      "first_steps": 30,
+      "cached_steps": 6,
+      "old_peak": 18448,
+      "new_peak": 18448,
+      "retained": 4664,
+      "columns_us": [
+        223.74099999999999,
+        41.147
+      ],
+      "reverse_us": [
+        106.257,
+        32.244
+      ]
+    },
+    "params-16-depth-0": {
+      "unit": 3.327656959293151e-16,
+      "signed": 0.0,
+      "ones": 1.682907527714217e-16,
+      "columns": 16,
+      "visits": 64,
+      "reverse": 5,
+      "first_steps": 90,
+      "cached_steps": 18,
+      "old_peak": 28304,
+      "new_peak": 18448,
+      "retained": 5624,
+      "columns_us": [
+        427.928,
+        46.716
+      ],
+      "reverse_us": [
+        115.4665,
+        34.232
+      ]
+    },
+    "params-64-depth-0": {
+      "unit": 3.327656959293151e-16,
+      "signed": 0.0,
+      "ones": 1.682907527714217e-16,
+      "columns": 64,
+      "visits": 256,
+      "reverse": 5,
+      "first_steps": 330,
+      "cached_steps": 66,
+      "old_peak": 79888,
+      "new_peak": 18448,
+      "retained": 9464,
+      "columns_us": [
+        1475.8715000000002,
+        55.93
+      ],
+      "reverse_us": [
+        147.5405,
+        38.974500000000006
+      ]
+    },
+    "params-1-depth-16": {
+      "unit": 8.675404434291172e-16,
+      "signed": 5.184352729102903e-16,
+      "ones": 1.293578481915183e-16,
+      "columns": 1,
+      "visits": 20,
+      "reverse": 21,
+      "first_steps": 47,
+      "cached_steps": 35,
+      "old_peak": 39792,
+      "new_peak": 18448,
+      "retained": 11848,
+      "columns_us": [
+        142.608,
+        38.3835
+      ],
+      "reverse_us": [
+        114.3845,
+        34.248
+      ]
+    },
+    "params-1-depth-64": {
+      "unit": 1.6628392934442659e-15,
+      "signed": 4.355706771103286e-16,
+      "ones": 9.389610308380483e-16,
+      "columns": 1,
+      "visits": 68,
+      "reverse": 69,
+      "first_steps": 143,
+      "cached_steps": 131,
+      "old_peak": 129264,
+      "new_peak": 49904,
+      "retained": 39496,
+      "columns_us": [
+        161.126,
+        39.2345
+      ],
+      "reverse_us": [
+        135.562,
+        35.479
+      ]
+    },
+    "params-4-depth-64": {
+      "unit": 1.6628392934442645e-15,
+      "signed": 5.184352729102903e-16,
+      "ones": 9.1799742980686e-16,
+      "columns": 4,
+      "visits": 272,
+      "reverse": 69,
+      "first_steps": 158,
+      "cached_steps": 134,
+      "old_peak": 133488,
+      "new_peak": 49904,
+      "retained": 39544,
+      "columns_us": [
+        338.271,
+        46.2355
+      ],
+      "reverse_us": [
+        141.74099999999999,
+        37.347
+      ]
+    },
+    "params-16-depth-64": {
+      "unit": 7.558360424746647e-16,
+      "signed": 1.0007492384519432e-15,
+      "ones": 3.1826879933445996e-16,
+      "columns": 16,
+      "visits": 1088,
+      "reverse": 69,
+      "first_steps": 218,
+      "cached_steps": 146,
+      "old_peak": 147600,
+      "new_peak": 49904,
+      "retained": 39736,
+      "columns_us": [
+        722.187,
+        47.692499999999995
+      ],
+      "reverse_us": [
+        146.779,
+        38.688500000000005
+      ]
+    },
+    "params-64-depth-64": {
+      "unit": 1.2093376679594613e-15,
+      "signed": 1.2146971245609533e-15,
+      "ones": 4.920767992983936e-16,
+      "columns": 64,
+      "visits": 4352,
+      "reverse": 69,
+      "first_steps": 458,
+      "cached_steps": 194,
+      "old_peak": 199184,
+      "new_peak": 49904,
+      "retained": 40504,
+      "columns_us": [
+        2859.2575,
+        54.1275
+      ],
+      "reverse_us": [
+        173.319,
+        43.8215
+      ]
+    }
+  },
+  "observed": {
+    "values": 1.199762426118244e-12,
+    "jac": 5.684341886080801e-13,
+    "grad": 2.2737367544323206e-13,
+    "adjoint": 1.3997691894473966e-13,
+    "columns": 7.785995528369596e-13
+  },
+  "diagnostics": {
+    "fits": 16,
+    "offset_max": 1.5404105890052255e-10,
+    "fd": {
+      "0.001": {
+        "above": 0,
+        "maximum": 3.2636598981049177e-07
+      },
+      "0.0001": {
+        "above": 0,
+        "maximum": 4.3655745685100555e-07
+      },
+      "1e-05": {
+        "above": 59,
+        "maximum": 4.365574563549532e-06
+      }
+    }
+  },
+  "pose": {
+    "n": 24,
+    "rates": 2.1316282072803006e-13,
+    "value": 4.434514960329243e-12
+  },
+  "wall": {
+    "accepted": 72,
+    "refused": 56,
+    "worst": 2.2737367544323206e-13
+  },
+  "architecture": {
+    "times": {
+      "within": 49,
+      "count": 49,
+      "failures": []
+    },
+    "repeat": {
+      "within": 49,
+      "count": 49,
+      "failures": []
+    }
+  }
+}
