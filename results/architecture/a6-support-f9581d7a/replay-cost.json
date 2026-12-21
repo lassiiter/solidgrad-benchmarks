@@ -1,0 +1,125 @@
+{
+  "counts": {
+    "retained": 40,
+    "topology": 16,
+    "recovered": 32,
+    "mesh": 8
+  },
+  "heap": {
+    "old": {
+      "mesh": {
+        "positions": 343957.5,
+        "normals": 343957.5
+      },
+      "recovered": {
+        "positions": 178423.0,
+        "normals": 178423.0
+      },
+      "retained": {
+        "positions": 72931.0,
+        "normals": 80720.0
+      },
+      "topology": {
+        "positions": 92191.0,
+        "normals": 92191.0
+      }
+    },
+    "new": {
+      "mesh": {
+        "positions": 343957.5,
+        "normals": 343957.5
+      },
+      "recovered": {
+        "positions": 178423.0,
+        "normals": 178423.0
+      },
+      "retained": {
+        "positions": 73019.0,
+        "normals": 80720.0
+      },
+      "topology": {
+        "positions": 92279.0,
+        "normals": 92279.0
+      }
+    }
+  },
+  "timings_us": {
+    "old": {
+      "run0": {
+        "mesh": {
+          "positions": 2233.194,
+          "normals": 2242.9790000000003
+        },
+        "recovered": {
+          "positions": 1064.4335,
+          "normals": 1112.8865
+        },
+        "retained": {
+          "positions": 245.123,
+          "normals": 260.75149999999996
+        },
+        "topology": {
+          "positions": 130.4115,
+          "normals": 123.325
+        }
+      },
+      "run1": {
+        "mesh": {
+          "positions": 2260.4930000000004,
+          "normals": 2227.049
+        },
+        "recovered": {
+          "positions": 1108.186,
+          "normals": 1101.386
+        },
+        "retained": {
+          "positions": 231.08800000000002,
+          "normals": 291.5725
+        },
+        "topology": {
+          "positions": 129.45999999999998,
+          "normals": 123.30099999999999
+        }
+      }
+    },
+    "new": {
+      "run0": {
+        "mesh": {
+          "positions": 2290.736,
+          "normals": 2241.1565
+        },
+        "recovered": {
+          "positions": 1114.3185,
+          "normals": 1139.8265000000001
+        },
+        "retained": {
+          "positions": 243.676,
+          "normals": 290.52700000000004
+        },
+        "topology": {
+          "positions": 126.696,
+          "normals": 120.827
+        }
+      },
+      "run1": {
+        "mesh": {
+          "positions": 2212.642,
+          "normals": 2218.0254999999997
+        },
+        "recovered": {
+          "positions": 1109.932,
+          "normals": 1160.3600000000001
+        },
+        "retained": {
+          "positions": 243.8005,
+          "normals": 281.9175
+        },
+        "topology": {
+          "positions": 128.31349999999998,
+          "normals": 122.624
+        }
+      }
+    }
+  },
+  "failed": []
+}

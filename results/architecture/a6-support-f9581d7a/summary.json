@@ -1,0 +1,174 @@
+{
+  "exact": {
+    "count": 64,
+    "interval_error": 2.3314683517128287e-15,
+    "continuous": {
+      "values": 5.864004210348541e-12,
+      "jac": 1.1241080043742581e-13
+    },
+    "reverse": {
+      "rows": 1.1167848251926669e-13,
+      "signed": 3.710589079822744e-14
+    },
+    "step": {
+      "values": 8.731149137020111e-11,
+      "bounds": 1.7763568394002506e-16,
+      "mouth": 3.58127892887635e-16
+    }
+  },
+  "motion": {
+    "captures": 128,
+    "matching_layout": 128,
+    "refused_replays": 1024
+  },
+  "limits": {
+    "count": 512,
+    "native": 1.0514224455240267e-12,
+    "jac": 1.125258291417651e-12,
+    "loss": 1.2035691071044723e-12,
+    "fd": 1.0066737984422634e-07,
+    "fd_gt_1e_8": 140,
+    "fd_gt_1e_6": 0
+  },
+  "additional": {
+    "count": 128,
+    "values": 2.955857780762017e-11,
+    "jac": 1.300354894815165e-12,
+    "signed": 2.48899420246761e-13,
+    "step": {
+      "values": 1.1641532182693481e-10,
+      "mouth": 3.9890591606937437e-16,
+      "bounds": 1.7763568394002506e-16
+    }
+  },
+  "before": {
+    "mixed": {
+      "count": 32,
+      "peak_bytes": 73183.0,
+      "us": 94.991
+    },
+    "arc": {
+      "count": 16,
+      "peak_bytes": 78188.0,
+      "us": 111.2605
+    },
+    "line": {
+      "count": 16,
+      "peak_bytes": 68586.0,
+      "us": 97.9155
+    },
+    "1.0": {
+      "count": 16,
+      "peak_bytes": 430922.0,
+      "us": 14911.453
+    },
+    "-1.0": {
+      "count": 16,
+      "peak_bytes": 352455.0,
+      "us": 9875.9425
+    }
+  },
+  "after": {
+    "mixed": {
+      "count": 32,
+      "peak_bytes": 73271.0,
+      "us": 106.2595
+    },
+    "arc": {
+      "count": 16,
+      "peak_bytes": 78276.0,
+      "us": 115.8235
+    },
+    "line": {
+      "count": 16,
+      "peak_bytes": 68674.0,
+      "us": 96.36
+    },
+    "1.0": {
+      "count": 16,
+      "peak_bytes": 73271.0,
+      "us": 95.3885
+    },
+    "-1.0": {
+      "count": 16,
+      "peak_bytes": 68674.0,
+      "us": 91.4425
+    }
+  },
+  "clearance": {
+    "0.0001": {
+      "count": 64,
+      "refused_build": 0,
+      "refused_motion": 0
+    },
+    "1e-05": {
+      "count": 64,
+      "refused_build": 0,
+      "refused_motion": 0
+    },
+    "2e-06": {
+      "count": 64,
+      "refused_build": 0,
+      "refused_motion": 0,
+      "checked": 64,
+      "pilot": {
+        "root": 1.7763568394002505e-15,
+        "speed": 3.1086244689504383e-15
+      },
+      "above": 0,
+      "step": {
+        "bounds": 1.7763568394002506e-16,
+        "mouth": 7.077201529016389e-16,
+        "values": 1.1641532182693481e-10
+      }
+    },
+    "5e-07": {
+      "count": 64,
+      "refused_build": 32,
+      "refused_motion": 32,
+      "checked": 32,
+      "pilot": {
+        "root": 2.291500322826323e-13,
+        "speed": 9.096538607922255e-07
+      },
+      "above": 16,
+      "step": {
+        "bounds": 3.552713678800501e-15,
+        "mouth": 2.300090897965298e-14,
+        "values": 1.1641532182693481e-10
+      }
+    },
+    "1e-08": {
+      "count": 64,
+      "refused_build": 32,
+      "refused_motion": 32,
+      "checked": 32,
+      "pilot": {
+        "root": 3.552713678800501e-15,
+        "speed": 1.819308492745364e-08
+      },
+      "above": 16,
+      "step": {
+        "bounds": 2.6645352591003757e-15,
+        "mouth": 4.79988262990528e-16,
+        "values": 1.4551915228366852e-10
+      }
+    },
+    "1e-10": {
+      "count": 64,
+      "refused_build": 32,
+      "refused_motion": 32,
+      "checked": 32,
+      "pilot": {
+        "root": 3.552713678800501e-15,
+        "speed": 1.8192880535394806e-10
+      },
+      "above": 0,
+      "step": {
+        "bounds": 3.552713678800501e-15,
+        "mouth": 3.8439368868102673e-16,
+        "values": 1.1641532182693481e-10
+      }
+    }
+  }
+}
