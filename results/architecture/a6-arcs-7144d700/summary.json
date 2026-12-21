@@ -1,0 +1,2426 @@
+{
+  "axes-new": {
+    "after": {
+      "median": 1.6525330642148916e-08,
+      "miss": 52,
+      "n": 80,
+      "peak": 3.136228770017624e-07
+    },
+    "before": {
+      "median": 1.6525330642148916e-08,
+      "miss": 52,
+      "n": 80,
+      "peak": 3.136228770017624e-07
+    },
+    "better": 21,
+    "gain": 0,
+    "lost": 0,
+    "worse": 10
+  },
+  "caps": {
+    "back": {
+      "max_disagreement": 1.4457412172141134e-07,
+      "max_gap": 1.3434966916747726e-08,
+      "max_quad": 4.264745327885601e-11,
+      "median": 1.1941286918079684e-10,
+      "miss": 16,
+      "miss_ids": [
+        66,
+        74,
+        82,
+        90,
+        98,
+        104,
+        106,
+        112,
+        114,
+        120,
+        122,
+        128,
+        328,
+        330,
+        334,
+        336
+      ],
+      "n": 78,
+      "peak": 2.5800135060277785e-07
+    },
+    "inverse": {
+      "max_disagreement": 2.6098137148649975e-11,
+      "max_gap": 3.147712339076731e-14,
+      "max_quad": 2.6098137148649975e-11,
+      "median": 8.529490655771202e-12,
+      "miss": 0,
+      "miss_ids": [],
+      "n": 78,
+      "peak": 2.6098137148649975e-11
+    },
+    "local": {
+      "max_disagreement": 2.6098137148649975e-11,
+      "max_gap": 3.147712339076731e-14,
+      "max_quad": 2.6098137148649975e-11,
+      "median": 8.529490655771202e-12,
+      "miss": 0,
+      "miss_ids": [],
+      "n": 78,
+      "peak": 2.6098137148649975e-11
+    },
+    "placed": {
+      "max_disagreement": 4.0890022413377126e-07,
+      "max_gap": 1.4901161193847656e-08,
+      "max_quad": 4.264745327885601e-11,
+      "median": 4.2647461608078005e-11,
+      "miss": 19,
+      "miss_ids": [
+        66,
+        72,
+        74,
+        80,
+        82,
+        88,
+        90,
+        96,
+        98,
+        104,
+        106,
+        112,
+        114,
+        120,
+        122,
+        128,
+        330,
+        334,
+        336
+      ],
+      "n": 78,
+      "peak": 4.234906568796853e-07
+    },
+    "world": {
+      "max_disagreement": 1.3426271241249451e-07,
+      "max_gap": 9.159312212423376e-09,
+      "max_quad": 3.4117975949839996e-11,
+      "median": 1.236776411621928e-10,
+      "miss": 15,
+      "miss_ids": [
+        66,
+        74,
+        82,
+        90,
+        98,
+        104,
+        106,
+        112,
+        114,
+        120,
+        122,
+        128,
+        330,
+        334,
+        336
+      ],
+      "n": 78,
+      "peak": 1.4509281829838765e-07
+    }
+  },
+  "changed": {
+    "after": {
+      "median": 1.6880221664905548e-09,
+      "miss": 4,
+      "n": 29,
+      "peak": 9.188100522175564e-08
+    },
+    "before": {
+      "median": 1.6880221664905548e-09,
+      "miss": 4,
+      "n": 29,
+      "peak": 6.877537843153905e-08
+    },
+    "better": 11,
+    "gain": 0,
+    "lost": 0,
+    "worse": 10
+  },
+  "changes": {
+    "back": {
+      "cylinder": {
+        "beyond": 140,
+        "different": 140,
+        "files": 78,
+        "n": 146,
+        "peak": 6.655514681042085e-09
+      },
+      "cylinder_radius": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "cylinder_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "cylinder_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "endpoint": {
+        "beyond": 1916,
+        "different": 1916,
+        "files": 78,
+        "n": 4680,
+        "peak": 7.407038538076449e-09
+      },
+      "plane": {
+        "beyond": 174,
+        "different": 174,
+        "files": 78,
+        "n": 822,
+        "peak": 6.670133195774142e-09
+      },
+      "plane_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 822,
+        "peak": 0.0
+      },
+      "plane_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 822,
+        "peak": 0.0
+      },
+      "trim_circle": {
+        "beyond": 281,
+        "different": 281,
+        "files": 78,
+        "n": 292,
+        "peak": 6.655518150489037e-09
+      },
+      "trim_circle_radius": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_circle_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_circle_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_dir": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 2048,
+        "peak": 0.0
+      },
+      "trim_line": {
+        "beyond": 677,
+        "different": 677,
+        "files": 78,
+        "n": 2048,
+        "peak": 7.407038538076449e-09
+      },
+      "vertex": {
+        "beyond": 583,
+        "different": 583,
+        "files": 78,
+        "n": 1520,
+        "peak": 7.407038538076449e-09
+      },
+      "wall_dir": {
+        "beyond": 0,
+        "different": 0,
+        "files": 8,
+        "n": 8,
+        "peak": 0.0
+      },
+      "wall_pole": {
+        "beyond": 24,
+        "different": 24,
+        "files": 8,
+        "n": 24,
+        "peak": 7.275957614183426e-15
+      }
+    },
+    "compound_geometry": {
+      "cylinder": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "cylinder_radius": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "cylinder_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "cylinder_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "endpoint": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 4680,
+        "peak": 0.0
+      },
+      "plane": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 822,
+        "peak": 0.0
+      },
+      "plane_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 822,
+        "peak": 0.0
+      },
+      "plane_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 822,
+        "peak": 0.0
+      },
+      "trim_circle": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_circle_radius": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_circle_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_circle_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_dir": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 2048,
+        "peak": 0.0
+      },
+      "trim_line": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 2048,
+        "peak": 0.0
+      },
+      "vertex": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 1520,
+        "peak": 0.0
+      },
+      "wall_dir": {
+        "beyond": 0,
+        "different": 0,
+        "files": 8,
+        "n": 8,
+        "peak": 0.0
+      },
+      "wall_pole": {
+        "beyond": 0,
+        "different": 0,
+        "files": 8,
+        "n": 24,
+        "peak": 0.0
+      }
+    },
+    "forward": {
+      "cylinder": {
+        "beyond": 0,
+        "different": 140,
+        "files": 78,
+        "n": 146,
+        "peak": 6.655514681042085e-09
+      },
+      "cylinder_radius": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "cylinder_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "cylinder_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "endpoint": {
+        "beyond": 234,
+        "different": 1868,
+        "files": 78,
+        "n": 4680,
+        "peak": 1.1730588722613788e-08
+      },
+      "plane": {
+        "beyond": 0,
+        "different": 174,
+        "files": 78,
+        "n": 822,
+        "peak": 6.670133195774142e-09
+      },
+      "plane_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 822,
+        "peak": 0.0
+      },
+      "plane_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 822,
+        "peak": 0.0
+      },
+      "trim_circle": {
+        "beyond": 0,
+        "different": 281,
+        "files": 78,
+        "n": 292,
+        "peak": 6.655518150489037e-09
+      },
+      "trim_circle_radius": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_circle_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_circle_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_dir": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 2048,
+        "peak": 0.0
+      },
+      "trim_line": {
+        "beyond": 0,
+        "different": 677,
+        "files": 78,
+        "n": 2048,
+        "peak": 7.407038538076449e-09
+      },
+      "vertex": {
+        "beyond": 0,
+        "different": 583,
+        "files": 78,
+        "n": 1520,
+        "peak": 7.407038538076449e-09
+      },
+      "wall_dir": {
+        "beyond": 0,
+        "different": 0,
+        "files": 8,
+        "n": 8,
+        "peak": 0.0
+      },
+      "wall_pole": {
+        "beyond": 0,
+        "different": 24,
+        "files": 8,
+        "n": 24,
+        "peak": 7.275957614183426e-15
+      }
+    },
+    "inverse_geometry": {
+      "cylinder": {
+        "beyond": 94,
+        "different": 94,
+        "files": 56,
+        "n": 100,
+        "peak": 8.284928298962768e-12
+      },
+      "cylinder_radius": {
+        "beyond": 0,
+        "different": 0,
+        "files": 56,
+        "n": 100,
+        "peak": 0.0
+      },
+      "cylinder_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 56,
+        "n": 100,
+        "peak": 0.0
+      },
+      "cylinder_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 56,
+        "n": 100,
+        "peak": 0.0
+      },
+      "endpoint": {
+        "beyond": 1971,
+        "different": 1971,
+        "files": 78,
+        "n": 4680,
+        "peak": 7.407038538076449e-09
+      },
+      "plane": {
+        "beyond": 174,
+        "different": 174,
+        "files": 78,
+        "n": 822,
+        "peak": 6.670133195774142e-09
+      },
+      "plane_x": {
+        "beyond": 34,
+        "different": 34,
+        "files": 78,
+        "n": 822,
+        "peak": 1.0
+      },
+      "plane_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 822,
+        "peak": 0.0
+      },
+      "trim_circle": {
+        "beyond": 288,
+        "different": 288,
+        "files": 78,
+        "n": 292,
+        "peak": 6.655518150489037e-09
+      },
+      "trim_circle_radius": {
+        "beyond": 242,
+        "different": 242,
+        "files": 78,
+        "n": 292,
+        "peak": 5.9375837579978e-11
+      },
+      "trim_circle_x": {
+        "beyond": 288,
+        "different": 288,
+        "files": 78,
+        "n": 292,
+        "peak": 1.2534994986435066e-08
+      },
+      "trim_circle_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_dir": {
+        "beyond": 492,
+        "different": 492,
+        "files": 78,
+        "n": 2048,
+        "peak": 3.5140036059311264e-06
+      },
+      "trim_line": {
+        "beyond": 677,
+        "different": 677,
+        "files": 78,
+        "n": 2048,
+        "peak": 7.407038538076449e-09
+      },
+      "vertex": {
+        "beyond": 583,
+        "different": 583,
+        "files": 78,
+        "n": 1520,
+        "peak": 7.407038538076449e-09
+      },
+      "wall_dir": {
+        "beyond": 0,
+        "different": 0,
+        "files": 8,
+        "n": 8,
+        "peak": 0.0
+      },
+      "wall_pole": {
+        "beyond": 24,
+        "different": 24,
+        "files": 8,
+        "n": 24,
+        "peak": 1.0913936421275139e-14
+      }
+    },
+    "moved": {
+      "cylinder": {
+        "beyond": 140,
+        "different": 140,
+        "files": 78,
+        "n": 146,
+        "peak": 6.655514681042085e-09
+      },
+      "cylinder_radius": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "cylinder_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "cylinder_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "endpoint": {
+        "beyond": 1872,
+        "different": 1872,
+        "files": 78,
+        "n": 4680,
+        "peak": 1.1730588722613788e-08
+      },
+      "plane": {
+        "beyond": 174,
+        "different": 174,
+        "files": 78,
+        "n": 822,
+        "peak": 6.670133195774142e-09
+      },
+      "plane_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 822,
+        "peak": 0.0
+      },
+      "plane_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 822,
+        "peak": 0.0
+      },
+      "trim_circle": {
+        "beyond": 281,
+        "different": 281,
+        "files": 78,
+        "n": 292,
+        "peak": 6.655518150489037e-09
+      },
+      "trim_circle_radius": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_circle_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_circle_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_dir": {
+        "beyond": 68,
+        "different": 68,
+        "files": 78,
+        "n": 2048,
+        "peak": 1.1102230246251565e-16
+      },
+      "trim_line": {
+        "beyond": 677,
+        "different": 677,
+        "files": 78,
+        "n": 2048,
+        "peak": 7.407038538076449e-09
+      },
+      "vertex": {
+        "beyond": 583,
+        "different": 583,
+        "files": 78,
+        "n": 1520,
+        "peak": 7.407038538076449e-09
+      },
+      "wall_dir": {
+        "beyond": 0,
+        "different": 0,
+        "files": 8,
+        "n": 8,
+        "peak": 0.0
+      },
+      "wall_pole": {
+        "beyond": 24,
+        "different": 24,
+        "files": 8,
+        "n": 24,
+        "peak": 7.275957614183426e-15
+      }
+    },
+    "placed": {
+      "cylinder": {
+        "beyond": 0,
+        "different": 140,
+        "files": 78,
+        "n": 146,
+        "peak": 6.655514681042085e-09
+      },
+      "cylinder_radius": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "cylinder_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "cylinder_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "endpoint": {
+        "beyond": 0,
+        "different": 1861,
+        "files": 78,
+        "n": 4680,
+        "peak": 7.407038538076449e-09
+      },
+      "plane": {
+        "beyond": 0,
+        "different": 174,
+        "files": 78,
+        "n": 822,
+        "peak": 6.670133195774142e-09
+      },
+      "plane_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 822,
+        "peak": 0.0
+      },
+      "plane_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 822,
+        "peak": 0.0
+      },
+      "trim_circle": {
+        "beyond": 0,
+        "different": 281,
+        "files": 78,
+        "n": 292,
+        "peak": 6.655518150489037e-09
+      },
+      "trim_circle_radius": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_circle_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_circle_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_dir": {
+        "beyond": 68,
+        "different": 68,
+        "files": 78,
+        "n": 2048,
+        "peak": 1.1102230246251565e-16
+      },
+      "trim_line": {
+        "beyond": 0,
+        "different": 677,
+        "files": 78,
+        "n": 2048,
+        "peak": 7.407038538076449e-09
+      },
+      "vertex": {
+        "beyond": 0,
+        "different": 583,
+        "files": 78,
+        "n": 1520,
+        "peak": 7.407038538076449e-09
+      },
+      "wall_dir": {
+        "beyond": 0,
+        "different": 0,
+        "files": 8,
+        "n": 8,
+        "peak": 0.0
+      },
+      "wall_pole": {
+        "beyond": 0,
+        "different": 24,
+        "files": 8,
+        "n": 24,
+        "peak": 7.275957614183426e-15
+      }
+    },
+    "underlying": {
+      "cylinder": {
+        "beyond": 0,
+        "different": 140,
+        "files": 78,
+        "n": 146,
+        "peak": 6.655514681042085e-09
+      },
+      "cylinder_radius": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "cylinder_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "cylinder_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 146,
+        "peak": 0.0
+      },
+      "endpoint": {
+        "beyond": 256,
+        "different": 1872,
+        "files": 78,
+        "n": 4680,
+        "peak": 1.1730588722613788e-08
+      },
+      "plane": {
+        "beyond": 0,
+        "different": 174,
+        "files": 78,
+        "n": 822,
+        "peak": 6.670133195774142e-09
+      },
+      "plane_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 822,
+        "peak": 0.0
+      },
+      "plane_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 822,
+        "peak": 0.0
+      },
+      "trim_circle": {
+        "beyond": 0,
+        "different": 281,
+        "files": 78,
+        "n": 292,
+        "peak": 6.655518150489037e-09
+      },
+      "trim_circle_radius": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_circle_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_circle_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_dir": {
+        "beyond": 68,
+        "different": 68,
+        "files": 78,
+        "n": 2048,
+        "peak": 1.1102230246251565e-16
+      },
+      "trim_line": {
+        "beyond": 0,
+        "different": 677,
+        "files": 78,
+        "n": 2048,
+        "peak": 7.407038538076449e-09
+      },
+      "vertex": {
+        "beyond": 0,
+        "different": 583,
+        "files": 78,
+        "n": 1520,
+        "peak": 7.407038538076449e-09
+      },
+      "wall_dir": {
+        "beyond": 0,
+        "different": 0,
+        "files": 8,
+        "n": 8,
+        "peak": 0.0
+      },
+      "wall_pole": {
+        "beyond": 0,
+        "different": 24,
+        "files": 8,
+        "n": 24,
+        "peak": 7.275957614183426e-15
+      }
+    },
+    "world_geometry": {
+      "cylinder": {
+        "beyond": 0,
+        "different": 94,
+        "files": 56,
+        "n": 100,
+        "peak": 8.284928298962768e-12
+      },
+      "cylinder_radius": {
+        "beyond": 0,
+        "different": 0,
+        "files": 56,
+        "n": 100,
+        "peak": 0.0
+      },
+      "cylinder_x": {
+        "beyond": 0,
+        "different": 0,
+        "files": 56,
+        "n": 100,
+        "peak": 0.0
+      },
+      "cylinder_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 56,
+        "n": 100,
+        "peak": 0.0
+      },
+      "endpoint": {
+        "beyond": 509,
+        "different": 1962,
+        "files": 78,
+        "n": 4680,
+        "peak": 1.1725013321361999e-08
+      },
+      "plane": {
+        "beyond": 0,
+        "different": 174,
+        "files": 78,
+        "n": 822,
+        "peak": 6.670133195774142e-09
+      },
+      "plane_x": {
+        "beyond": 34,
+        "different": 34,
+        "files": 78,
+        "n": 822,
+        "peak": 1.0
+      },
+      "plane_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 822,
+        "peak": 0.0
+      },
+      "trim_circle": {
+        "beyond": 232,
+        "different": 288,
+        "files": 78,
+        "n": 292,
+        "peak": 6.655518150489037e-09
+      },
+      "trim_circle_radius": {
+        "beyond": 242,
+        "different": 242,
+        "files": 78,
+        "n": 292,
+        "peak": 5.9375837579978e-11
+      },
+      "trim_circle_x": {
+        "beyond": 288,
+        "different": 288,
+        "files": 78,
+        "n": 292,
+        "peak": 1.2534994986435066e-08
+      },
+      "trim_circle_z": {
+        "beyond": 0,
+        "different": 0,
+        "files": 78,
+        "n": 292,
+        "peak": 0.0
+      },
+      "trim_dir": {
+        "beyond": 492,
+        "different": 492,
+        "files": 78,
+        "n": 2048,
+        "peak": 3.5140036059311264e-06
+      },
+      "trim_line": {
+        "beyond": 0,
+        "different": 677,
+        "files": 78,
+        "n": 2048,
+        "peak": 7.407038538076449e-09
+      },
+      "vertex": {
+        "beyond": 0,
+        "different": 583,
+        "files": 78,
+        "n": 1520,
+        "peak": 7.407038538076449e-09
+      },
+      "wall_dir": {
+        "beyond": 0,
+        "different": 0,
+        "files": 8,
+        "n": 8,
+        "peak": 0.0
+      },
+      "wall_pole": {
+        "beyond": 10,
+        "different": 24,
+        "files": 8,
+        "n": 24,
+        "peak": 1.0913936421275139e-14
+      }
+    }
+  },
+  "closure": {
+    "area": 1.3775482443634246e-07,
+    "closest": 9.570437769094087e-09,
+    "direct": {
+      "median": 2.384185791015625e-07,
+      "miss": 57,
+      "n": 78,
+      "peak": 0.2529547351949305,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        53,
+        50,
+        52,
+        44,
+        16
+      ]
+    },
+    "edges": 2340,
+    "end": 9.570437769094087e-09,
+    "faces": 976,
+    "independent": {
+      "median": 7.298569752714007e-10,
+      "miss": 18,
+      "n": 78,
+      "peak": 4.52651008431962e-07,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13,
+        14,
+        5
+      ]
+    },
+    "inside": 9.570437769094087e-09,
+    "inverse": {
+      "median": 1.1903330813399416e-09,
+      "miss": 15,
+      "n": 78,
+      "peak": 1.8041464500129223e-07,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        2,
+        2
+      ]
+    },
+    "joined": {
+      "median": 2.93080160372143e-10,
+      "miss": 15,
+      "n": 78,
+      "peak": 3.4540251413996613e-07,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13,
+        3,
+        1
+      ]
+    },
+    "joined_sensitivity": 5.69914238792527e-12,
+    "loop": 3.4772226100989254e-09,
+    "quadrature": 4.0677020559562385e-12,
+    "sensitivity": 2.755098820787923e-07,
+    "uses": 4680
+  },
+  "distances": {
+    "cap": {
+      "cylinder": {
+        "corrected": 1.734723475976807e-15,
+        "local": 1.734723475976807e-15,
+        "n": 3812,
+        "world": 1.734723475976807e-15
+      },
+      "line": {
+        "corrected": 1.7763568394002505e-15,
+        "local": 1.7763568394002505e-15,
+        "n": 1452,
+        "world": 1.7763568394002505e-15
+      },
+      "n": 276,
+      "residual": 0.0,
+      "shift": 0.0
+    },
+    "oblique": {
+      "cylinder": {
+        "corrected": 1.9170814403898845e-09,
+        "local": 4.376064387896662e-15,
+        "n": 204,
+        "world": 2.0705692030937146e-09
+      },
+      "line": {
+        "corrected": 1.9170814403898845e-09,
+        "local": 4.660385794818211e-15,
+        "n": 420,
+        "world": 2.7809249029316595e-09
+      },
+      "n": 156,
+      "residual": 8.288630402107391e-16,
+      "shift": 1.7263575044368885e-09
+    },
+    "side": {
+      "cylinder": {
+        "corrected": 0.0,
+        "local": 0.0,
+        "n": 48,
+        "world": 0.0
+      },
+      "line": {
+        "corrected": 3.552713678800501e-15,
+        "local": 3.552713678800501e-15,
+        "n": 1632,
+        "world": 3.552713678800501e-15
+      },
+      "n": 390,
+      "residual": 4.074535847609084e-09,
+      "shift": 4.074535847609084e-09
+    }
+  },
+  "measurement": {
+    "axis_compound": {
+      "median": 4.76837158203125e-07,
+      "miss": 57,
+      "miss_by_term": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        51,
+        49,
+        52,
+        51,
+        0
+      ],
+      "miss_ids": [
+        66,
+        72,
+        74,
+        80,
+        82,
+        88,
+        90,
+        96,
+        98,
+        104,
+        106,
+        112,
+        114,
+        120,
+        122,
+        128,
+        129,
+        132,
+        134,
+        140,
+        142,
+        148,
+        150,
+        156,
+        158,
+        160,
+        162,
+        164,
+        166,
+        168,
+        170,
+        172,
+        174,
+        176,
+        178,
+        180,
+        182,
+        184,
+        186,
+        188,
+        258,
+        260,
+        282,
+        288,
+        290,
+        296,
+        298,
+        304,
+        306,
+        312,
+        314,
+        320,
+        322,
+        328,
+        330,
+        334,
+        336
+      ],
+      "n": 78,
+      "peak": 0.19069906058964942
+    },
+    "axis_leaf": {
+      "median": 4.6403872842550276e-11,
+      "miss": 0,
+      "miss_by_term": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "miss_ids": [],
+      "n": 78,
+      "peak": 1.1641532182693481e-10
+    },
+    "axis_phys": {
+      "median": 1.1932570487260818e-09,
+      "miss": 21,
+      "miss_by_term": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20,
+        21,
+        16
+      ],
+      "miss_ids": [
+        66,
+        72,
+        74,
+        80,
+        82,
+        88,
+        90,
+        96,
+        98,
+        104,
+        106,
+        112,
+        114,
+        120,
+        122,
+        128,
+        320,
+        328,
+        330,
+        334,
+        336
+      ],
+      "n": 78,
+      "peak": 5.90508729665121e-06
+    },
+    "axis_world": {
+      "median": 2.384185791015625e-07,
+      "miss": 59,
+      "miss_by_term": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        50,
+        52,
+        52,
+        45,
+        0
+      ],
+      "miss_ids": [
+        66,
+        72,
+        74,
+        80,
+        82,
+        88,
+        90,
+        96,
+        98,
+        104,
+        106,
+        112,
+        114,
+        120,
+        122,
+        128,
+        129,
+        132,
+        134,
+        140,
+        142,
+        148,
+        150,
+        156,
+        158,
+        160,
+        162,
+        164,
+        166,
+        168,
+        170,
+        172,
+        174,
+        176,
+        178,
+        180,
+        182,
+        184,
+        186,
+        188,
+        258,
+        260,
+        272,
+        280,
+        282,
+        288,
+        290,
+        296,
+        298,
+        304,
+        306,
+        312,
+        314,
+        320,
+        322,
+        328,
+        330,
+        334,
+        336
+      ],
+      "n": 78,
+      "peak": 0.18282444990743563
+    },
+    "copy": {
+      "median": 6.984919309616089e-10,
+      "miss": 20,
+      "miss_by_term": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        19,
+        20,
+        18
+      ],
+      "miss_ids": [
+        66,
+        72,
+        74,
+        80,
+        82,
+        88,
+        90,
+        96,
+        98,
+        104,
+        106,
+        112,
+        114,
+        120,
+        122,
+        128,
+        328,
+        330,
+        334,
+        336
+      ],
+      "n": 78,
+      "peak": 4.8950480699356795e-06
+    },
+    "local": {
+      "median": 4.6403872842550276e-11,
+      "miss": 0,
+      "miss_by_term": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "miss_ids": [],
+      "n": 78,
+      "peak": 1.1641532182693481e-10
+    },
+    "world_phys": {
+      "median": 1.1903330813399416e-09,
+      "miss": 15,
+      "miss_by_term": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        2,
+        2
+      ],
+      "miss_ids": [
+        72,
+        80,
+        88,
+        96,
+        98,
+        104,
+        106,
+        112,
+        114,
+        120,
+        122,
+        128,
+        330,
+        334,
+        336
+      ],
+      "n": 78,
+      "peak": 1.8041464500129223e-07
+    },
+    "world_world": {
+      "median": 2.384185791015625e-07,
+      "miss": 57,
+      "miss_by_term": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        53,
+        50,
+        52,
+        44,
+        16
+      ],
+      "miss_ids": [
+        66,
+        72,
+        74,
+        80,
+        82,
+        88,
+        90,
+        96,
+        98,
+        104,
+        106,
+        112,
+        114,
+        120,
+        122,
+        128,
+        129,
+        132,
+        134,
+        140,
+        142,
+        148,
+        150,
+        156,
+        158,
+        160,
+        162,
+        164,
+        166,
+        168,
+        170,
+        172,
+        174,
+        176,
+        178,
+        180,
+        182,
+        184,
+        186,
+        188,
+        258,
+        260,
+        280,
+        288,
+        290,
+        296,
+        298,
+        304,
+        306,
+        312,
+        314,
+        320,
+        322,
+        328,
+        330,
+        334,
+        336
+      ],
+      "n": 78,
+      "peak": 0.2529547351949305
+    }
+  },
+  "miss": [
+    "72",
+    "80",
+    "88",
+    "96",
+    "98",
+    "104",
+    "106",
+    "112",
+    "114",
+    "120",
+    "122",
+    "128",
+    "330",
+    "334",
+    "336"
+  ],
+  "neighbor": {
+    "after": {
+      "median": 3.177961178798792e-09,
+      "miss": 12,
+      "n": 32,
+      "peak": 1.0864015650534585e-07
+    },
+    "before": {
+      "median": 3.2158026334395364e-09,
+      "miss": 12,
+      "n": 32,
+      "peak": 1.0864015650534585e-07
+    },
+    "better": 10,
+    "gain": 0,
+    "lost": 0,
+    "worse": 8
+  },
+  "planes-new": {
+    "all": {
+      "median": 8.192e-11,
+      "miss": 11,
+      "n": 78,
+      "peak": 1.2828544870253728e-07,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0
+      ]
+    },
+    "cap": {
+      "median": 4.6403872842550276e-11,
+      "miss": 0,
+      "n": 78,
+      "peak": 1.1641532182693481e-10,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "corrected": {
+      "median": 1.1641532182693481e-09,
+      "miss": 15,
+      "n": 78,
+      "peak": 1.8041464500129223e-07,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13,
+        2,
+        2
+      ]
+    },
+    "delta": {
+      "after": {
+        "median": 1.1641532182693481e-09,
+        "miss": 15,
+        "n": 78,
+        "peak": 1.8041464500129223e-07
+      },
+      "before": {
+        "median": 1.1903330813399416e-09,
+        "miss": 15,
+        "n": 78,
+        "peak": 1.8041464500129223e-07
+      },
+      "better": 37,
+      "gain": 0,
+      "lost": 0,
+      "worse": 15
+    },
+    "displacement": 1.7263568319439778e-09,
+    "local": {
+      "median": 4.6403872842550276e-11,
+      "miss": 0,
+      "n": 78,
+      "peak": 1.1641532182693481e-10,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "oblique": {
+      "median": 8.192e-11,
+      "miss": 11,
+      "n": 78,
+      "peak": 1.0436101079689908e-07,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0
+      ]
+    },
+    "parallel": {
+      "median": 5.820766091346741e-11,
+      "miss": 8,
+      "n": 78,
+      "peak": 6.686736055780195e-08,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0
+      ]
+    },
+    "recovered": {
+      "median": 5.820766091346741e-11,
+      "miss": 8,
+      "n": 78,
+      "peak": 6.686736055780195e-08,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0
+      ]
+    },
+    "residual": 8.288630402105372e-16,
+    "sides": {
+      "median": 8.192e-11,
+      "miss": 11,
+      "n": 78,
+      "peak": 1.2828544870253728e-07,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0
+      ]
+    },
+    "world": {
+      "median": 1.1903330813399416e-09,
+      "miss": 15,
+      "n": 78,
+      "peak": 1.8041464500129223e-07,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        2,
+        2
+      ]
+    }
+  },
+  "planes-old": {
+    "all": {
+      "median": 8.192e-11,
+      "miss": 11,
+      "n": 78,
+      "peak": 1.2828544870253728e-07,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0
+      ]
+    },
+    "cap": {
+      "median": 4.6403872842550276e-11,
+      "miss": 0,
+      "n": 78,
+      "peak": 1.1641532182693481e-10,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "corrected": {
+      "median": 1.1641532182693481e-09,
+      "miss": 15,
+      "n": 78,
+      "peak": 1.8041464500129223e-07,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13,
+        2,
+        2
+      ]
+    },
+    "delta": {
+      "after": {
+        "median": 1.1641532182693481e-09,
+        "miss": 15,
+        "n": 78,
+        "peak": 1.8041464500129223e-07
+      },
+      "before": {
+        "median": 1.1903330813399416e-09,
+        "miss": 15,
+        "n": 78,
+        "peak": 1.8041464500129223e-07
+      },
+      "better": 37,
+      "gain": 0,
+      "lost": 0,
+      "worse": 16
+    },
+    "displacement": 1.7263568319439778e-09,
+    "local": {
+      "median": 4.6403872842550276e-11,
+      "miss": 0,
+      "n": 78,
+      "peak": 1.1641532182693481e-10,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "oblique": {
+      "median": 8.192e-11,
+      "miss": 11,
+      "n": 78,
+      "peak": 1.0447227385850329e-07,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0
+      ]
+    },
+    "parallel": {
+      "median": 5.820766091346741e-11,
+      "miss": 8,
+      "n": 78,
+      "peak": 6.686736055780195e-08,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0
+      ]
+    },
+    "recovered": {
+      "median": 5.820766091346741e-11,
+      "miss": 8,
+      "n": 78,
+      "peak": 6.686736055780195e-08,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0
+      ]
+    },
+    "residual": 8.288630402105372e-16,
+    "sides": {
+      "median": 8.192e-11,
+      "miss": 11,
+      "n": 78,
+      "peak": 1.2828544870253728e-07,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0
+      ]
+    },
+    "world": {
+      "median": 1.1903330813399416e-09,
+      "miss": 15,
+      "n": 78,
+      "peak": 1.8041464500129223e-07,
+      "term_misses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        2,
+        2
+      ]
+    }
+  },
+  "primary": {
+    "after": {
+      "median": 5.238689482212067e-10,
+      "miss": 15,
+      "n": 146,
+      "peak": 1.8041464500129223e-07
+    },
+    "before": {
+      "median": 5.238689482212067e-10,
+      "miss": 15,
+      "n": 146,
+      "peak": 1.8041464500129223e-07
+    },
+    "better": 11,
+    "fail_build": 191,
+    "gain": 0,
+    "lost": 0,
+    "max_bounds": 2.0798971434032865e-10,
+    "max_volume": 2.495643260123887e-10,
+    "valid_imports": 438,
+    "worse": 10
+  },
+  "random": {
+    "changed": 68,
+    "length": 2.222625037495707e-05,
+    "n": 120,
+    "radius": 1.9984014443252818e-15,
+    "refused": 29,
+    "tilted": 53
+  },
+  "reader": {
+    "nonzero": 76,
+    "programs": 78,
+    "unchanged_original": 124,
+    "unsupported_mapped": 78
+  },
+  "rims": {
+    "after_cut": 32,
+    "extra_samples": 464,
+    "ids": [
+      1,
+      2,
+      14,
+      15,
+      40,
+      41,
+      66,
+      74,
+      82,
+      90,
+      98,
+      106,
+      114,
+      122,
+      129,
+      133,
+      134,
+      141,
+      142,
+      149,
+      150,
+      157,
+      158,
+      165,
+      166,
+      173,
+      174,
+      181,
+      182
+    ],
+    "maxima": {
+      "occt_error": 4.021483146487981e-10,
+      "reader_error": 1.4302512507669007e-09,
+      "residual": 6.162848009694244e-12,
+      "station": 3.065856806228062e-05,
+      "sweep": 0.0005176776943819593,
+      "width": 5.176776943819591e-07
+    },
+    "mins": {
+      "sweep": 2.0705524084174828e-07,
+      "width": 2.0705524084174828e-07
+    },
+    "n": 58
+  },
+  "rotation-new": {
+    "after": {
+      "median": 6.2372778607736775e-06,
+      "miss": 80,
+      "n": 80,
+      "peak": 1.8866102766562172e-05
+    },
+    "before": {
+      "median": 5.98200216892157e-06,
+      "miss": 80,
+      "n": 80,
+      "peak": 1.9021741968692855e-05
+    },
+    "better": 14,
+    "gain": 0,
+    "lost": 0,
+    "worse": 18
+  },
+  "rotations": {
+    "assembly": {
+      "after_copy": {
+        "cylinder": 3.662645969029567e-08,
+        "cylinder_radius": 0.0,
+        "cylinder_x": 2.7996579598928873e-16,
+        "cylinder_z": 1.6318699869059672e-16,
+        "endpoint": 4.321406347439132e-08,
+        "plane": 4.3144942376974834e-08,
+        "plane_x": 3.4621207256295286e-16,
+        "plane_z": 3.4621207256295286e-16,
+        "trim_circle": 3.8408616800712064e-08,
+        "trim_circle_radius": 0.0,
+        "trim_circle_x": 3.170571298883257e-16,
+        "trim_circle_z": 2.697147287312452e-16,
+        "trim_dir": 3.4621207256295286e-16,
+        "trim_line": 4.3144942376974834e-08,
+        "vertex": 7.348010583541647e-09
+      },
+      "leaf": {
+        "median": 5.169878828456422e-11,
+        "miss": 0,
+        "miss_by_term": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 80,
+        "peak": 9.047287949798739e-11
+      },
+      "physical": {
+        "median": 2.234425507067987e-05,
+        "miss": 80,
+        "miss_by_term": [
+          0,
+          2,
+          4,
+          5,
+          0,
+          0,
+          0,
+          80,
+          80,
+          80
+        ],
+        "n": 80,
+        "peak": 6.936752126506174e-05
+      },
+      "transform_error": 5.551115123125783e-16,
+      "world": {
+        "cylinder": 7.247740096863238e-09,
+        "cylinder_radius": 0.0,
+        "cylinder_x": 2.871470775934557e-16,
+        "cylinder_z": 1.6318699869059672e-16,
+        "endpoint": 7.348010583541647e-09,
+        "plane": 7.260147478057791e-09,
+        "plane_x": 2.550045874330548e-16,
+        "plane_z": 2.550045874330548e-16,
+        "trim_circle": 7.359212647671732e-09,
+        "trim_circle_radius": 0.0,
+        "trim_circle_x": 2.7749603625536608e-16,
+        "trim_circle_z": 2.330750386426458e-16,
+        "trim_dir": 3.136625892314721e-16,
+        "trim_line": 7.348010583541647e-09,
+        "vertex": 7.348010583541647e-09
+      }
+    },
+    "axis": {
+      "after_copy": {
+        "cylinder": 3.662645969029567e-08,
+        "cylinder_radius": 0.0,
+        "cylinder_x": 2.7996579598928873e-16,
+        "cylinder_z": 1.6318699869059672e-16,
+        "endpoint": 4.321406347439132e-08,
+        "plane": 4.3144942376974834e-08,
+        "plane_x": 3.4621207256295286e-16,
+        "plane_z": 3.4621207256295286e-16,
+        "trim_circle": 3.8408616800712064e-08,
+        "trim_circle_radius": 0.0,
+        "trim_circle_x": 3.170571298883257e-16,
+        "trim_circle_z": 2.697147287312452e-16,
+        "trim_dir": 3.4621207256295286e-16,
+        "trim_line": 4.3144942376974834e-08,
+        "vertex": 7.348010583541647e-09
+      },
+      "leaf": {
+        "median": 5.169878828456422e-11,
+        "miss": 0,
+        "miss_by_term": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 80,
+        "peak": 9.047287949798739e-11
+      },
+      "physical": {
+        "median": 2.234425507067987e-05,
+        "miss": 80,
+        "miss_by_term": [
+          0,
+          2,
+          4,
+          5,
+          0,
+          0,
+          0,
+          80,
+          80,
+          80
+        ],
+        "n": 80,
+        "peak": 6.936752126506174e-05
+      },
+      "transform_error": 5.551115123125783e-16,
+      "world": {
+        "cylinder": 7.247740096863238e-09,
+        "cylinder_radius": 0.0,
+        "cylinder_x": 2.871470775934557e-16,
+        "cylinder_z": 1.6318699869059672e-16,
+        "endpoint": 7.348010583541647e-09,
+        "plane": 7.260147478057791e-09,
+        "plane_x": 2.550045874330548e-16,
+        "plane_z": 2.550045874330548e-16,
+        "trim_circle": 7.359212647671732e-09,
+        "trim_circle_radius": 0.0,
+        "trim_circle_x": 2.7749603625536608e-16,
+        "trim_circle_z": 2.330750386426458e-16,
+        "trim_dir": 3.136625892314721e-16,
+        "trim_line": 7.348010583541647e-09,
+        "vertex": 7.348010583541647e-09
+      }
+    }
+  },
+  "sample-new": {
+    "after": {
+      "median": 3.2319914021344942e-09,
+      "miss": 52,
+      "n": 160,
+      "peak": 1.5558237690303065e-07
+    },
+    "before": {
+      "median": 3.2176629166081534e-09,
+      "miss": 52,
+      "n": 160,
+      "peak": 1.5558237690303065e-07
+    },
+    "better": 41,
+    "gain": 0,
+    "lost": 0,
+    "worse": 20
+  },
+  "split": {
+    "0.0": {
+      "after": {
+        "median": 1.1932570487260818e-09,
+        "miss": 21,
+        "n": 78,
+        "peak": 5.90508729665121e-06
+      },
+      "before": {
+        "median": 1.1903330813399416e-09,
+        "miss": 15,
+        "n": 78,
+        "peak": 1.8041464500129223e-07
+      },
+      "better": 21,
+      "gain": 0,
+      "lost": 6,
+      "worse": 49
+    },
+    "0.25": {
+      "after": {
+        "median": 1.1641532182693481e-09,
+        "miss": 20,
+        "n": 78,
+        "peak": 1.2928794603794813e-06
+      },
+      "before": {
+        "median": 1.1903330813399416e-09,
+        "miss": 15,
+        "n": 78,
+        "peak": 1.8041464500129223e-07
+      },
+      "better": 30,
+      "gain": 0,
+      "lost": 5,
+      "worse": 43
+    },
+    "0.5": {
+      "after": {
+        "median": 4.656612873077393e-10,
+        "miss": 18,
+        "n": 78,
+        "peak": 2.208055247633738e-07
+      },
+      "before": {
+        "median": 1.1903330813399416e-09,
+        "miss": 15,
+        "n": 78,
+        "peak": 1.8041464500129223e-07
+      },
+      "better": 49,
+      "gain": 3,
+      "lost": 6,
+      "worse": 21
+    },
+    "0.75": {
+      "after": {
+        "median": 1.178705133497715e-09,
+        "miss": 19,
+        "n": 78,
+        "peak": 1.5032748049292996e-07
+      },
+      "before": {
+        "median": 1.1903330813399416e-09,
+        "miss": 15,
+        "n": 78,
+        "peak": 1.8041464500129223e-07
+      },
+      "better": 28,
+      "gain": 0,
+      "lost": 4,
+      "worse": 28
+    },
+    "1.0": {
+      "after": {
+        "median": 1.1903330813399416e-09,
+        "miss": 15,
+        "n": 78,
+        "peak": 1.8041464500129223e-07
+      },
+      "before": {
+        "median": 1.1903330813399416e-09,
+        "miss": 15,
+        "n": 78,
+        "peak": 1.8041464500129223e-07
+      },
+      "better": 0,
+      "gain": 0,
+      "lost": 0,
+      "worse": 0
+    }
+  },
+  "support_counts": [
+    76,
+    92
+  ],
+  "timing": {
+    "bytes": [
+      24972.0,
+      25189.0
+    ],
+    "extensions": [
+      "467430891413b45d260d4a96197c213147497cb2e83dc798e4af124f88b2e073",
+      "7db1dc0c063e2696d8441f394f657a817d3cb0cf084d9614be93348280d124f3"
+    ],
+    "paired_us": [
+      227.0105,
+      227.882
+    ],
+    "ratio": 1.0105129524615069,
+    "separate_us": [
+      211.2325,
+      218.959
+    ]
+  }
+}
