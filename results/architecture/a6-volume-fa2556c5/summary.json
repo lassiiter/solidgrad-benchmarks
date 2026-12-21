@@ -1,0 +1,200 @@
+{
+  "added": {
+    "bounds": 2.0372681319713593e-10,
+    "imports": 24,
+    "mesh": 1.599388565454163e-05,
+    "properties": {
+      "median": 2.1360410145386962e-07,
+      "miss": 8,
+      "n": 8,
+      "peak": 5.530938921121229e-07
+    },
+    "volume": 2.4029539198737347e-10
+  },
+  "cost": {
+    "added": {
+      "new_us": 449.293,
+      "old_us": 9949.4565,
+      "ratio": 0.04517044870412581
+    },
+    "kept": {
+      "new_us": 384.899,
+      "old_us": 388.405,
+      "ratio": 0.9994031981413435
+    }
+  },
+  "extra": [
+    65,
+    71,
+    81,
+    87,
+    97,
+    103,
+    113,
+    119
+  ],
+  "focus": [
+    52,
+    53,
+    54,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    71,
+    81,
+    87,
+    89,
+    95,
+    97,
+    103,
+    111,
+    113,
+    119,
+    121,
+    127
+  ],
+  "initial": {
+    "OpenBoundary": 26,
+    "Some(DifferenceRemovedNothing)": 2,
+    "Some(InvertedVolume)": 21,
+    "Some(WatertightnessSwap)": 1
+  },
+  "kept": {
+    "bounds": 2.0798971434032865e-10,
+    "imports": 438,
+    "mesh": 1.5993884205256492e-05,
+    "properties": {
+      "median": 5.238689482212067e-10,
+      "miss": 15,
+      "n": 146,
+      "peak": 1.8041464500129223e-07
+    },
+    "volume": 2.495643260123887e-10
+  },
+  "neighbor": {
+    "median": 8.166325335965776e-09,
+    "miss": 20,
+    "n": 40,
+    "peak": 4.034373709247712e-07
+  },
+  "random": {
+    "max_volume": 2.649966991978924e-10,
+    "median": 1.584818153666692e-08,
+    "miss": 34,
+    "n": 48,
+    "peak": 2.622553969461662e-07
+  },
+  "remaining": {
+    "OpenBoundary": 26,
+    "Some(DifferenceRemovedNothing)": 2,
+    "Some(InvertedVolume)": 13,
+    "Some(WatertightnessSwap)": 1
+  },
+  "retained": {
+    "0.0001": {
+      "fresh": {
+        "fresh": 0.01685858600219079,
+        "normal": 0.0002274942303051438
+      },
+      "frozen": {
+        "frozen": 0.01685858600219079,
+        "normal": 0.00022750266679754896
+      }
+    },
+    "1e-05": {
+      "fresh": {
+        "fresh": 0.0168585860065276,
+        "normal": 0.00024307413543999285
+      },
+      "frozen": {
+        "frozen": 0.0168585860065276,
+        "normal": 0.00023797802482156444
+      }
+    },
+    "body": {
+      "inertia": 5.756022069044459e-07,
+      "inertia_jac": 1.6209844997090698e-07,
+      "jac": 1.6209844997090698e-07,
+      "values": 5.756022069044459e-07,
+      "vol": 2.2566393345018846e-10,
+      "vol_jac": 9.905485431893624e-09
+    },
+    "motion": {
+      "adjoint": 1.6848497944033092e-10,
+      "rate": 1.4746243448549023e-08,
+      "roots": 7.762864101336899e-10
+    },
+    "no_history_forward_refused": 48,
+    "reverse_refused": 16,
+    "world": {
+      "median": 0.05896435980738026,
+      "miss": 8,
+      "n": 8,
+      "peak": 0.24507544134178244
+    }
+  },
+  "reverse": {
+    "after": {
+      "closed_capture_required": 8,
+      "returned": 88
+    },
+    "before": {
+      "build_failed": 20,
+      "refused": 60,
+      "returned": 16
+    },
+    "jac_vjp": {
+      "median": 9.24703105814274e-13,
+      "miss": 4,
+      "n": 104,
+      "peak": 3.495537248614676e-08
+    }
+  },
+  "rotation": {
+    "local": {
+      "count": 0,
+      "ids": [],
+      "n": 32,
+      "peak": 2.3998279752301954e-10
+    },
+    "moved_first": {
+      "count": 16,
+      "ids": [
+        81,
+        87,
+        113,
+        119
+      ],
+      "n": 32,
+      "peak": 0.0168585860065276
+    },
+    "moved_last": {
+      "count": 16,
+      "ids": [
+        81,
+        87,
+        113,
+        119
+      ],
+      "n": 32,
+      "peak": 0.0168585860065276
+    }
+  },
+  "trace": {
+    "cap_errors": 8,
+    "general": 225,
+    "near_positive": 21,
+    "open_range": [
+      13,
+      154
+    ],
+    "stage": {
+      "203": 8,
+      "317": 13
+    },
+    "volume_error": 4.9960036108132044e-14
+  }
+}
