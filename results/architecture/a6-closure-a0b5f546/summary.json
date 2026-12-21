@@ -1,0 +1,147 @@
+{
+  "count": {
+    "built": 146,
+    "Ok(false)": 104,
+    "meshes": 292,
+    "valid_step": 414,
+    "refused": 99,
+    "Ok(true)": 8,
+    "degradation_rejected": 92,
+    "step_properties_over_1e-8": 81,
+    "removed": 28,
+    "Err(IncompleteLineage)": 34,
+    "mesh_report_clean": 7,
+    "invalid_step": 24,
+    "prior_exchange": 3,
+    "prior_motion": 4
+  },
+  "groups": {
+    "1.0 before": {
+      "programs": 107,
+      "built": 35,
+      "exchange": 35,
+      "properties_over_1e-8": 5,
+      "removed": 22
+    },
+    "0.001 before": {
+      "programs": 45,
+      "built": 8,
+      "exchange": 8
+    },
+    "1000.0 before": {
+      "programs": 45,
+      "built": 25,
+      "exchange": 21,
+      "removed": 4
+    },
+    "0.001 after": {
+      "programs": 32,
+      "built": 16,
+      "exchange": 16,
+      "properties_over_1e-8": 16
+    },
+    "1.0 after": {
+      "programs": 76,
+      "built": 46,
+      "exchange": 46,
+      "properties_over_1e-8": 6
+    },
+    "1000.0 after": {
+      "programs": 32,
+      "built": 16,
+      "exchange": 12,
+      "removed": 2
+    }
+  },
+  "peak": {
+    "input_gap_mm": 1.0593032836914058e-08,
+    "analytic_projection_mm": 1.0593032836914058e-08,
+    "mesh_volume": 1.5993884205256492e-05,
+    "continuous_volume": 2.192457326799513e-10,
+    "step_bounds": 2.994568149006227e-09,
+    "step_volume": 4.734714789435332e-10,
+    "step_properties": 3.3709341870943405e-05
+  },
+  "removed": [
+    43,
+    44,
+    143,
+    145,
+    183,
+    223,
+    224,
+    225,
+    239,
+    240,
+    241,
+    253,
+    255,
+    257,
+    259,
+    283,
+    285,
+    287,
+    293,
+    299,
+    307,
+    309,
+    315,
+    317,
+    323,
+    325,
+    333,
+    335
+  ],
+  "invalid_step": [
+    221,
+    222,
+    229,
+    230,
+    237,
+    238,
+    245,
+    246
+  ],
+  "cost": {
+    "base": {
+      "retained": {
+        "n": 47,
+        "median_us": 99.46,
+        "peak_bytes": 80616
+      },
+      "refused": {
+        "n": 21,
+        "median_us": 13624.789,
+        "peak_bytes": 425766
+      },
+      "removed": {
+        "n": 5,
+        "median_us": 16541.947,
+        "peak_bytes": 345396
+      }
+    },
+    "after": {
+      "retained": {
+        "n": 47,
+        "median_us": 102.085,
+        "peak_bytes": 80616
+      },
+      "refused": {
+        "n": 21,
+        "median_us": 13046.893,
+        "peak_bytes": 425766
+      },
+      "removed": {
+        "n": 5,
+        "median_us": 16904.767,
+        "peak_bytes": 345396
+      }
+    }
+  },
+  "independent": {
+    "n": 51,
+    "properties_over_1e_8": 4,
+    "worst_volume": 3.123856863402367e-09,
+    "worst_quad": 1.7059254523168434e-11
+  }
+}

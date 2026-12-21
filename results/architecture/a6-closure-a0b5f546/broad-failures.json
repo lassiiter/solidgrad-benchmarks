@@ -1,0 +1,17 @@
+[
+  "tests/differentiation/test_cap_motion.py::test_sliding_cap_vertices[-37.0-0.0]",
+  "tests/geometry/test_arc_phase.py::test_shared_arc_endpoint_follows_rotation[39.0-12.0-True]",
+  "tests/geometry/test_arc_phase.py::test_shared_arc_endpoint_follows_rotation[90.0-12.0-True]",
+  "tests/geometry/test_arc_phase.py::test_shared_arc_endpoint_follows_rotation[123.0-12.0-True]",
+  "tests/geometry/test_chord_endpoint.py::test_cap_and_continuous_volume[endpoint0]",
+  "tests/geometry/test_chord_endpoint.py::test_cap_and_continuous_volume[endpoint2]",
+  "tests/geometry/test_chord_endpoint.py::test_cap_and_continuous_volume[endpoint4]",
+  "tests/geometry/test_chord_endpoint.py::test_step_orientation[endpoint0]",
+  "tests/geometry/test_chord_endpoint.py::test_step_orientation[endpoint2]",
+  "tests/geometry/test_chord_endpoint.py::test_step_orientation[endpoint4]",
+  "tests/geometry/test_chord_endpoint.py::test_inconsistent_wall_corner_stays_unsupported[endpoint0]",
+  "tests/geometry/test_chord_endpoint.py::test_inconsistent_wall_corner_stays_unsupported[endpoint2]",
+  "tests/geometry/test_chord_endpoint.py::test_inconsistent_wall_corner_stays_unsupported[endpoint4]",
+  "tests/geometry/test_rim_clearance.py::test_wall_clearance[-0.01-False]",
+  "tests/geometry/test_trimmed_moments.py::test_trimmed_moments[0.2-0.16-False]"
+]
