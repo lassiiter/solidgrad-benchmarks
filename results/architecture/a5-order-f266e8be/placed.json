@@ -1,0 +1,17 @@
+{
+  "full_builds": 0,
+  "built_nodes": 0,
+  "seed_nodes": 0,
+  "surface_comparisons": 0,
+  "local_probes": 0,
+  "output_probes": 0,
+  "contractions": 0,
+  "checked_rows": 120,
+  "moment_columns": 0,
+  "graph_reverse": [
+    3,
+    2,
+    1,
+    0
+  ]
+}
