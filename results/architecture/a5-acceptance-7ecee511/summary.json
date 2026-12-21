@@ -1,0 +1,406 @@
+{
+  "measurements": {
+    "fillet_load_columns": [
+      "circle",
+      "height",
+      "vertices",
+      "expected",
+      "checked",
+      "projected"
+    ],
+    "fillet_load_rows": [
+      [
+        12.0,
+        1.0,
+        104.0,
+        1.0,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      [
+        12.0,
+        1.0,
+        104.0,
+        -1.0,
+        -0.9999999999999999,
+        -0.9999999999999999
+      ],
+      [
+        12.0,
+        1.0,
+        104.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        24.0,
+        2.0,
+        416.0,
+        1.0,
+        1.0000000000000007,
+        1.0000000000000007
+      ],
+      [
+        24.0,
+        2.0,
+        416.0,
+        -1.0,
+        -1.0000000000000007,
+        -1.0000000000000007
+      ],
+      [
+        24.0,
+        2.0,
+        416.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        48.0,
+        4.0,
+        1652.0,
+        1.0,
+        1.0000000000000053,
+        1.0000000000000053
+      ],
+      [
+        48.0,
+        4.0,
+        1652.0,
+        -1.0,
+        -1.0000000000000053,
+        -1.0000000000000053
+      ],
+      [
+        48.0,
+        4.0,
+        1652.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "fillet_adjoint": {
+      "count": 244,
+      "median": 1.1102230246251565e-15,
+      "maximum": 4.263256414560601e-14
+    },
+    "fillet_central_loss": {
+      "count": 244,
+      "median": 3.09825276545439e-10,
+      "maximum": 3.0952782115178934e-08
+    },
+    "fillet_replay": {
+      "count": 240,
+      "median": 5.329070518200751e-15,
+      "maximum": 1.3406493525361332e-13
+    },
+    "fillet_additional_generic_replay_successes": 80,
+    "fillet_narrow_velocity": {
+      "count": 16,
+      "median": 1.5418643906059773e-10,
+      "maximum": 3.221679447671588e-10
+    },
+    "fillet_closed_meshes": 56,
+    "fillet_rank_cases": 504,
+    "plate_moment_formula": {
+      "count": 9,
+      "median": 1.7336858982132377e-16,
+      "maximum": 2.0389021274562141e-16
+    },
+    "plate_value_remesh": {
+      "count": 9,
+      "median": 0.0,
+      "maximum": 0.0
+    },
+    "plate_rate_remesh": {
+      "count": 9,
+      "median": 0.0,
+      "maximum": 0.0
+    },
+    "plate_joint_adjoint": {
+      "count": 24,
+      "median": 8.881784197001252e-16,
+      "maximum": 1.4210854715202004e-14
+    },
+    "plate_joint_central_loss": {
+      "count": 24,
+      "median": 3.143032500929621e-10,
+      "maximum": 5.66453195460781e-09
+    },
+    "plate_sample_velocities": 19024,
+    "plate_sweep_adjoint": {
+      "count": 57,
+      "median": 1.0658141036401503e-14,
+      "maximum": 4.796163466380676e-14
+    },
+    "plate_sweep_joint": {
+      "count": 56,
+      "median": 6.525203488649822e-09,
+      "maximum": 8.475758761505858e-08
+    },
+    "plate_sweep_continuous": {
+      "count": 57,
+      "median": 5.818840520532831e-09,
+      "maximum": 1.0037636144488715e-07
+    },
+    "plate_sweep_refused": [
+      14,
+      0.0001
+    ],
+    "box_orders": 132,
+    "plate_orders": 54,
+    "plate_changed_indices": 45
+  },
+  "costs": {
+    "bool_diff_hole": {
+      "visits": 4,
+      "peak_bytes": [
+        415365,
+        424629
+      ],
+      "times_first_ms": [
+        0.56404,
+        0.056604
+      ],
+      "repeat_first_ms": [
+        0.597581,
+        0.060444
+      ]
+    },
+    "shared_tool": {
+      "visits": 6,
+      "peak_bytes": [
+        620016,
+        553869
+      ],
+      "times_first_ms": [
+        0.976281,
+        0.099913
+      ],
+      "repeat_first_ms": [
+        0.91592,
+        0.096969
+      ]
+    },
+    "params1_depth1": {
+      "visits": 5,
+      "peak_bytes": [
+        418440,
+        427712
+      ],
+      "times_first_ms": [
+        0.481057,
+        0.057088
+      ],
+      "repeat_first_ms": [
+        0.496865,
+        0.056177
+      ]
+    },
+    "params1_depth8": {
+      "visits": 12,
+      "peak_bytes": [
+        440027,
+        449299
+      ],
+      "times_first_ms": [
+        0.47626500000000005,
+        0.056998
+      ],
+      "repeat_first_ms": [
+        0.47942599999999996,
+        0.056807
+      ]
+    },
+    "params1_depth32": {
+      "visits": 36,
+      "peak_bytes": [
+        514019,
+        523291
+      ],
+      "times_first_ms": [
+        0.48312499999999997,
+        0.057048
+      ],
+      "repeat_first_ms": [
+        0.5105459999999999,
+        0.056677
+      ]
+    },
+    "params1_depth64": {
+      "visits": 68,
+      "peak_bytes": [
+        612675,
+        621947
+      ],
+      "times_first_ms": [
+        0.484618,
+        0.057979
+      ],
+      "repeat_first_ms": [
+        0.50771,
+        0.05808
+      ]
+    },
+    "params8_depth64": {
+      "visits": 68,
+      "peak_bytes": [
+        612731,
+        621947
+      ],
+      "times_first_ms": [
+        0.664404,
+        0.058179
+      ],
+      "repeat_first_ms": [
+        0.655029,
+        0.057879
+      ]
+    },
+    "params32_depth64": {
+      "visits": 68,
+      "peak_bytes": [
+        612923,
+        621947
+      ],
+      "times_first_ms": [
+        0.919508,
+        0.058491
+      ],
+      "repeat_first_ms": [
+        0.90898,
+        0.057188
+      ]
+    },
+    "params64_depth64": {
+      "visits": 68,
+      "peak_bytes": [
+        613179,
+        621947
+      ],
+      "times_first_ms": [
+        1.11485,
+        0.058650999999999995
+      ],
+      "repeat_first_ms": [
+        1.150096,
+        0.057178
+      ]
+    },
+    "fillet_all": {
+      "visits": 2,
+      "peak_bytes": [
+        722404,
+        655856
+      ],
+      "times_first_ms": [
+        0.61728,
+        0.521037
+      ],
+      "repeat_first_ms": [
+        0.650432,
+        0.510045
+      ]
+    }
+  },
+  "checks": {
+    "bool_diff_hole": {
+      "params": [
+        "r",
+        "hx"
+      ],
+      "theta": [
+        2.0,
+        5.0
+      ],
+      "step": 1e-05,
+      "vertices": 308,
+      "remesh_vertices": 708,
+      "faces": 7,
+      "mesh_vjp": [
+        0.12057510195139243,
+        0.0037654162152942483
+      ],
+      "errors": {
+        "mesh_adjoint": 1.1796119636642288e-15,
+        "mesh_frozen_fd": 2.9260274758691196e-10,
+        "cached": 0.0,
+        "moments": 1.7336858982132377e-16,
+        "moment_jacobian": 0.0,
+        "moment_rebuild_fd": 7.941114690651493e-11,
+        "moment_remesh": 1.7336858982132377e-16
+      },
+      "diagnostic_rerun": {
+        "analytical_steps": 3,
+        "boolean_provenance_steps": 2,
+        "full_fallback_params": 0,
+        "local_probe_steps": 0
+      }
+    },
+    "shared_tool": {
+      "params": [
+        "r",
+        "x"
+      ],
+      "theta": [
+        1.5,
+        4.0
+      ],
+      "step": 1e-05,
+      "vertices": 530,
+      "remesh_vertices": 1226,
+      "faces": 8,
+      "mesh_vjp": [
+        -0.9845783778702855,
+        0.1723736018798725
+      ],
+      "errors": {
+        "mesh_adjoint": 3.885780586188048e-15,
+        "mesh_frozen_fd": 4.3976988717275844e-10,
+        "cached": 0.0,
+        "moments": 2.0389021274562141e-16,
+        "moment_jacobian": 0.0,
+        "moment_rebuild_fd": 7.941127255805793e-11,
+        "moment_remesh": 2.0389021274562141e-16
+      },
+      "diagnostic_rerun": {
+        "analytical_steps": 5,
+        "boolean_provenance_steps": 4,
+        "full_fallback_params": 0,
+        "local_probe_steps": 0
+      }
+    },
+    "fillet_all": {
+      "params": [
+        "sx",
+        "r"
+      ],
+      "theta": [
+        10.0,
+        1.5
+      ],
+      "step": 1e-05,
+      "vertices": 416,
+      "remesh_vertices": null,
+      "faces": 26,
+      "mesh_vjp": [
+        0.854613137904508,
+        2.8641985545124315
+      ],
+      "errors": {
+        "mesh_adjoint": 2.3314683517128287e-15,
+        "mesh_frozen_fd": 3.235367529441646e-11,
+        "cached": 0.0
+      },
+      "diagnostic_rerun": {
+        "analytical_steps": 3,
+        "boolean_provenance_steps": 0,
+        "full_fallback_params": 0,
+        "local_probe_steps": 0
+      }
+    }
+  }
+}

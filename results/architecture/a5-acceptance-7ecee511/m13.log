@@ -1,0 +1,18 @@
+running 7 tests
+test m13_disjoint_coplanar_pads_have_zero_gradient_crosstalk ... ok
+test m13_fillet_motion_validity_is_independent_of_cancelling_loads ... fillet_load,12,1,104,1,9.999999999999999e-1,9.999999999999999e-1
+fillet_load,12,1,104,-1,-9.999999999999999e-1,-9.999999999999999e-1
+fillet_load,12,1,104,0,0e0,0e0
+fillet_load,24,2,416,1,1.0000000000000007e0,1.0000000000000007e0
+fillet_load,24,2,416,-1,-1.0000000000000007e0,-1.0000000000000007e0
+fillet_load,24,2,416,0,0e0,0e0
+fillet_load,48,4,1652,1,1.0000000000000053e0,1.0000000000000053e0
+fillet_load,48,4,1652,-1,-1.0000000000000053e0,-1.0000000000000053e0
+fillet_load,48,4,1652,0,0e0,0e0
+ok
+test m13_mirrored_curved_solids_keep_outward_normals_and_positive_volume ... ok
+test m13_plane_new_orthogonalizes_skew_basis ... ok
+test m13_reverse_contract_checked_catches_inconsistent_dependent_rows ... ok
+test m13_shallow_one_degree_draft_cone_synthesizes_cleanly ... ok
+test m13_si_meter_scale_box_and_cylinder_differentiate ... ok
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
