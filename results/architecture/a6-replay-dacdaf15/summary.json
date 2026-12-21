@@ -1,0 +1,301 @@
+{
+  "groups": {
+    "retained": 40,
+    "topology": 16,
+    "recovered": 32,
+    "mesh": 8
+  },
+  "by_program_and_grid": {
+    "junction-10/48": {
+      "retained": 4,
+      "topology": 2
+    },
+    "junction-10/128": {
+      "retained": 4,
+      "topology": 2
+    },
+    "junction-11/48": {
+      "retained": 4,
+      "topology": 2
+    },
+    "junction-11/128": {
+      "retained": 4,
+      "topology": 2
+    },
+    "junction-28/48": {
+      "recovered": 6
+    },
+    "junction-28/128": {
+      "mesh": 2,
+      "recovered": 4
+    },
+    "junction-29/48": {
+      "recovered": 6
+    },
+    "junction-29/128": {
+      "mesh": 2,
+      "recovered": 4
+    },
+    "junction-30/48": {
+      "recovered": 4,
+      "topology": 2
+    },
+    "junction-30/128": {
+      "mesh": 2,
+      "recovered": 2,
+      "topology": 2
+    },
+    "junction-31/48": {
+      "recovered": 4,
+      "topology": 2
+    },
+    "junction-31/128": {
+      "mesh": 2,
+      "recovered": 2,
+      "topology": 2
+    },
+    "junction-8/48": {
+      "retained": 6
+    },
+    "junction-8/128": {
+      "retained": 6
+    },
+    "junction-9/48": {
+      "retained": 6
+    },
+    "junction-9/128": {
+      "retained": 6
+    }
+  },
+  "forward": {
+    "positions": 6.630216045981971e-16,
+    "normals": 5.551115123125783e-15
+  },
+  "continuous": {
+    "values": 2.0512989082949124e-12,
+    "jac": 1.642205688692639e-12
+  },
+  "back": {
+    "positions": 6.535127360814932e-16,
+    "normals": 4.440892098500626e-15
+  },
+  "reset": {
+    "positions": 6.630216045981971e-16,
+    "normals": 5.551115123125783e-15
+  },
+  "loads": {
+    "roots": 2.777036122303657e-12,
+    "adjoint": 1.445877272077123e-12,
+    "add": 8.326672684688674e-16,
+    "cancel": 6.148727360599793e-15,
+    "zero": 0.0,
+    "shift_zero": 6.148727360599793e-15
+  },
+  "step": {
+    "bounds": 3.552713678800501e-16,
+    "mouth": 5.174707793342532e-15,
+    "values": 8.731149137020111e-11
+  },
+  "local": {
+    "count": 384,
+    "maxima": {
+      "position": 0.001859793451624084,
+      "normal": 3.4486834447275405e-06,
+      "combined": 1.5973944505282e-05
+    },
+    "position_above": {
+      "1e-05": 36,
+      "1e-06": 52
+    }
+  },
+  "wide": {
+    "count": 288,
+    "maxima": {
+      "position": 1.111038218468141e-06,
+      "normal": 3.821486155297649e-08,
+      "combined": 4.871166120468118e-08
+    },
+    "position_above": {
+      "1e-05": 0,
+      "1e-06": 2
+    }
+  },
+  "fresh": {
+    "count": 384,
+    "maxima": {
+      "position": 0.001859793451624084,
+      "normal": 3.4487338944552692e-06,
+      "combined": 1.597453557811157e-05
+    },
+    "position_above": {
+      "1e-05": 36,
+      "1e-06": 52
+    }
+  },
+  "stencils": [
+    {
+      "h": 2e-07,
+      "error": 0.00747299230728302
+    },
+    {
+      "h": 1e-07,
+      "error": 0.001859793451624084,
+      "five": 1.1281367694294531e-05
+    },
+    {
+      "h": 5e-08,
+      "error": 0.0004644196852194189,
+      "five": 1.498311986314338e-06
+    },
+    {
+      "h": 2.5e-08,
+      "error": 0.0001160719749040797,
+      "five": 4.336251208307811e-06
+    },
+    {
+      "h": 1.25e-08,
+      "error": 2.9016823617153477e-05,
+      "five": 4.939292088093541e-06
+    },
+    {
+      "h": 6.25e-09,
+      "error": 1.1618602975285719e-05,
+      "five": 1.4863414801918884e-05
+    }
+  ],
+  "short_arc": {
+    "position": 5.329070518200751e-15,
+    "max_scaled": 3.755325797080641e-09
+  },
+  "other_poses": {
+    "value": 9.430910715327643e-16,
+    "rates": 2.546185484675334e-12,
+    "step": 4.9721963960576596e-14,
+    "positions": 3.6450454240289165e-15,
+    "normals": 8.631984016460592e-15
+  },
+  "time": {
+    "before": {
+      "mesh": {
+        "capture": 2288.1845000000003,
+        "positions": 137.90050000000002,
+        "normals": 132.7475,
+        "fresh": 2311.6875,
+        "cached": 981.762
+      },
+      "recovered": {
+        "capture": 1120.133,
+        "positions": 118.5515,
+        "normals": 115.4915,
+        "fresh": 1105.141,
+        "cached": 464.9175
+      },
+      "retained": {
+        "capture": 1356.522,
+        "positions": 214.17000000000002,
+        "normals": 248.9755,
+        "fresh": 1383.4215,
+        "cached": 610.5105
+      },
+      "topology": {
+        "capture": 1452.4195,
+        "positions": 120.92500000000001,
+        "normals": 115.6725,
+        "fresh": 1366.7215,
+        "cached": 615.1965
+      }
+    },
+    "after": {
+      "mesh": {
+        "capture": 2295.522,
+        "positions": 2331.8965,
+        "normals": 2283.9545,
+        "fresh": 2304.48,
+        "cached": 959.9214999999999
+      },
+      "recovered": {
+        "capture": 1082.02,
+        "positions": 1107.623,
+        "normals": 1161.8094999999998,
+        "fresh": 1135.943,
+        "cached": 457.3565
+      },
+      "retained": {
+        "capture": 1331.8035,
+        "positions": 218.9475,
+        "normals": 255.082,
+        "fresh": 1324.127,
+        "cached": 585.7125000000001
+      },
+      "topology": {
+        "capture": 1790.6305,
+        "positions": 126.94550000000001,
+        "normals": 122.1385,
+        "fresh": 1522.8295,
+        "cached": 734.7415000000001
+      }
+    }
+  },
+  "heap": {
+    "before": {
+      "mesh": {
+        "capture": 405116.5,
+        "positions": 75367.0,
+        "normals": 75367.0,
+        "fresh": 405116.5,
+        "cached": 85174.0
+      },
+      "recovered": {
+        "capture": 253224.0,
+        "positions": 71808.0,
+        "normals": 71808.0,
+        "fresh": 253224.0,
+        "cached": 74440.0
+      },
+      "retained": {
+        "capture": 292317.0,
+        "positions": 96011.0,
+        "normals": 96011.0,
+        "fresh": 292317.0,
+        "cached": 70564.0
+      },
+      "topology": {
+        "capture": 328080.0,
+        "positions": 86840.0,
+        "normals": 86840.0,
+        "fresh": 266097.0,
+        "cached": 80200.0
+      }
+    },
+    "after": {
+      "mesh": {
+        "capture": 405116.5,
+        "positions": 397768.5,
+        "normals": 397768.5,
+        "fresh": 405116.5,
+        "cached": 85174.0
+      },
+      "recovered": {
+        "capture": 253224.0,
+        "positions": 244412.0,
+        "normals": 244412.0,
+        "fresh": 253224.0,
+        "cached": 74440.0
+      },
+      "retained": {
+        "capture": 292317.0,
+        "positions": 141506.0,
+        "normals": 141506.0,
+        "fresh": 292317.0,
+        "cached": 70564.0
+      },
+      "topology": {
+        "capture": 328080.0,
+        "positions": 96183.0,
+        "normals": 96183.0,
+        "fresh": 266097.0,
+        "cached": 80200.0
+      }
+    }
+  }
+}
