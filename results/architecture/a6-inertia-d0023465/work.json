@@ -1,0 +1,35 @@
+{
+  "4": {
+    "full_builds": 0,
+    "built_nodes": 0,
+    "seed_nodes": 13,
+    "surface_comparisons": 480,
+    "local_probes": 0,
+    "output_probes": 0,
+    "contractions": 0,
+    "checked_rows": 0,
+    "moment_columns": 4
+  },
+  "2": {
+    "full_builds": 0,
+    "built_nodes": 0,
+    "seed_nodes": 9,
+    "surface_comparisons": 0,
+    "local_probes": 0,
+    "output_probes": 0,
+    "contractions": 0,
+    "checked_rows": 0,
+    "moment_columns": 4
+  },
+  "refused": {
+    "full_builds": 0,
+    "built_nodes": 0,
+    "seed_nodes": 1,
+    "surface_comparisons": 0,
+    "local_probes": 0,
+    "output_probes": 0,
+    "contractions": 0,
+    "checked_rows": 0,
+    "moment_columns": 0
+  }
+}
