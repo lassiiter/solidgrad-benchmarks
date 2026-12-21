@@ -1,0 +1,51 @@
+{
+  "kernel": "9d742691a757be193b09554dec6aab77475bbf7e",
+  "checkout": "8e501a4a05395592ec8eb8510ad9040f80e974e0",
+  "protocol": "331ca6fc9c2e8625c1d629cdf9759f909cc69766",
+  "prior": "4b0593528e47f82a8d9579b9afb1a06f6daa3427",
+  "source": "Synthetic slot programs. Seed 137218 consumed, first run intact. See PROTOCOL.md for sampling, geometry, gates and scope.",
+  "commands": [
+    "maturin develop --release --locked --uv  # existing binary from shared reverse study",
+    "export PYTHONPATH=. RAYON_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1",
+    "a=../solidgrad-benchmarks/results/architecture/a6-reserved-9d742691",
+    "d=target/review/a6-reserved",
+    "mkdir -p \"$d\"",
+    "python -B \"$a/confirm.py\" >\"$d/first.jsonl\"",
+    "python -m pytest -q tests/geometry/test_plate_inertia.py tests/geometry/test_slot_moments.py",
+    "cargo test --release --locked --offline -p solidgrad-core --features architecture-trace --test slot_history --test trace_plate_inertia -- --nocapture",
+    "python -m benchmarks.gradients.architecture >\"$d/ordinary.json\"",
+    "python -B \"$a/audit.py\" >\"$d/summary.json\""
+  ],
+  "audit": "audit.py reads archived first.jsonl. For a new measurement run the audit on a copy of this directory with first.jsonl replaced, retaining the sibling formula directory.",
+  "results": "96 programs, 384 pairs, 192 retained handles, 96 imports, 288 integrations, 2304 perturbed captures. No refusals, skips, nonfinite outputs or acceptance failures. 35 diagnostic differences over 1e-6 at step 1e-5. See summary.json for breakdown and maxima.",
+  "tests": "64 Python and four traced Rust tests passed. Architecture checks identical to A5. Full release, GPU, adOCCT and performance budget suites not rerun. Ordinary timing samples are incidental.",
+  "versions": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "rust": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+    "maturin": "1.16.0",
+    "numpy": "2.5.5",
+    "torch": "2.16.0+cpu",
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1"
+  },
+  "sha256": {
+    "PROTOCOL.md": "45e509bd2ccce54bd88c03c2f92191c324feee168fbd63c3ed36903b9d8ef5b3",
+    "audit.py": "30e24e786b4fec2025501a02967e08a3c4fba05ca33f5b8ce1cfee978df444d9",
+    "confirm.py": "e6d084deb2950113cc84c38a20d41e2a84343f1a69f1ee55e3e0c833f6549aa6",
+    "first.jsonl": "a0fd01978a0ea833571109ff788d5ff9fc4ad6ad63c94ff890be8ceae46189af",
+    "ordinary.json": "d961d6ca91301bada62bf09e5c2e15d478988d2ca4d5fcfe3f63cbd862fb6563",
+    "summary.json": "4a536de51569261ba61696001ec0dc4cb2b3b2a2b7762571b81eb1e4685a8728"
+  },
+  "benchmarks_sha256": {
+    "results/architecture/a6-inertia-d0023465/formula.py": "c03ee110ec81ce17eaca29ed654215d892acca43cd34216f972c802d804bf57e",
+    "results/architecture/a5-acceptance-7ecee511/ordinary.json": "25dea242204b7db535ed2044b1f7a2613adfeca4258b59a8e8c3be3eabe046b4",
+    "historical/0ddbd2714/docs/results/slot-moments/study136.py.gz": "2d92e573c640f63a3cee5192e34d8384dc540f2e7b7eb12cb9f9525b63a7a0a3"
+  },
+  "kernel_sha256": {
+    "validation/adocct/bench.py": "14d0365958a74920b62bda6828e84c4f76892d794ab77dbab1a62860ca94900b",
+    "python/solidgrad/_solidgrad.abi3.so": "246b3de42df0e474240ccbb43f0adc21852b3de467de2201a483379dabbff7c5",
+    "Cargo.lock": "f187170a91cdb3b090b41f0b84b298f51c1d388d155d467ae6752527bd18f0a7"
+  }
+}
